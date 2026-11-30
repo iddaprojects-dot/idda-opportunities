@@ -4,7 +4,7 @@ E=[]; d=json.load(open('grants.json'))
 if not re.match(r'^\d{4}-\d{2}-\d{2}$', d.get('updated','')): E.append('updated must be YYYY-MM-DD')
 items=d.get('items') or []
 if len(items)<20: E.append('items list too short – never empty the list')
-SEC={'fund','partner','corp','grow'}; EL={'direct','partner','cond','route'}; CONT={'EU','AS','AF','NA','SA','OC','GL'}
+SEC={'fund','partner','corp','grow'}; EL={'direct','partner','cond','route'}; ELN=EL|{'no'}; CONT={'EU','AS','AF','NA','SA','OC','GL'}
 TYP={'direct','consortium','embassy','corporate','foundation','award','institutional','tech','network','membership','probono','representation'}
 ST={None,'rolling','ongoing','recurring','upcoming','confirm'}
 TH={'climate','env','energy','circular','green','edu','vet','he','youth','digital','ai','dskills','dinnov','socinn','inclusion','civic','democracy','rights','media','medialit','entre','startups','rnd','gender','women','intl','capacity','culture','sdg','health','rural','community'}
@@ -16,7 +16,11 @@ for it in items:
     for k in ['t','f','fc','cont','sec','typ','el','url','src','added','ver','s']:
         if not it.get(k): E.append(f'{i}: missing {k}')
     if it.get('sec') not in SEC: E.append(f'{i}: bad sec')
-    if it.get('el') not in EL: E.append(f'{i}: bad el (NOT ELIGIBLE items go to "na", not "items")')
+    if it.get('el') not in ELN: E.append(f'{i}: bad el (Türkiye class: direct/partner/cond/route/no)')
+    if (it.get('ee') or {}).get('el') not in ELN: E.append(f'{i}: ee.el (Estonia class) missing or invalid')
+    if it.get('elo') not in EL: E.append(f'{i}: elo (class for other eligible countries) missing or invalid')
+    if not it.get('c'): E.append(f'{i}: c (eligible countries/groups) missing')
+    if it.get('el')=='no' and (it.get('ee') or {}).get('el')=='no' and it.get('c')==['TR']: E.append(f'{i}: not accessible for anyone – move to "na"')
     if it.get('cont') not in CONT: E.append(f'{i}: bad cont')
     if it.get('typ') not in TYP: E.append(f'{i}: bad typ')
     if it.get('st') not in ST: E.append(f'{i}: bad st')

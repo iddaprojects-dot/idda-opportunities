@@ -4,7 +4,7 @@ This repository feeds two pages:
 - **Opportunities for young people** (`data.json` → `youth` list) – https://idda-erasmus.com/opportunities/
 - **Grants for organisations hub** (`grants.json`) – https://idda-erasmus.com/grants-for-organisations/ (internal, password-protected).
 
-The old `org` list in `data.json` is **no longer shown** on the website. Do not add new organisation grants there; put them in `grants.json` (see Part B).
+The old `org` list in `data.json` is **no longer shown** on the website. Do not add new organisation grants there (including Estonian ones); put them in `grants.json` (see Part B).
 
 # Part A – data.json (youth)
 
@@ -74,15 +74,20 @@ pg master's/PhD, pro working/youth worker), `nat.in` / `nat.x` = allowed / exclu
 
 # Part B – grants.json (Global Funding & Partnership Intelligence hub)
 
-The hub is curated for an NGO **registered in Türkiye** (IDDA). Eligibility is the most important field.
+The hub is curated for IDDA's NGOs **registered in Türkiye and in Estonia**; visitors can also pick any other country.
+Eligibility is the most important field and is stored per country:
+- `el` + `trn` = class and explanation for a **Türkiye**-registered NGO (`no` = not accessible).
+- `ee` = `{"el": class, "n": explanation}` for an **Estonia**-registered NGO.
+- `c` = countries/groups whose NGOs can take part, with `elo` = their class; optional `cp` = partner-region groups (class "partner").
+  Groups: `ALL`, `EU27`, `ERASMUS` (EU + IS LI NO MK RS TR GB CH), `ESC` (EU + IS LI MK TR), `HORIZON` (EU + associated countries), `DEPL` (Digital Europe), `ENL` (enlargement), `COSTM`, `BSB`, `COE`, `NB8`, `ALFM`, `WB6`, `EEDC`, `NE`, `NS`, `CA`, `SSA`, `LATAM`, `ASIA`, `PAC`, `DEV` (non-high-income) – or ISO country codes.
 
 ## Each weekly run (Part B)
 1. **Do not delete closed calls.** The page moves items with a past `dl` to the Archive automatically. For annual calls whose round has closed, set `st:"recurring"`, keep the old deadline in `lastdl`, remove `dl`, and describe the expected next round in `dlt`.
 2. **Re-check** items with `st` = `upcoming`, `recurring` or `confirm` and items closing in ≤30 days on their official pages; set `dl` when a fixed deadline is published; record extensions.
-3. **Search for new calls** (official sources only; aggregators only to discover): Türkiye first (EU Delegation & siviltoplumsektoru.ab.gov.tr, Council of Europe Ankara, UNDP/UN Women/UNFPA Türkiye, embassies in Ankara/Istanbul, ministries, development agencies, TÜBİTAK, Turkish foundations, STGM), then EU programmes open to Türkiye (Erasmus+, ESC, Horizon Europe, Digital Europe, Interreg NEXT), then global foundations, UN funds, corporate programmes, awards, networks. Search in English and Turkish (and German/French for embassy schemes). Cover all continents over time.
-4. **Verify eligibility for a Türkiye-registered NGO** against the official guidelines and classify `el`:
+3. **Search for new calls** (official sources only; aggregators only to discover): Türkiye and **Estonia** first (Estonia: KÜSK, Harno, ESTDEV, KIK, Kultuurkapital, Integration Foundation, RTK/ministries, EEA & Norway Grants, Nordic Council of Ministers, CERV, LIFE) (EU Delegation & siviltoplumsektoru.ab.gov.tr, Council of Europe Ankara, UNDP/UN Women/UNFPA Türkiye, embassies in Ankara/Istanbul, ministries, development agencies, TÜBİTAK, Turkish foundations, STGM), then EU programmes open to Türkiye (Erasmus+, ESC, Horizon Europe, Digital Europe, Interreg NEXT), then global foundations, UN funds, corporate programmes, awards, networks. Search in English and Turkish (and German/French for embassy schemes). Cover all continents over time.
+4. **Verify eligibility for a Türkiye-registered NGO (`el`) and an Estonia-registered NGO (`ee`)** against the official guidelines, and set `c`/`elo` for other countries. Classes:
    `direct` (IDDA can lead) · `partner` (consortium partner) · `cond` (conditions/confirmation needed – say exactly which) · `route` (sponsorship/partnership, not a grant).
-   If IDDA **cannot** participate, do not add it to `items`; add a short entry to `na` with the reason and source.
+   Use `no` when that country's NGO cannot take part (the page lists it under "Checked – not accessible"). If no country is relevant, add a short entry to `na` instead.
 5. Keep the **official publication date** in `pub` (never use the day you found it). `added` = first day in the hub; `ver` = day you last checked.
 6. Update `updated` to today. Run `python3 tools/validate_grants.py` (and `python3 tools/validate.py`). Fix all errors.
 7. In the weekly summary, list: new items (title, deadline, eligibility), deadline changes, items closing in 14 days, and newly archived items.
@@ -94,7 +99,7 @@ The hub is curated for an NGO **registered in Türkiye** (IDDA). Eligibility is 
  "t":"title","f":"funding organisation","fc":"ISO2 of funder country, or EU, or INT",
  "cont":"EU|AS|AF|NA|SA|OC|GL (funder's continent; GL = global/UN)","reg":["continents where partners/activities can be"],
  "th":["climate","env","energy","circular","green","edu","vet","he","youth","digital","ai","dskills","dinnov","socinn","inclusion","civic","democracy","rights","media","medialit","entre","startups","rnd","gender","women","intl","capacity","culture","sdg","health","rural","community"],
- "el":"direct|partner|cond|route","trn":"eligibility assessment for a Turkish NGO, with the reason",
+ "el":"direct|partner|cond|route|no","trn":"Türkiye assessment","ee":{"el":"direct|partner|cond|route|no","n":"Estonia assessment"},"c":["EU27"],"elo":"direct","cp":["SSA"],
  "coord":"Yes|No|?","prt":"Yes|No|?",
  "amt":"official amount text","amax":12345,"cof":"co-financing","dur":"duration",
  "pub":"YYYY-MM-DD","added":"YYYY-MM-DD","ver":"YYYY-MM-DD",

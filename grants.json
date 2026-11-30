@@ -63,7 +63,15 @@
     "g": 9
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ERASMUS"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonia is an EU Member State; apply through the Estonian National Agency (Harno)."
+   }
   },
   {
    "id": "ka210",
@@ -123,7 +131,15 @@
     "g": 9
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ERASMUS"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonia is an EU Member State; apply through the Estonian National Agency (Harno)."
+   }
   },
   {
    "id": "ka15x",
@@ -181,7 +197,15 @@
     "g": 9
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ERASMUS"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonia is an EU Member State; apply through the Estonian National Agency (Harno)."
+   }
   },
   {
    "id": "cby",
@@ -242,7 +266,21 @@
     "g": 7
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ERASMUS"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonia is an EU Member State; apply through the Estonian National Agency (Harno)."
+   },
+   "cp": [
+    "WB6",
+    "NE",
+    "NS",
+    "SSA"
+   ]
   },
   {
    "id": "ve",
@@ -300,7 +338,22 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ERASMUS"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonia is an EU Member State; apply through the Estonian National Agency (Harno)."
+   },
+   "cp": [
+    "WB6",
+    "NE",
+    "NS",
+    "SSA",
+    "LATAM"
+   ]
   },
   {
    "id": "cbhe",
@@ -360,7 +413,25 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ERASMUS"
+   ],
+   "elo": "partner",
+   "ee": {
+    "el": "partner",
+    "n": "Estonian NGOs can join university-led consortia as partners."
+   },
+   "cp": [
+    "WB6",
+    "NE",
+    "NS",
+    "ASIA",
+    "CA",
+    "SSA",
+    "LATAM",
+    "PAC"
+   ]
   },
   {
    "id": "alliances",
@@ -415,7 +486,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ERASMUS"
+   ],
+   "elo": "partner",
+   "ee": {
+    "el": "partner",
+    "n": "Estonian organisations can join as partners."
+   }
   },
   {
    "id": "cove",
@@ -469,7 +548,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ERASMUS"
+   ],
+   "elo": "partner",
+   "ee": {
+    "el": "partner",
+    "n": "Estonian organisations can join as partners."
+   }
   },
   {
    "id": "esc",
@@ -525,7 +612,15 @@
     "g": 9
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ESC"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "EU Member State; apply via the Estonian National Agency (Harno)."
+   }
   },
   {
    "id": "horizon",
@@ -583,7 +678,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "HORIZON"
+   ],
+   "elo": "partner",
+   "ee": {
+    "el": "partner",
+    "n": "EU Member State – full participation; NGOs usually join consortia."
+   }
   },
   {
    "id": "digital-europe",
@@ -636,7 +739,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "DEPL"
+   ],
+   "elo": "partner",
+   "ee": {
+    "el": "partner",
+    "n": "EU Member State – full participation."
+   }
   },
   {
    "id": "policy-enlarge",
@@ -688,7 +799,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ENL"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "no",
+    "n": "Only for enlargement countries."
+   }
   },
   {
    "id": "cost",
@@ -742,7 +861,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "COSTM"
+   ],
+   "elo": "partner",
+   "ee": {
+    "el": "partner",
+    "n": "Estonia is a COST member."
+   }
   },
   {
    "id": "bsb",
@@ -799,7 +926,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "BSB"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "no",
+    "n": "Estonia is not in the Black Sea Basin programme area."
+   }
   },
   {
    "id": "eu-cs",
@@ -853,7 +988,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "coe-env",
@@ -905,7 +1048,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "coe-mig",
@@ -956,7 +1107,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "coe-women",
@@ -1008,7 +1167,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "eyf",
@@ -1063,7 +1230,15 @@
     "g": 9
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "COE"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "cond",
+    "n": "Council of Europe member; youth-led NGO criteria and EYF registration apply."
+   }
   },
   {
    "id": "alf",
@@ -1119,7 +1294,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALFM"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonia is an Anna Lindh Foundation member state (national network)."
+   }
   },
   {
    "id": "eed",
@@ -1171,7 +1354,15 @@
     "g": 9
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "EEDC"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "EED works in the EU Neighbourhood, Western Balkans and Türkiye – not EU Member States."
+   }
   },
   {
    "id": "euki",
@@ -1223,7 +1414,16 @@
     "g": 7
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "EU27",
+    "WB6"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "EU Member State organisations are eligible."
+   }
   },
   {
    "id": "jugendbruecke",
@@ -1275,7 +1475,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "partner",
+   "ee": {
+    "el": "no",
+    "n": "German–Turkish exchanges only."
+   }
   },
   {
    "id": "cz-trans",
@@ -1328,7 +1536,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "se-ist",
@@ -1384,7 +1600,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "nl-matra",
@@ -1438,7 +1662,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "cfli",
@@ -1493,7 +1725,15 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "DEV"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "no",
+    "n": "CFLI runs in ODA-eligible countries only."
+   }
   },
   {
    "id": "dap",
@@ -1549,7 +1789,15 @@
     "g": 5
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "DEV"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "no",
+    "n": "DAP runs in ODA-eligible countries only."
+   }
   },
   {
    "id": "us-pd",
@@ -1601,7 +1849,15 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "cond",
+    "n": "Each U.S. embassy publishes its own notices – check the U.S. Embassy Tallinn."
+   }
   },
   {
    "id": "ggp-jp",
@@ -1655,7 +1911,15 @@
     "g": 5
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "DEV"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "no",
+    "n": "GGP runs in developing countries."
+   }
   },
   {
    "id": "gsb",
@@ -1708,7 +1972,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "stigm",
@@ -1760,7 +2032,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "tubitak-bt",
@@ -1815,7 +2095,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "bebka",
@@ -1867,7 +2155,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "sabanci",
@@ -1921,7 +2217,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "hdv",
@@ -1975,7 +2279,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "tr-am",
@@ -2029,7 +2341,16 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR",
+    "AM"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "Only Armenian or Turkish organisations."
+   }
   },
   {
    "id": "undp-bhr",
@@ -2081,7 +2402,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "unwomen-sg",
@@ -2133,7 +2462,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "pace",
@@ -2185,7 +2522,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "gef-sgp",
@@ -2239,7 +2584,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "DEV"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "no",
+    "n": "No GEF SGP country programme in EU Member States."
+   }
   },
   {
    "id": "undef",
@@ -2291,7 +2644,15 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "DEV"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "no",
+    "n": "UNDEF focuses on developing and transitional countries."
+   }
   },
   {
    "id": "ned",
@@ -2344,7 +2705,15 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "DEV"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "no",
+    "n": "NED does not fund work in established democracies such as Estonia."
+   }
   },
   {
    "id": "civicus",
@@ -2395,7 +2764,15 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "no",
+    "n": "Only for countries rated obstructed/repressed by the CIVICUS Monitor; Estonia's civic space is rated open."
+   }
   },
   {
    "id": "wiki-rapid",
@@ -2451,7 +2828,15 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Open worldwide."
+   }
   },
   {
    "id": "zayed",
@@ -2510,7 +2895,15 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Open worldwide."
+   }
   },
   {
    "id": "eusic",
@@ -2562,7 +2955,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "HORIZON"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "EU Member State."
+   }
   },
   {
    "id": "google-np",
@@ -2616,7 +3017,15 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "direct",
+    "n": "Google for Nonprofits is available in Estonia (Workspace, Ad Grants, YouTube)."
+   }
   },
   {
    "id": "ms-np",
@@ -2669,7 +3078,15 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "cond",
+    "n": "Validation via Microsoft's supplier/TechSoup network."
+   }
   },
   {
    "id": "turkcell",
@@ -2723,7 +3140,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "route",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "vodafone-v",
@@ -2779,7 +3204,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "route",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "enerjisa",
@@ -2831,7 +3264,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "route",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "p-tum",
@@ -2883,7 +3324,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "route",
+   "ee": {
+    "el": "route",
+    "n": "Institutional collaboration."
+   }
   },
   {
    "id": "p-uis",
@@ -2934,7 +3383,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "route",
+   "ee": {
+    "el": "route",
+    "n": "Institutional collaboration."
+   }
   },
   {
    "id": "p-rtu",
@@ -2985,7 +3442,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "route",
+   "ee": {
+    "el": "route",
+    "n": "Neighbouring Baltic partner – easy collaboration."
+   }
   },
   {
    "id": "p-undp-icpsd",
@@ -3036,7 +3501,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "route",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "p-coe-ankara",
@@ -3087,7 +3560,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "route",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "p-habitat",
@@ -3138,7 +3619,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "route",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "p-tubitak-ncp",
@@ -3188,7 +3677,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "route",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "p-ua",
@@ -3238,7 +3735,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "route",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "p-dto",
@@ -3288,7 +3793,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "route",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "otlas",
@@ -3339,7 +3852,15 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Free for all organisations."
+   }
   },
   {
    "id": "stgm",
@@ -3388,7 +3909,15 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "TR"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "no",
+    "n": "This programme is only for organisations in Türkiye."
+   }
   },
   {
    "id": "unv-ov",
@@ -3444,7 +3973,15 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "cond",
+    "n": "UNV reviews each organisation."
+   }
   },
   {
    "id": "unfccc",
@@ -3501,7 +4038,15 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Open to NGOs worldwide."
+   }
   },
   {
    "id": "ecosoc",
@@ -3558,26 +4103,1044 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30"
+   "ver": "2026-11-30",
+   "c": [
+    "ALL"
+   ],
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "NGOs registered ≥2 years can apply."
+   }
+  },
+  {
+   "id": "ncm-pf",
+   "typ": "consortium",
+   "t": "Nordic Council of Ministers: Prosperous Future Grant Programme (Nordic–Baltic civil society)",
+   "f": "Nordic Council of Ministers",
+   "fc": "INT",
+   "th": [
+    "climate",
+    "democracy",
+    "youth",
+    "intl"
+   ],
+   "amt": "€45,000 – €65,000 per project",
+   "amax": 65000,
+   "dur": "1 June 2027 – 31 August 2028",
+   "dl": "2027-01-27T23:59:00+02:00",
+   "desc": "Civil-society cooperation for a green, competitive and socially sustainable Nordic–Baltic region.",
+   "req": [
+    "Cooperation between at least 3 eligible countries"
+   ],
+   "how": "ncmprosperousfuturegrants.org",
+   "contact": "Nordic Council of Ministers",
+   "url": "https://www.norden.org/en/funding-opportunities/open-call-prosperous-future-grant-programme-invites-civil-society",
+   "idea": "Nordic–Baltic youth climate-education network with partners in Finland and Latvia.",
+   "strat": "Strong fit for the Estonian entity; deadline 27 Jan.",
+   "s": {
+    "e": 10,
+    "r": 9,
+    "f": 6,
+    "p": 8,
+    "x": 6,
+    "g": 10
+   },
+   "c": [
+    "NB8",
+    "PL"
+   ],
+   "sec": "fund",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "diff": "Medium",
+   "src": [
+    "https://www.norden.org/en/funding-opportunities/open-call-prosperous-future-grant-programme-invites-civil-society"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "cerv-values",
+   "typ": "consortium",
+   "t": "CERV: EU Values & European Remembrance calls",
+   "f": "European Commission (CERV) · NCP: KÜSK",
+   "fc": "EU",
+   "th": [
+    "democracy",
+    "civic",
+    "youth"
+   ],
+   "amt": "EU co-funding up to 90% of the budget",
+   "dur": "12–24 months",
+   "dl": "2027-02-24T18:00:00+02:00",
+   "desc": "Democracy, EU values, civic participation and remembrance projects.",
+   "req": [
+    "Usually transnational partnerships",
+    "EU Funding & Tenders Portal"
+   ],
+   "how": "Funding & Tenders Portal; KÜSK advises.",
+   "contact": "KÜSK (Estonian contact point)",
+   "url": "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/",
+   "idea": "Youth civic participation in the digital age (EE lead, partners incl. TR as non-funded associated partner).",
+   "strat": "Estonian entity can lead; Türkiye cannot receive CERV funding.",
+   "s": {
+    "e": 10,
+    "r": 7,
+    "f": 8,
+    "p": 7,
+    "x": 5,
+    "g": 9
+   },
+   "c": [
+    "EU27"
+   ],
+   "sec": "fund",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "diff": "Medium",
+   "amax": null,
+   "src": [
+    "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "cerv-equal",
+   "typ": "consortium",
+   "t": "CERV 2027: Equality, non-discrimination and anti-racism (CERV-2027-EQUAL)",
+   "f": "European Commission (CERV)",
+   "fc": "EU",
+   "th": [
+    "inclusion",
+    "rights"
+   ],
+   "amt": "Call budget €11.2 million (indicative)",
+   "st": "upcoming",
+   "dlt": "Indicative: opens 8 December 2026, deadline 20 May 2027 (Commission CERV 2027 plan) – confirm in call document.",
+   "desc": "Projects on non-discrimination and fighting racism.",
+   "req": [
+    "Funding & Tenders Portal"
+   ],
+   "how": "Watch the portal from 8 Dec 2026.",
+   "contact": "European Commission",
+   "url": "https://commission.europa.eu/document/download/102aee1a-71f8-4253-a023-92afe71ad031_en?filename=CERV+calls+2027+V1-for+publication.pdf",
+   "idea": "Inclusive digital education for minority youth.",
+   "strat": "Watch opening.",
+   "s": {
+    "e": 10,
+    "r": 6,
+    "f": 7,
+    "p": 6,
+    "x": 5,
+    "g": 9
+   },
+   "c": [
+    "EU27"
+   ],
+   "sec": "fund",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "dur": "Not specified",
+   "diff": "Medium",
+   "amax": null,
+   "src": [
+    "https://commission.europa.eu/document/download/102aee1a-71f8-4253-a023-92afe71ad031_en?filename=CERV+calls+2027+V1-for+publication.pdf"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "eea-csf",
+   "typ": "direct",
+   "t": "EEA Civil Society Fund Estonia (EEA & Norway Grants 2021–2028)",
+   "f": "Iceland, Liechtenstein & Norway · Open Estonia Foundation & NENO",
+   "th": [
+    "democracy",
+    "rights",
+    "capacity",
+    "civic"
+   ],
+   "amt": "Strategic grants €50,001 – €120,000; other calls to follow",
+   "amax": 120000,
+   "dur": "12–24 months",
+   "st": "upcoming",
+   "dlt": "First strategic call closed 28 September 2026; further calls expected.",
+   "desc": "Supports democracy, rule of law, human rights and civic participation in Estonia.",
+   "req": [
+    "Estonian non-profit association or foundation"
+   ],
+   "how": "Follow the fund operators' websites.",
+   "contact": "Open Estonia Foundation",
+   "url": "https://oef.org.ee/en/",
+   "idea": "Youth civic-tech participation project with a Norwegian partner.",
+   "strat": "Prepare for the next call.",
+   "s": {
+    "e": 10,
+    "r": 7,
+    "f": 8,
+    "p": 6,
+    "x": 6,
+    "g": 10
+   },
+   "c": [
+    "EE"
+   ],
+   "sec": "fund",
+   "fc": "EE",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "diff": "Medium",
+   "src": [
+    "https://oef.org.ee/en/"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "kusk-intl",
+   "typ": "direct",
+   "t": "KÜSK International Cooperation Support (travel grants & co-funding of EU projects)",
+   "f": "Kodanikuühiskonna Sihtkapital (KÜSK)",
+   "th": [
+    "capacity",
+    "intl"
+   ],
+   "amt": "Travel grants and co-funding for international projects",
+   "st": "recurring",
+   "lastdl": "2026-11-19",
+   "dlt": "Yearly; 2026 rounds closed 19 November 2026; next expected autumn 2027.",
+   "desc": "Covers travel and the own contribution for EU-funded projects such as Erasmus+ or CERV.",
+   "req": [
+    "Estonian CSO"
+   ],
+   "how": "kysk.ee",
+   "contact": "KÜSK",
+   "url": "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/",
+   "idea": "Co-fund the Estonian share of a CERV or Horizon project.",
+   "strat": "Plan for autumn 2027.",
+   "s": {
+    "e": 10,
+    "r": 6,
+    "f": 4,
+    "p": 7,
+    "x": 8,
+    "g": 10
+   },
+   "c": [
+    "EE"
+   ],
+   "sec": "fund",
+   "fc": "EE",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "dur": "Not specified",
+   "diff": "Medium",
+   "amax": null,
+   "src": [
+    "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "kusk-dev",
+   "typ": "direct",
+   "t": "KÜSK Community Fund & NGO Development Leap",
+   "f": "Kodanikuühiskonna Sihtkapital (KÜSK)",
+   "th": [
+    "capacity",
+    "community",
+    "inclusion"
+   ],
+   "amt": "Varies by call",
+   "st": "recurring",
+   "lastdl": "2026-05-20",
+   "dlt": "Spring rounds; in 2026 they closed on 3 May (Community Fund) and 20 May (Development Leap).",
+   "desc": "Local community initiatives and organisational development of Estonian NGOs.",
+   "req": [
+    "Estonian non-profit"
+   ],
+   "how": "kysk.ee",
+   "contact": "KÜSK",
+   "url": "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/",
+   "idea": "Development Leap: fundraising strategy and digital systems for the Estonian entity.",
+   "strat": "Prepare for spring 2027.",
+   "s": {
+    "e": 10,
+    "r": 6,
+    "f": 5,
+    "p": 4,
+    "x": 8,
+    "g": 10
+   },
+   "c": [
+    "EE"
+   ],
+   "sec": "fund",
+   "fc": "EE",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "dur": "Not specified",
+   "diff": "Medium",
+   "amax": null,
+   "src": [
+    "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "ncm-ngo",
+   "typ": "consortium",
+   "t": "Nordic–Baltic NGO Cooperation Support Programme",
+   "f": "Nordic Council of Ministers' Office in Lithuania",
+   "fc": "INT",
+   "th": [
+    "capacity",
+    "democracy",
+    "intl"
+   ],
+   "amt": "Network cooperation grants",
+   "st": "upcoming",
+   "dlt": "Yearly; 2026 round ran 9 February – 23 March 2026; 2027 round expected similar.",
+   "desc": "NGO networks between the Baltic States and Nordic countries.",
+   "req": [
+    "Baltic NGO with Nordic partners"
+   ],
+   "how": "norden.lt",
+   "contact": "NCM Office in Lithuania",
+   "url": "https://norden.lt/en/programme/support-programme-for-non-governmental-organisations-cooperation-between-the-nordic-and-baltic-countries/",
+   "idea": "Green-skills knowledge exchange with Nordic NGOs.",
+   "strat": "Prepare in January.",
+   "s": {
+    "e": 10,
+    "r": 7,
+    "f": 4,
+    "p": 8,
+    "x": 7,
+    "g": 10
+   },
+   "c": [
+    "EE",
+    "LV",
+    "LT"
+   ],
+   "sec": "fund",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "dur": "Not specified",
+   "diff": "Medium",
+   "amax": null,
+   "src": [
+    "https://norden.lt/en/programme/support-programme-for-non-governmental-organisations-cooperation-between-the-nordic-and-baltic-countries/"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "nordplus",
+   "typ": "consortium",
+   "t": "Nordplus 2027 (Adult, Horizontal, Junior, Higher Education)",
+   "f": "Nordic Council of Ministers",
+   "fc": "INT",
+   "th": [
+    "edu",
+    "capacity",
+    "intl"
+   ],
+   "amt": "Project, network and mobility grants",
+   "dl": "2027-02-01T23:59:00+01:00",
+   "desc": "Education and lifelong-learning cooperation in the Nordic–Baltic region.",
+   "req": [
+    "Partners from at least 3 Nordplus countries (most actions)"
+   ],
+   "how": "Nordplus online application",
+   "contact": "Nordplus",
+   "url": "https://nordplusonline.org/",
+   "idea": "Nordplus Adult: green-skills for adult educators.",
+   "strat": "Deadline 1 Feb – partner search now.",
+   "s": {
+    "e": 10,
+    "r": 8,
+    "f": 5,
+    "p": 7,
+    "x": 6,
+    "g": 10
+   },
+   "c": [
+    "NB8"
+   ],
+   "sec": "fund",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "dur": "Not specified",
+   "diff": "Medium",
+   "amax": null,
+   "src": [
+    "https://nordplusonline.org/"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "nb-culture",
+   "typ": "consortium",
+   "t": "Nordic–Baltic Mobility Programme for Culture: Network Funding",
+   "f": "Nordic Council of Ministers · Nordic Culture Point",
+   "fc": "INT",
+   "th": [
+    "culture",
+    "capacity",
+    "intl"
+   ],
+   "amt": "Short-term up to €20,000 (max 70%); long-term up to €100,000 (max 50%)",
+   "amax": 100000,
+   "dl": "2027-02-08T15:59:00+02:00",
+   "dlt": "Round 1: 11 Jan – 8 Feb 2027; round 2: 9 Aug – 6 Sep 2027",
+   "desc": "Cultural network activities (meetings, workshops, staff exchanges).",
+   "req": [
+    "Partners from at least 3 eligible Nordic/Baltic countries"
+   ],
+   "how": "Nordic Culture Point portal",
+   "contact": "Nordic Culture Point",
+   "url": "https://norden.lt/en/programme/nordic-baltic-mobility-programme-for-culture-network-funding/",
+   "idea": "Network on digital culture & climate storytelling.",
+   "strat": "Medium fit.",
+   "s": {
+    "e": 10,
+    "r": 5,
+    "f": 6,
+    "p": 7,
+    "x": 6,
+    "g": 10
+   },
+   "c": [
+    "NB8"
+   ],
+   "sec": "fund",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "dur": "Not specified",
+   "diff": "Medium",
+   "src": [
+    "https://norden.lt/en/programme/nordic-baltic-mobility-programme-for-culture-network-funding/"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "kik",
+   "typ": "direct",
+   "t": "KIK Environmental Programme (environmental awareness & co-financing)",
+   "f": "Environmental Investment Centre (KIK), Estonia",
+   "th": [
+    "climate",
+    "env",
+    "edu",
+    "green"
+   ],
+   "amt": "Varies by programme",
+   "st": "confirm",
+   "dlt": "Several programme lines are 'in preparation'; watch KIK for new rounds.",
+   "desc": "Environmental education, co-financing for LIFE/Interreg projects, green-technology awareness for pupils.",
+   "req": [
+    "Estonian organisation"
+   ],
+   "how": "kik.ee",
+   "contact": "KIK",
+   "url": "https://kik.ee/en",
+   "idea": "Green-technology awareness programme for pupils (Solar4Future+ content).",
+   "strat": "Very strong thematic fit.",
+   "s": {
+    "e": 10,
+    "r": 10,
+    "f": 6,
+    "p": 5,
+    "x": 7,
+    "g": 10
+   },
+   "c": [
+    "EE"
+   ],
+   "sec": "fund",
+   "fc": "EE",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "dur": "Not specified",
+   "diff": "Medium",
+   "amax": null,
+   "src": [
+    "https://kik.ee/en"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "kulka",
+   "typ": "direct",
+   "t": "Cultural Endowment of Estonia (Kultuurkapital)",
+   "f": "Eesti Kultuurkapital",
+   "th": [
+    "culture",
+    "community"
+   ],
+   "amt": "Grants for cultural projects, events and travel",
+   "st": "rolling",
+   "dlt": "Four application rounds a year",
+   "desc": "Grants in culture, arts, sport and folk culture.",
+   "req": [
+    "Apply to the relevant field endowment"
+   ],
+   "how": "kulka.ee e-environment",
+   "contact": "Kultuurkapital",
+   "url": "https://kulka.ee/applications/applications",
+   "idea": "Cultural events in youth programmes.",
+   "strat": "Low priority.",
+   "s": {
+    "e": 10,
+    "r": 4,
+    "f": 3,
+    "p": 3,
+    "x": 8,
+    "g": 10
+   },
+   "c": [
+    "EE"
+   ],
+   "sec": "fund",
+   "fc": "EE",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "dur": "Not specified",
+   "diff": "Medium",
+   "amax": null,
+   "src": [
+    "https://kulka.ee/applications/applications"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "estdev",
+   "typ": "direct",
+   "t": "ESTDEV: global education & awareness-raising projects",
+   "f": "Estonian Centre for International Development (ESTDEV)",
+   "th": [
+    "edu",
+    "climate",
+    "sdg",
+    "intl"
+   ],
+   "amt": "Project grants (2026: seven projects shared about €366,000)",
+   "cof": "Usually 5%",
+   "st": "recurring",
+   "dlt": "Annual call; ESTDEV also runs country calls (e.g. Ukraine, Moldova, Armenia).",
+   "desc": "Global development and sustainability awareness in Estonia; development projects abroad.",
+   "req": [
+    "Estonian organisation"
+   ],
+   "how": "estdev.ee",
+   "contact": "ESTDEV",
+   "url": "https://estdev.ee/en",
+   "idea": "Global-education programme on climate justice; ESTDEV country calls for work with partners in Moldova/Armenia.",
+   "strat": "Strong fit; watch next call.",
+   "s": {
+    "e": 10,
+    "r": 9,
+    "f": 6,
+    "p": 6,
+    "x": 7,
+    "g": 10
+   },
+   "c": [
+    "EE"
+   ],
+   "sec": "fund",
+   "fc": "EE",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "dur": "Not specified",
+   "diff": "Medium",
+   "amax": null,
+   "src": [
+    "https://estdev.ee/en"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "integr",
+   "typ": "direct",
+   "t": "Integration Foundation (Integratsiooni Sihtasutus) calls",
+   "f": "Integratsiooni Sihtasutus",
+   "th": [
+    "inclusion",
+    "culture",
+    "community"
+   ],
+   "amt": "Varies by call",
+   "st": "confirm",
+   "dlt": "Several calls a year.",
+   "desc": "Integration, Estonian language and culture, national minority cultures.",
+   "req": [
+    "Estonian organisation"
+   ],
+   "how": "integratsioon.ee",
+   "contact": "Integration Foundation",
+   "url": "https://www.integratsioon.ee/en",
+   "idea": "Inclusive digital-skills clubs for multilingual youth.",
+   "strat": "Medium fit.",
+   "s": {
+    "e": 10,
+    "r": 5,
+    "f": 4,
+    "p": 4,
+    "x": 7,
+    "g": 10
+   },
+   "c": [
+    "EE"
+   ],
+   "sec": "fund",
+   "fc": "EE",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "dur": "Not specified",
+   "diff": "Medium",
+   "amax": null,
+   "src": [
+    "https://www.integratsioon.ee/en"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "sm-ngo",
+   "typ": "direct",
+   "t": "Ministry of Social Affairs: support for social and health NGOs 2027–2029",
+   "f": "Estonian Ministry of Social Affairs · RTK",
+   "th": [
+    "health",
+    "inclusion",
+    "capacity"
+   ],
+   "amt": "About €1.5 million in total for 2027–2029 across four areas",
+   "dur": "2027–2029",
+   "opens": "2026-12-11T00:00:00+02:00",
+   "dl": "2027-01-11T12:00:00+02:00",
+   "desc": "Older people's advocacy, mental-health advocacy, suicide prevention, reducing addictive behaviour.",
+   "req": [
+    "Estonian MTÜ or foundation in the social/health field"
+   ],
+   "how": "rtk.ee call page",
+   "contact": "RTK",
+   "url": "https://rtk.ee/toetused-taotlemine/taotlusvoorud/avatud-ja-suletud-taotlusvoorud",
+   "idea": "Only if IDDA Estonia works on youth digital well-being.",
+   "strat": "Low fit.",
+   "s": {
+    "e": 10,
+    "r": 3,
+    "f": 6,
+    "p": 3,
+    "x": 5,
+    "g": 10
+   },
+   "c": [
+    "EE"
+   ],
+   "sec": "fund",
+   "fc": "EE",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "diff": "Medium",
+   "amax": null,
+   "src": [
+    "https://rtk.ee/toetused-taotlemine/taotlusvoorud/avatud-ja-suletud-taotlusvoorud"
+   ],
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "life",
+   "typ": "consortium",
+   "t": "EU LIFE Programme (environment & climate action)",
+   "f": "European Commission (CINEA)",
+   "fc": "EU",
+   "th": [
+    "climate",
+    "env",
+    "energy",
+    "circular"
+   ],
+   "amt": "EU co-financing generally 60–70% (up to 95% for some)",
+   "amax": null,
+   "st": "recurring",
+   "dlt": "Annual calls under the LIFE Work Programme 2025–2027 (2026 calls published in spring 2026).",
+   "desc": "EU funding instrument for environment and climate action, incl. NGO operating grants.",
+   "req": [
+    "Coordinator established in an EU Member State or LIFE-associated country"
+   ],
+   "how": "Funding & Tenders Portal; national contact points",
+   "contact": "CINEA / national LIFE NCP",
+   "url": "https://cinea.ec.europa.eu/life/life-support-applicants_en",
+   "src": [
+    "https://cinea.ec.europa.eu/programmes/life/life-support-applicants_da",
+    "https://www.ey.com/en_be/technical/tax/tax-alerts/2026/life-2026-calls-open-601-million-for-climate-and-environment"
+   ],
+   "idea": "Climate governance & information project with Estonian lead and KIK co-financing.",
+   "strat": "Estonian entity as coordinator; Türkiye only exceptionally, at own cost.",
+   "s": {
+    "e": 10,
+    "r": 9,
+    "f": 9,
+    "p": 8,
+    "x": 4,
+    "g": 9
+   },
+   "c": [
+    "EU27"
+   ],
+   "sec": "fund",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "dur": "Not specified",
+   "diff": "Medium",
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "creative",
+   "typ": "consortium",
+   "t": "Creative Europe – European Cooperation Projects",
+   "f": "European Commission (EACEA)",
+   "fc": "EU",
+   "th": [
+    "culture",
+    "intl",
+    "digital"
+   ],
+   "amt": "Small-scale and medium-scale cooperation grants",
+   "st": "recurring",
+   "lastdl": "2026-05-05",
+   "dlt": "2026 call: deadline 5 May 2026 (€60 million); 2027 call expected in early 2027.",
+   "desc": "Transnational cooperation in the cultural and creative sectors.",
+   "req": [
+    "Small scale: ≥3 entities from 3 participating countries"
+   ],
+   "how": "Funding & Tenders Portal",
+   "contact": "Creative Europe Desk",
+   "url": "https://culture.ec.europa.eu/node/3995",
+   "src": [
+    "https://eeas.europa.eu/delegations/moldova/2026-call-european-cooperation-projects-under-creative-europe_en",
+    "https://www.fundingprogrammesportal.gov.cy/en/call/european-cooperation-projects-en-2026/",
+    "https://creative-europe-desk.de/files/inline-files/list-3rd-country-participation_crea_en_2025.pdf"
+   ],
+   "idea": "Digital storytelling on climate with cultural partners.",
+   "strat": "Only if a culture strand is developed.",
+   "s": {
+    "e": 10,
+    "r": 4,
+    "f": 7,
+    "p": 6,
+    "x": 4,
+    "g": 9
+   },
+   "c": [
+    "EU27",
+    "IS",
+    "LI",
+    "NO",
+    "AL",
+    "AM",
+    "BA",
+    "GE",
+    "MK",
+    "ME",
+    "MD",
+    "RS",
+    "TN",
+    "UA"
+   ],
+   "sec": "fund",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "coord": "Yes",
+   "prt": "Yes",
+   "cof": "Not specified",
+   "dur": "Not specified",
+   "diff": "Medium",
+   "amax": null,
+   "partners": "—",
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "elo": "direct",
+   "ee": {
+    "el": "direct",
+    "n": "Estonian organisations are eligible."
+   }
+  },
+  {
+   "id": "coe-cso",
+   "sec": "fund",
+   "typ": "direct",
+   "t": "Council of Europe CSO Grant: democracy & CSO engagement with the CoE",
+   "f": "Council of Europe · Civil Society Unit",
+   "fc": "INT",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "th": [
+    "democracy",
+    "civic",
+    "rights"
+   ],
+   "el": "no",
+   "coord": "Yes",
+   "prt": "?",
+   "trn": "Requires at least five years of advocacy/policy work; IDDA in Türkiye (founded 2022) does not yet meet this.",
+   "amt": "Up to €20,000 (3–4 grants; ≥5% co-financing)",
+   "amax": 20000,
+   "cof": "≥5%",
+   "dur": "1 Feb – 31 Oct 2027",
+   "dl": "2026-12-02T23:59:00+01:00",
+   "dlt": "2 December 2026",
+   "desc": "Small grants for NGOs engaging with Council of Europe standards and bodies.",
+   "req": [
+    "Legally constituted NGO in a CoE member state",
+    "≥5 years of relevant advocacy/policy work"
+   ],
+   "how": "See call document.",
+   "contact": "Council of Europe Civil Society Unit",
+   "url": "https://rm.coe.int/cso-grant-2027-call-for-proposals-en/48802eb50f",
+   "src": [
+    "https://rm.coe.int/cso-grant-2027-call-for-proposals-en/48802eb50f"
+   ],
+   "idea": "Only if the Estonian entity has 5+ years of track record.",
+   "partners": "—",
+   "strat": "Check the Estonian entity's founding date.",
+   "diff": "Medium",
+   "s": {
+    "e": 3,
+    "r": 5,
+    "f": 3,
+    "p": 5,
+    "x": 4,
+    "g": 9
+   },
+   "added": "2026-11-30",
+   "ver": "2026-11-30",
+   "c": [
+    "COE"
+   ],
+   "elo": "cond",
+   "ee": {
+    "el": "cond",
+    "n": "Council of Europe member – eligible only if the organisation has 5+ years of advocacy/policy work."
+   }
   }
  ],
  "na": [
-  {
-   "t": "CERV (Citizens, Equality, Rights and Values)",
-   "why": "Türkiye does not participate in CERV; only organisations in participating countries can receive funding.",
-   "url": "https://commission.europa.eu/funding-tenders/find-funding/eu-funding-programmes/citizens-equality-rights-and-values-programme_en"
-  },
-  {
-   "t": "Creative Europe",
-   "why": "Türkiye participated in 2014–2020 but is not among the 2021–2027 participating countries; Turkish organisations can at most join as non-funded partners.",
-   "url": "https://culture.ec.europa.eu/node/3845",
-   "src": "https://www.ab.gov.tr/49765_en.html"
-  },
-  {
-   "t": "LIFE Programme",
-   "why": "Türkiye is not associated to LIFE. Entities from non-associated third countries may participate only exceptionally and in principle bear their own costs.",
-   "url": "https://cinea.ec.europa.eu/programmes/life/life-support-applicants_fi"
-  },
   {
    "t": "USAID",
    "why": "USAID ceased to implement foreign assistance on 1 July 2025; remaining functions moved to the U.S. State Department.",
@@ -3585,18 +5148,8 @@
   },
   {
    "t": "KOICA Civil Society Cooperation Program",
-   "why": "Supports Korean CSOs' development work in KOICA's core partner countries; no route for a Turkish NGO as applicant (partner route only via a Korean NGO).",
+   "why": "Supports Korean CSOs' development work in KOICA's core partner countries; only reachable as a partner of a Korean NGO.",
    "url": "https://forest-finance.un.org/node/1121"
-  },
-  {
-   "t": "Nordplus / Nordic–Baltic NGO programmes",
-   "why": "Restricted to Nordic and Baltic countries; previously listed because of IDDA's Estonia link – not open to a Türkiye-registered NGO.",
-   "url": "https://www.nordplusonline.org/"
-  },
-  {
-   "t": "EEA & Norway Grants",
-   "why": "Türkiye is not a beneficiary country.",
-   "url": "https://eeagrants.org/"
   },
   {
    "t": "Kunming Biodiversity Fund",
@@ -3605,14 +5158,8 @@
   },
   {
    "t": "Asian Development Bank, African Development Bank, IDB, CAF",
-   "why": "No open grant calls for foreign NGOs were found; these banks mainly finance governments in member countries. Not verified as accessible – only via implementing partners.",
-   "url": "",
-   "src": ""
-  },
-  {
-   "t": "Council of Europe CSO Grant 2027",
-   "why": "Requires 5+ years of advocacy/policy work; IDDA (founded 2022) is not yet eligible.",
-   "url": "https://rm.coe.int/cso-grant-2027-call-for-proposals-en/48802eb50f"
+   "why": "No open grant calls for foreign NGOs were found; these banks mainly finance governments in member countries – only reachable as an implementing partner (not verified).",
+   "url": ""
   }
  ]
 }
