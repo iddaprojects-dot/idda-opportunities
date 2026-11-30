@@ -1,4 +1,12 @@
-# Weekly update runbook – IDDA Opportunities
+# Weekly update runbook – IDDA Opportunities & Grants hub
+
+This repository feeds two pages:
+- **Opportunities for young people** (`data.json` → `youth` list) – https://idda-erasmus.com/opportunities/
+- **Grants for organisations hub** (`grants.json`) – https://idda-erasmus.com/grants-for-organisations/ (internal, password-protected).
+
+The old `org` list in `data.json` is **no longer shown** on the website. Do not add new organisation grants there; put them in `grants.json` (see Part B).
+
+# Part A – data.json (youth)
 
 The page https://idda-erasmus.com/opportunities/ loads `data.json` from this repository
 (`https://raw.githubusercontent.com/iddaprojects-dot/idda-opportunities/main/data.json`).
@@ -62,3 +70,40 @@ pg master's/PhD, pro working/youth worker), `nat.in` / `nat.x` = allowed / exclu
 - Never invent amounts, dates or eligibility. If unsure, leave the field general and add a `dlText`/`n` note.
 - Dates: include the time zone offset from the official call; if no time is given use 23:59 local time.
 - Keep at least the existing structure; never delete the file or empty a list.
+
+
+# Part B – grants.json (Global Funding & Partnership Intelligence hub)
+
+The hub is curated for an NGO **registered in Türkiye** (IDDA). Eligibility is the most important field.
+
+## Each weekly run (Part B)
+1. **Do not delete closed calls.** The page moves items with a past `dl` to the Archive automatically. For annual calls whose round has closed, set `st:"recurring"`, keep the old deadline in `lastdl`, remove `dl`, and describe the expected next round in `dlt`.
+2. **Re-check** items with `st` = `upcoming`, `recurring` or `confirm` and items closing in ≤30 days on their official pages; set `dl` when a fixed deadline is published; record extensions.
+3. **Search for new calls** (official sources only; aggregators only to discover): Türkiye first (EU Delegation & siviltoplumsektoru.ab.gov.tr, Council of Europe Ankara, UNDP/UN Women/UNFPA Türkiye, embassies in Ankara/Istanbul, ministries, development agencies, TÜBİTAK, Turkish foundations, STGM), then EU programmes open to Türkiye (Erasmus+, ESC, Horizon Europe, Digital Europe, Interreg NEXT), then global foundations, UN funds, corporate programmes, awards, networks. Search in English and Turkish (and German/French for embassy schemes). Cover all continents over time.
+4. **Verify eligibility for a Türkiye-registered NGO** against the official guidelines and classify `el`:
+   `direct` (IDDA can lead) · `partner` (consortium partner) · `cond` (conditions/confirmation needed – say exactly which) · `route` (sponsorship/partnership, not a grant).
+   If IDDA **cannot** participate, do not add it to `items`; add a short entry to `na` with the reason and source.
+5. Keep the **official publication date** in `pub` (never use the day you found it). `added` = first day in the hub; `ver` = day you last checked.
+6. Update `updated` to today. Run `python3 tools/validate_grants.py` (and `python3 tools/validate.py`). Fix all errors.
+7. In the weekly summary, list: new items (title, deadline, eligibility), deadline changes, items closing in 14 days, and newly archived items.
+
+## Item format (grants.json → items)
+```json
+{"id":"unique-id","sec":"fund|partner|corp|grow",
+ "typ":"direct|consortium|embassy|corporate|foundation|award|institutional|tech|network|membership|probono|representation",
+ "t":"title","f":"funding organisation","fc":"ISO2 of funder country, or EU, or INT",
+ "cont":"EU|AS|AF|NA|SA|OC|GL (funder's continent; GL = global/UN)","reg":["continents where partners/activities can be"],
+ "th":["climate","env","energy","circular","green","edu","vet","he","youth","digital","ai","dskills","dinnov","socinn","inclusion","civic","democracy","rights","media","medialit","entre","startups","rnd","gender","women","intl","capacity","culture","sdg","health","rural","community"],
+ "el":"direct|partner|cond|route","trn":"eligibility assessment for a Turkish NGO, with the reason",
+ "coord":"Yes|No|?","prt":"Yes|No|?",
+ "amt":"official amount text","amax":12345,"cof":"co-financing","dur":"duration",
+ "pub":"YYYY-MM-DD","added":"YYYY-MM-DD","ver":"YYYY-MM-DD",
+ "opens":"optional ISO","dl":"ISO 8601 with offset, or omit","st":"rolling|ongoing|recurring|upcoming|confirm (when no dl)",
+ "lastdl":"YYYY-MM-DD (recurring)","dlt":"deadline / next-round explanation",
+ "desc":"official description (short)","req":["key requirements"],"how":"how to apply","contact":"official contact",
+ "url":"official page","portal":"optional application portal","src":["official source URLs used"],
+ "idea":"IDDA project idea (our recommendation)","partners":"suggested partners","strat":"next action","diff":"Low|Medium|High",
+ "s":{"e":0,"r":0,"f":0,"p":0,"x":0,"g":0}}
+```
+`s` = sub-scores 0–10: e eligibility (direct 10, partner 8, cond 4–7, route 5), r relevance to IDDA, f funding potential, p strategic partnership value, x feasibility, g geographical relevance. The page adds the "time before deadline" score and computes the weighted total (25/20/15/15/10/5/10).
+`amax` is an approximate maximum in EUR, only for sorting; use null if unknown. Write "Not specified" rather than guessing.
