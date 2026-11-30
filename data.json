@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-25",
+ "checked": "2026-11-30",
  "org": [
   {
    "id": "coe-env",
@@ -121,7 +121,7 @@
    "title": "Erasmus+ Cooperation Partnerships (KA220)",
    "funder": "European Union · Türkiye National Agency / HARNO (Estonia)",
    "emoji": "🤝",
-   "deadline": "2027-03-09T17:00:00+01:00",
+   "deadline": "2027-03-09T12:00:00+01:00",
    "next": "",
    "amount": "€120,000, €250,000 or €400,000 (lump sum)",
    "who": "Any organisation in an Erasmus+ programme country (incl. Türkiye and Estonia): NGOs, schools, universities, municipalities, companies.",
@@ -137,7 +137,7 @@
     "digital",
     "climate"
    ],
-   "how": "Submit through your National Agency (Türkiye Ulusal Ajansı or HARNO in Estonia). Check your National Agency for the exact submission time.",
+   "how": "Submit through your National Agency (Türkiye Ulusal Ajansı or HARNO in Estonia) by 9 March 2027, 12:00 Brussels time.",
    "tip": "IDDA's core instrument (like Solar4Future+). Start partner search and concept now; aim to finalise by mid-February.",
    "url": "https://erasmus-plus.ec.europa.eu/",
    "links": [
@@ -160,8 +160,8 @@
    "title": "Erasmus+ Small-scale Partnerships (KA210)",
    "funder": "European Union · National Agencies",
    "emoji": "🌱",
-   "deadline": "",
-   "dlText": "Expected March 2027 (round 1) and October 2027 (round 2)",
+   "deadline": "2027-03-09T12:00:00+01:00",
+   "dlText": "Round 1: 9 March 2027, 12:00 Brussels time; round 2: 5 October 2027 (Erasmus+ 2027 call)",
    "next": "",
    "amount": "€30,000 or €60,000 (lump sum)",
    "who": "Organisations in Erasmus+ programme countries; designed for newcomers and smaller organisations.",
@@ -188,9 +188,7 @@
      "🇪🇪 HARNO (Estonia)",
      "https://harno.ee/"
     ]
-   ],
-   "st": "upcoming",
-   "badge": "Expected Mar 2027"
+   ]
   },
   {
    "id": "ka15x",
@@ -201,8 +199,8 @@
    "title": "Erasmus+ Youth Exchanges, Youth Worker Mobility & Youth Participation (KA152 / KA153 / KA154)",
    "funder": "European Union · National Agencies",
    "emoji": "✈️",
-   "deadline": "",
-   "dlText": "Next round expected February 2027 (2026 rounds were 12 February and 1 October)",
+   "deadline": "2027-02-11T12:00:00+01:00",
+   "dlText": "Round 1: 11 February 2027, 12:00 Brussels time; round 2: 5 October 2027 (Erasmus+ 2027 call)",
    "next": "",
    "amount": "Unit-cost grants for travel, stay, organisation and inclusion support",
    "who": "Youth NGOs, informal groups of young people and other organisations in programme countries.",
@@ -228,9 +226,7 @@
      "🇪🇪 HARNO (Estonia)",
      "https://harno.ee/"
     ]
-   ],
-   "st": "upcoming",
-   "badge": "Expected Feb 2027"
+   ]
   },
   {
    "id": "esc",
@@ -241,8 +237,8 @@
    "title": "European Solidarity Corps: Volunteering & Solidarity Projects",
    "funder": "European Union (2027 call: €194 million)",
    "emoji": "💛",
-   "deadline": "",
-   "dlText": "2027 call is open; first deadline expected February 2027 (2026: 18 February)",
+   "deadline": "2027-02-18T12:00:00+01:00",
+   "dlText": "Volunteering and Solidarity Projects: 18 February 2027, 12:00 Brussels time. Further rounds: Solidarity Projects 5 May; both 5 October 2027. Humanitarian Aid Volunteering: 22 April 2027, 17:00",
    "next": "",
    "amount": "Volunteering costs, pocket money, inclusion support; Solidarity Projects up to 12 months",
    "who": "Organisations with an ESC Quality Label (volunteering); groups of young people aged 18–30 (Solidarity Projects).",
@@ -259,7 +255,7 @@
    ],
    "how": "Apply via your National Agency; register young people on the European Youth Portal.",
    "tip": "Volunteers could support IDDA's climate and digital-education activities in Eskişehir.",
-   "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals",
+   "url": "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
    "links": [
     [
      "🇹🇷 Türkiye National Agency",
@@ -269,9 +265,7 @@
      "🇪🇪 HARNO (Estonia)",
      "https://harno.ee/"
     ]
-   ],
-   "st": "upcoming",
-   "badge": "Expected Feb 2027"
+   ]
   },
   {
    "id": "se-ist",
@@ -343,7 +337,7 @@
    "funder": "Bursa Eskişehir Bilecik Development Agency",
    "emoji": "🏛️",
    "deadline": "",
-   "dlText": "Yearly programme; the 2026 programme was announced on 9 February 2026; 2027 expected in early 2027",
+   "dlText": "The 2026 programme is still open until 31 December 2026, 23:59 (last round TR41-26-TD06); 2027 programme expected in early 2027",
    "next": "",
    "amount": "In-kind training and consultancy support",
    "who": "Public bodies, local authorities, NGOs and other non-profit institutions in the TR41 region.",
@@ -650,7 +644,7 @@
    "title": "Digital Democracy Initiative & CIVICUS Crisis Response Fund: Digital Resiliency Grants",
    "funder": "CIVICUS · co-funded by Denmark and the EU",
    "emoji": "🛡️",
-   "deadline": "2026-12-31T23:59:00Z",
+   "deadline": "",
    "amount": "Up to USD 10,000 (rapid response)",
    "who": "Civil society actors facing urgent digital or civic-space threats, in countries whose civic space is rated 'obstructed' or 'repressed' by the CIVICUS Monitor.",
    "req": [
@@ -664,7 +658,10 @@
    ],
    "how": "Apply via the CIVICUS Digital Resiliency Grants page.",
    "tip": "Only relevant if IDDA or a partner faces an urgent digital threat; keep it in mind for emergencies.",
-   "url": "https://civicus.org/index.php/what-we-do/enabling-and-resourcing/digital-democracy-initiative/digital-resiliency-grants"
+   "url": "https://civicus.org/index.php/what-we-do/enabling-and-resourcing/digital-democracy-initiative/digital-resiliency-grants",
+   "st": "rolling",
+   "badge": "Rolling",
+   "dlText": "Applications are received at any time and reviewed on a rolling basis"
   },
   {
    "id": "jugendbruecke",
@@ -1228,6 +1225,117 @@
    "how": "Check integratsioon.ee for open calls.",
    "tip": "Ideal for inclusive youth activities that mix Estonian- and Russian-speaking young people.",
    "url": "https://www.integratsioon.ee/en"
+  },
+  {
+   "id": "ortaklasa",
+   "c": [
+    "TR"
+   ],
+   "type": "eu",
+   "title": "Ortaklaşa EU–Türkiye Cultural Partnership Call",
+   "funder": "European Union (IPA III) · run by İKSV",
+   "emoji": "🎭",
+   "deadline": "2026-12-18T17:00:00+03:00",
+   "amount": "€60,000 – €120,000 per project (70–95% of eligible costs)",
+   "who": "Non-profit CSOs in Türkiye (associations, foundations, non-profit cooperatives) whose main field in their statute is arts and culture.",
+   "req": [
+    "At least 4 partners: the Turkish lead CSO, a culture CSO from an EU member state or eligible Western Balkan country/Iceland, and one municipality on each side",
+    "At least 5% cash co-financing",
+    "Most activities and budget in Türkiye",
+    "Application in Turkish, budget in euros; one application per lead applicant"
+   ],
+   "period": "9–12 months, indicative start 1 April 2027",
+   "themes": [
+    "inclusion",
+    "education"
+   ],
+   "how": "Apply online at ortaklasa.iksv.org by 18 December 2026, 17:00 (Türkiye time). Questions until 6 December 2026.",
+   "tip": "Only if IDDA's statute lists arts and culture as a main field; otherwise IDDA could join as a partner of a Turkish culture CSO with a digital or youth-culture angle.",
+   "url": "https://ortaklasa.iksv.org/en/eu-turkiye-cultural-partnership-call/"
+  },
+  {
+   "id": "sm-ngo",
+   "c": [
+    "EE"
+   ],
+   "type": "national",
+   "title": "Ministry of Social Affairs: support for social and health NGOs 2027–2029",
+   "funder": "Estonian Ministry of Social Affairs · State Shared Service Centre (RTK)",
+   "emoji": "🩺",
+   "opens": "2026-12-11",
+   "deadline": "2027-01-11T12:00:00+02:00",
+   "amount": "About €1.5 million in total for 2027–2029 across four areas (older people's advocacy, mental health advocacy, suicide prevention, reducing addictive behaviour)",
+   "who": "Estonian non-profit associations (MTÜ) and foundations working in the social and health field.",
+   "req": [
+    "Project-based application with activities, expected results and budget",
+    "Three-year funding (2027–2029)",
+    "Fit with one of the four priority areas"
+   ],
+   "period": "2027–2029",
+   "themes": [
+    "inclusion",
+    "capacity"
+   ],
+   "how": "Check the call page on rtk.ee when the round opens on 11 December 2026 and confirm the application system and per-project limits there.",
+   "tip": "Relevant only if IDDA's Estonian organisation works on youth mental health or addiction prevention, e.g. digital well-being.",
+   "url": "https://rtk.ee/toetused-taotlemine/taotlusvoorud/avatud-ja-suletud-taotlusvoorud"
+  },
+  {
+   "id": "nb-culture",
+   "c": [
+    "NB8"
+   ],
+   "type": "regional",
+   "title": "Nordic–Baltic Mobility Programme for Culture: Network Funding",
+   "funder": "Nordic Council of Ministers · Nordic Culture Point",
+   "emoji": "🎨",
+   "opens": "2027-01-11",
+   "deadline": "2027-02-08T15:59:00+02:00",
+   "dlText": "Round 1: 11 January – 8 February 2027, 15:59 (GMT+2); round 2: 9 August – 6 September 2027",
+   "amount": "Short-term: up to €20,000 (max 70% of budget); long-term: up to €100,000 (max 50% of budget)",
+   "who": "Organisations, institutions and groups based in the Nordic or Baltic countries (incl. Estonia). Türkiye is not eligible.",
+   "req": [
+    "Partners from at least 3 eligible Nordic/Baltic countries",
+    "Network activities such as meetings, workshops and staff exchanges; no productions, tours or single events",
+    "Earliest start 8 weeks after the deadline"
+   ],
+   "period": "Up to 1 year (short-term) or up to 3 years (long-term)",
+   "themes": [
+    "capacity",
+    "education"
+   ],
+   "how": "Apply online via Nordic Culture Point's application portal.",
+   "tip": "IDDA's Estonian organisation could build a Nordic–Baltic network on youth digital culture with two partners.",
+   "url": "https://norden.lt/en/programme/nordic-baltic-mobility-programme-for-culture-network-funding/"
+  },
+  {
+   "id": "cerv-equal",
+   "c": [
+    "EU27"
+   ],
+   "type": "eu",
+   "title": "CERV 2027: Equality, non-discrimination and anti-racism (CERV-2027-EQUAL)",
+   "funder": "European Commission (CERV programme)",
+   "emoji": "⚖️",
+   "opens": "2026-12-08",
+   "deadline": "",
+   "st": "upcoming",
+   "badge": "Opens Dec 2026",
+   "dlText": "Indicative: opens 8 December 2026, deadline 20 May 2027 (from the Commission's CERV 2027 call plan). Confirm in the call document",
+   "amount": "Call budget €11.2 million (indicative); per-project amounts in the call document",
+   "who": "Organisations in EU member states and CERV-associated countries (Estonia eligible). Check eligibility in the call document once published.",
+   "req": [
+    "Projects on non-discrimination and fighting racism",
+    "Apply through the EU Funding & Tenders Portal"
+   ],
+   "period": "",
+   "themes": [
+    "inclusion",
+    "rights"
+   ],
+   "how": "Watch the EU Funding & Tenders Portal for CERV-2027-EQUAL from 8 December 2026.",
+   "tip": "IDDA's Estonian organisation could lead an anti-discrimination project on online hate speech among young people.",
+   "url": "https://commission.europa.eu/document/download/102aee1a-71f8-4253-a023-92afe71ad031_en?filename=CERV+calls+2027+V1-for+publication.pdf"
   }
  ],
  "youth": [
@@ -1572,7 +1680,7 @@
    "dlNote": "Shortlisted candidates complete a second round by 8 January 2027",
    "get": "Year-long fellowship with mentoring, a funded 10-day training in New York and Vermont (July 2027) and support for a community project in health, education or economic security",
    "who": "Young people aged 18–26 from any country",
-   "url": "https://mcwglobal.org/",
+   "url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
    "el": {
     "a": [
      18,
@@ -1644,12 +1752,9 @@
    "title": "Aspire Leaders Program 2027",
    "by": "Aspire Institute (founded at Harvard)",
    "emoji": "🎯",
-   "deadline": "",
-   "st": "upcoming",
-   "badge": "2027 dates coming",
-   "dlText": "2027 dates not yet published; places will be limited and allocated by lottery among eligible applicants. Fill in the interest form",
+   "deadline": "2027-01-10T23:59:00-05:00",
    "get": "Free online leadership programme with faculty from leading universities, then mentoring, seed funds and a global alumni network",
-   "who": "First-generation or limited-income university students and recent graduates (2026 criteria: aged 18–29)",
+   "who": "First-generation or limited-income university students and recent graduates (check age limits on the official page)",
    "url": "https://www.aspireleaders.org/",
    "el": {
     "a": [
@@ -1660,8 +1765,9 @@
      "ug",
      "grad"
     ],
-    "n": "For first-generation or limited-income students and recent graduates"
-   }
+    "n": "For first-generation or limited-income students and recent graduates; 2026 age range was 18–29"
+   },
+   "dlNote": "Official page gives 10 January 2027 without a time; apply early"
   },
   {
    "id": "alf-mya",
@@ -1714,11 +1820,11 @@
    "title": "Gates Cambridge Scholarship 2027–28",
    "by": "Gates Cambridge Trust · University of Cambridge",
    "emoji": "🎓",
-   "deadline": "2026-12-08T23:59:00Z",
-   "dlNote": "Deadline depends on your Cambridge course: 8 December 2026 or 6 January 2027",
+   "deadline": "2026-12-08T23:59:00+00:00",
+   "dlNote": "Non-US applicants: 8 December 2026 or 6 January 2027 (23:59 UK time) depending on your course; some courses close earlier",
    "get": "Full cost of a master's or PhD at Cambridge: fees, living allowance and airfare",
    "who": "Non-UK students applying to a full-time postgraduate course at Cambridge, with strong academics and social-leadership potential",
-   "url": "https://www.gatescambridge.org/",
+   "url": "https://www.gatescambridge.org/apply/timeline/",
    "el": {
     "lv": [
      "grad",
@@ -1978,6 +2084,75 @@
      18,
      26
     ]
+   }
+  },
+  {
+   "id": "cern-ss",
+   "cat": "train",
+   "title": "CERN Summer Student Programme 2027",
+   "by": "CERN",
+   "emoji": "⚛️",
+   "deadline": "2027-01-21T23:59:00+01:00",
+   "get": "About 2 months at CERN (June–September 2027) with 94 CHF per day, health insurance, travel support and a lecture programme",
+   "who": "Bachelor's or master's students (not PhD) in physics, engineering, computer science or related fields with 6 semesters of full-time study by the start; all nationalities",
+   "url": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/",
+   "el": {
+    "lv": [
+     "ug",
+     "pg"
+    ],
+    "n": "6 semesters of full-time study by the start; not open to PhD students or previous CERN summer students"
+   }
+  },
+  {
+   "id": "eth-ssrf",
+   "cat": "train",
+   "title": "ETH Zurich Student Summer Research Fellowship 2027",
+   "by": "ETH Zurich, Department of Computer Science",
+   "emoji": "💻",
+   "deadline": "2026-12-16T13:00:00+01:00",
+   "get": "Research fellowship in Zurich (2 July – 27 August 2027) with a CHF 4,000 stipend; travel and visa costs refunded",
+   "who": "Bachelor's or master's students in computer science or a related field, graduating in 2028 or later, with 2 years of study completed by the start",
+   "url": "https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html",
+   "el": {
+    "lv": [
+     "ug",
+     "pg"
+    ],
+    "n": "Computer science or related field; graduating 2028 or later"
+   }
+  },
+  {
+   "id": "itu-yab",
+   "cat": "lead",
+   "title": "ITU Secretary-General's Youth Advisory Board (2nd cohort)",
+   "by": "International Telecommunication Union (UN)",
+   "emoji": "📡",
+   "deadline": "2027-01-15T23:59:00+01:00",
+   "dlNote": "Online info sessions: 18 December 2026, 15:00 CET and 12 January 2027, 14:00 CET",
+   "get": "Advise the ITU Secretary-General and take part in ITU consultations, meetings and events (12 young leaders worldwide, 2 per ITU region)",
+   "who": "Young leaders with a track record in youth leadership and digital development",
+   "url": "https://www.itu.int/en/action/youth/Pages/itu-secretary-generals-youth-advisory-board.aspx",
+   "el": {
+    "n": "Check the age limit on the official page (the first cohort was 18–30); the role was unpaid for the first cohort"
+   }
+  },
+  {
+   "id": "yygs",
+   "cat": "lead",
+   "title": "Yale Young Global Scholars 2027 (Regular Decision)",
+   "by": "Yale University",
+   "emoji": "🏛️",
+   "deadline": "2027-01-06T23:59:00-05:00",
+   "dlNote": "Decisions by 10 March 2027",
+   "get": "Summer academic and leadership programme at Yale; need-based aid up to 100% of tuition; US$100 application fee (waiver possible)",
+   "who": "High-school students from any country (check eligibility page for age and grade)",
+   "url": "https://globalscholars.yale.edu/how-apply/application-deadlines",
+   "el": {
+    "lv": [
+     "hs"
+    ],
+    "n": "Check age and grade rules on the YYGS eligibility page"
    }
   }
  ]
