@@ -1,61 +1,6 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-07",
  "org": [
-  {
-   "id": "coe-env",
-   "c": [
-    "TR"
-   ],
-   "type": "intl",
-   "title": "Grants to Enhance Access to Environmental Justice in Türkiye",
-   "funder": "Council of Europe & European Union",
-   "emoji": "🌿",
-   "deadline": "2026-11-30T16:00:00+03:00",
-   "next": "",
-   "amount": "€20,000 – €45,000 per project (total €240,000)",
-   "who": "National and local civil society organisations registered and operating in Türkiye.",
-   "req": [
-    "Application in English",
-    "Registration certificate and statute of the CSO",
-    "Proof of bank account and recent financial records",
-    "Project for people and communities affected by pollution, environmental damage or climate-related harm"
-   ],
-   "period": "Implementation 1 January – 31 December 2027",
-   "themes": [
-    "climate",
-    "rights"
-   ],
-   "how": "Email the full application to the Council of Europe Programme Office in Ankara before the deadline (see call documents).",
-   "tip": "Strong fit for IDDA's climate work: combine environmental education with information and legal-awareness activities for affected communities.",
-   "url": "https://www.coe.int/web/ankara/-/corrigendum-extension-of-the-deadline-for-call-for-proposals-grants-to-enhance-access-to-environmental-justice-in-t%C3%BCrkiye"
-  },
-  {
-   "id": "coe-mig",
-   "c": [
-    "TR"
-   ],
-   "type": "intl",
-   "title": "Grants to Enhance Access to Justice in the Context of Migration",
-   "funder": "Council of Europe & European Union",
-   "emoji": "⚖️",
-   "deadline": "2026-11-30T16:00:00+03:00",
-   "next": "",
-   "amount": "Up to 10 grants (see call for ceilings)",
-   "who": "Civil society organisations legally constituted and operating in Türkiye.",
-   "req": [
-    "Projects improving access to justice, legal and other services for people in the context of migration",
-    "Application package sent by email with the reference CSF/GRANTS/CSO/Migration",
-    "Results expected around 15 January 2027"
-   ],
-   "period": "Projects in 2027",
-   "themes": [
-    "rights",
-    "inclusion"
-   ],
-   "how": "Send the application by email to the CoE Ankara office before 30 November 2026, 16:00 Türkiye time.",
-   "tip": "Relevant if IDDA partners with a legal-aid or refugee-support organisation; IDDA can contribute digital tools and training.",
-   "url": "https://www.coe.int/web/ankara/-/corrigendum-extension-of-the-deadline-for-call-for-proposals-grants-to-enhance-access-to-justice-legal-and-other-services-in-the-context-of-migration-in-t%C3%BCrkiye"
-  },
   {
    "id": "ncm-pf",
    "c": [
@@ -472,59 +417,6 @@
    "badge": "Expected Feb 2027"
   },
   {
-   "id": "coe-women",
-   "c": [
-    "TR"
-   ],
-   "type": "intl",
-   "title": "Grants for CSOs to Strengthen Women's Access to Justice",
-   "funder": "Council of Europe & European Union",
-   "emoji": "👩‍⚖️",
-   "deadline": "2026-11-30T16:00:00+03:00",
-   "amount": "Up to 10 grants (see budget template in the call)",
-   "who": "Civil society organisations registered and operating in Türkiye (national or local). Organisations in the pilot provinces Afyon, Bilecik, Bitlis, Burdur, Tokat and Yalova are encouraged.",
-   "req": [
-    "Awareness-raising and practical support for women in vulnerable situations seeking access to justice",
-    "Cooperation with the relevant bar association(s) is required",
-    "Application by email to the CoE Ankara office"
-   ],
-   "period": "Starts 1 February 2027, maximum 12 months",
-   "themes": [
-    "rights",
-    "inclusion"
-   ],
-   "how": "Email the application package to the Council of Europe Programme Office in Ankara before the deadline.",
-   "tip": "Bilecik is a pilot province in IDDA's TR41 region; a digital legal-literacy tool for women, built with a local bar association, would fit.",
-   "url": "https://www.coe.int/web/ankara/-/corrigendum-extension-of-the-deadline-for-call-for-proposals-grants-for-civil-soicety-organisations-to-strengthen-women-s-access-to-justice"
-  },
-  {
-   "id": "cz-trans",
-   "c": [
-    "TR"
-   ],
-   "type": "embassy",
-   "title": "Czech Embassy Ankara: Transition Promotion Programme (TRANS) 2027",
-   "funder": "Embassy of the Czech Republic in Ankara",
-   "emoji": "🇨🇿",
-   "deadline": "2026-11-30T23:59:00+03:00",
-   "amount": "CZK 100,000 – 500,000 (≈ TRY 232,600 – 1,162,800)",
-   "who": "Local non-governmental organisations in Türkiye, including local branches of international NGOs.",
-   "req": [
-    "Priorities: civil society & human rights defenders; freedom of expression & media; political and public participation; rule of law; equality & non-discrimination; human rights in labour and environmental protection",
-    "Identification Form (XLSX) in English, signed (and stamped)",
-    "Proof of legal registration and of the signatory's authority"
-   ],
-   "period": "Up to 8 months, between 1 March and 31 October 2027",
-   "themes": [
-    "democracy",
-    "rights",
-    "climate"
-   ],
-   "how": "Email the form and documents to ankara@mzv.gov.cz. Funding depends on the Czech state budget allocation.",
-   "tip": "A youth civic-participation or environmental-rights project with a digital component matches several priorities.",
-   "url": "https://mzv.gov.cz/ankara/en/bilateral_relations/call_for_proposals_transition_promotion.html"
-  },
-  {
    "id": "nl-matra",
    "c": [
     "TR"
@@ -801,33 +693,6 @@
    "how": "Follow kik.ee for open rounds.",
    "tip": "Use co-financing to cover the own contribution of an IDDA Estonia LIFE or Interreg project.",
    "url": "https://kik.ee/en"
-  },
-  {
-   "id": "coe-cso",
-   "c": [
-    "COE"
-   ],
-   "type": "intl",
-   "title": "CSO Grant to promote democracy and CSO engagement with the Council of Europe",
-   "funder": "Council of Europe · Civil Society Unit",
-   "emoji": "🏛️",
-   "deadline": "2026-12-02T23:59:00+01:00",
-   "amount": "Up to €20,000 per grant (3–4 grants; at least 5% co-financing)",
-   "who": "Legally constituted NGOs in a Council of Europe member state with at least five years of advocacy or policy work on democracy, civic space, rule of law or human rights.",
-   "req": [
-    "Project must involve participants from at least four Council of Europe member states",
-    "Only one application per organisation; INGOs and consortia are preferred",
-    "Annual report, audited accounts and proof of legal status required"
-   ],
-   "period": "1 February – 31 October 2027",
-   "themes": [
-    "democracy",
-    "rights",
-    "capacity"
-   ],
-   "how": "Email the signed application form, budget and annexes to NGO-Unit@coe.int with the subject 'Application for CSO Grant'.",
-   "tip": "IDDA could lead a four-country consortium (e.g. Türkiye, Estonia, Italy, Romania) on youth civic participation and the Reykjavik Principles.",
-   "url": "https://rm.coe.int/cso-grant-2027-call-for-proposals-en/48802eb50f"
   },
   {
    "id": "ned",
@@ -1533,7 +1398,7 @@
    "by": "European Union (Erasmus+)",
    "emoji": "🚆",
    "deadline": "",
-   "dlText": "Two rounds a year; next round expected spring 2027 (2026 rounds were in April and October)",
+   "dlText": "Two rounds a year; next round expected spring 2027 (no exact dates yet) for people born 1 July 2008 – 30 June 2009. From 2027 the UK, Albania, Bosnia and Herzegovina, Kosovo, Moldova, Montenegro and Ukraine join",
    "get": "A travel pass (mainly trains) to explore Europe for up to 30 days, plus a discount card",
    "who": "18-year-olds living in the EU or an Erasmus+ associated country (Türkiye included)",
    "url": "https://youth.europa.eu/discovereu_en",
@@ -1644,48 +1509,6 @@
       "TR"
      ]
     }
-   }
-  },
-  {
-   "id": "obama",
-   "cat": "lead",
-   "title": "Obama Foundation Leaders Europe 2027–2028",
-   "by": "Obama Foundation",
-   "emoji": "🌍",
-   "deadline": "2026-12-04T12:00:00-06:00",
-   "dlNote": "Priority deadline was 23 November; applications are still reviewed until the final deadline while places remain",
-   "get": "Free 8-month virtual leadership journey, values-based leadership training and lifelong access to the Obama Leadership Network",
-   "who": "Emerging leaders aged 24–45 from public, private and civil-society sectors in Europe (also Africa, Asia-Pacific and USA tracks)",
-   "url": "https://www.obama.org/programs/leaders/europe/",
-   "el": {
-    "a": [
-     24,
-     45
-    ],
-    "lv": [
-     "grad",
-     "pg",
-     "pro"
-    ],
-    "n": "Regional tracks: Africa, Asia-Pacific, Europe and the USA"
-   }
-  },
-  {
-   "id": "mcw",
-   "cat": "lead",
-   "title": "MCW Global Young Leaders Fellowship 2027",
-   "by": "MCW Global",
-   "emoji": "🗽",
-   "deadline": "2026-12-03T23:59:00-05:00",
-   "dlNote": "Shortlisted candidates complete a second round by 8 January 2027",
-   "get": "Year-long fellowship with mentoring, a funded 10-day training in New York and Vermont (July 2027) and support for a community project in health, education or economic security",
-   "who": "Young people aged 18–26 from any country",
-   "url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
-   "el": {
-    "a": [
-     18,
-     26
-    ]
    }
   },
   {
@@ -1963,11 +1786,11 @@
    "emoji": "🌲",
    "deadline": "",
    "st": "later",
-   "badge": "Opens June 2027",
-   "dlText": "The 2027 cohort closed on 6 October 2026; the next application normally opens in June",
+   "badge": "Opens summer 2027",
+   "dlText": "The 2027 cohort closed on 6 October 2026 (1:00 pm Pacific Time); the 2028 cohort application opens in summer 2027",
    "get": "Full funding for any Stanford graduate degree, plus leadership training",
    "who": "Graduates of any nationality who earned their bachelor's degree within the last ~7 years",
-   "url": "https://knight-hennessy.stanford.edu/",
+   "url": "https://knight-hennessy.stanford.edu/admission/before-you-apply/dates-and-deadlines",
    "el": {
     "lv": [
      "grad",
@@ -2012,8 +1835,8 @@
    "deadline": "",
    "st": "later",
    "badge": "Next: Sept 2027",
-   "dlText": "The 2027 challenges closed on 2 November 2026; new challenges usually open in September",
-   "get": "USD 10,000 grant for selected Solver teams, a share of sponsor prizes and nine months of support",
+   "dlText": "The 2027 challenges closed on 6 November 2026; new challenges usually open in September",
+   "get": "Funding for selected Solver teams, a share of sponsor prizes and nine months of support",
    "who": "Innovators and teams anywhere with a tech-based solution (climate, health, learning, economic prosperity)",
    "url": "https://solve.mit.edu/",
    "el": {
@@ -2074,10 +1897,10 @@
    "emoji": "🇺🇳",
    "deadline": "",
    "st": "rolling",
-   "badge": "Open all year",
-   "dlText": "Register your profile; assignments are advertised throughout the year",
+   "badge": "Assignments all year",
+   "dlText": "No general registration: apply to individual assignments advertised throughout the year on the UNV website",
    "get": "Paid volunteer assignments with UN agencies (allowance, travel and insurance depending on the assignment), plus online volunteering",
-   "who": "Young people aged 18–26 (must stay under 27 during service)",
+   "who": "Young people aged 18–26 (you must stay younger than 26 throughout your service)",
    "url": "https://www.unv.org/become-un-youth-volunteer",
    "el": {
     "a": [
@@ -2153,6 +1976,128 @@
      "hs"
     ],
     "n": "Check age and grade rules on the YYGS eligibility page"
+   }
+  },
+  {
+   "id": "stgallen-gic",
+   "cat": "lead",
+   "title": "St. Gallen Symposium Global Ideas Competition 2027",
+   "by": "St. Gallen Symposium (Switzerland)",
+   "emoji": "💡",
+   "deadline": "2027-02-01T23:59:00-12:00",
+   "get": "A share of the CHF 20,000 prize fund; the top 100 are invited as 'Leaders of Tomorrow' to the 56th St. Gallen Symposium (27–29 April 2027), expenses paid",
+   "who": "Master's or PhD students in any field, born in 1997 or later",
+   "url": "https://symposium.org/initiatives/global-essay-competition/",
+   "el": {
+    "lv": [
+     "pg"
+    ],
+    "n": "Enrolled in a master's-level or higher programme on 1 Feb 2027 and born 1997 or later; solution brief (max 1,000 words) plus a 3-minute video"
+   }
+  },
+  {
+   "id": "iiasa-yssp",
+   "cat": "train",
+   "title": "IIASA Young Scientists Summer Program 2027",
+   "by": "International Institute for Applied Systems Analysis (IIASA), Austria",
+   "emoji": "🔬",
+   "deadline": "2027-01-10T23:00:00+01:00",
+   "get": "3-month summer research stay (1 June – 28 August 2027) near Vienna with two IIASA supervisors",
+   "who": "PhD students worldwide whose research fits IIASA's research areas",
+   "url": "https://iiasa.ac.at/early-career/yssp-young-scientists-summer-program/application-information",
+   "el": {
+    "lv": [
+     "pg"
+    ],
+    "n": "Enrolled PhD student; full-time in-person attendance; check the funding page for your country"
+   }
+  },
+  {
+   "id": "hlf",
+   "cat": "train",
+   "title": "Heidelberg Laureate Forum 2027",
+   "by": "Heidelberg Laureate Forum Foundation (Germany)",
+   "emoji": "🧮",
+   "deadline": "2027-02-11T23:59:00+01:00",
+   "get": "One week in Heidelberg (11–18 Sept 2027) with Abel, Turing and Fields laureates; hotel and meals paid; travel grant possible",
+   "who": "Bachelor's, master's and PhD students and postdocs in mathematics or computer science",
+   "url": "https://www.heidelberg-laureate-forum.org/faq",
+   "el": {
+    "lv": [
+     "ug",
+     "grad",
+     "pg"
+    ],
+    "n": "Mathematics, computer science or a closely related field; postdocs: PhD within the last 5 years"
+   }
+  },
+  {
+   "id": "weizmann-kgsp",
+   "cat": "train",
+   "title": "Weizmann Institute Kupcinet-Getz International Summer Program 2027",
+   "by": "Weizmann Institute of Science (Israel)",
+   "emoji": "🧪",
+   "deadline": "2027-01-20T23:59:00+02:00",
+   "get": "About 8 weeks of lab research (mid-June to mid-August 2027), USD 1,100 stipend, up to USD 400 for flights, free housing and health insurance",
+   "who": "Science students (bachelor's or master's, after year 1) and recent bachelor's graduates",
+   "url": "https://info.weizmann.ac.il/kupcinet-getz-international-summer-program/",
+   "el": {
+    "lv": [
+     "ug",
+     "grad",
+     "pg"
+    ],
+    "n": "Physical, chemical or life sciences, maths or computer science; GPA about 3.6/4.0; not for PhD students"
+   }
+  },
+  {
+   "id": "nl-utrecht",
+   "cat": "scholar",
+   "title": "NL Scholarship 2027–28 at Utrecht University (Master's)",
+   "by": "Utrecht University / Dutch Ministry of Education",
+   "emoji": "🎓",
+   "deadline": "2027-02-01T23:59:00+01:00",
+   "get": "€5,000, €10,000 or €15,000 for the first year of a master's starting 1 September 2027",
+   "who": "Non-EU/EEA students applying to a participating international master's at Utrecht University",
+   "url": "https://www.uu.nl/en/masters/general-information/application-and-admission/scholarships-and-grants/nl-scholarship",
+   "el": {
+    "lv": [
+     "grad"
+    ],
+    "nat": {
+     "x": [
+      "EU27",
+      "IS",
+      "LI",
+      "NO"
+     ]
+    },
+    "n": "No EU/EEA passport, pays the non-EU tuition fee, never enrolled at a Dutch institution before (exchange is fine)"
+   }
+  },
+  {
+   "id": "imagine-cup",
+   "cat": "startup",
+   "title": "Microsoft Imagine Cup 2027",
+   "by": "Microsoft",
+   "emoji": "🚀",
+   "deadline": "2027-02-28T23:59:00-06:00",
+   "get": "Up to USD 250,000 plus USD 1M in Azure credits for the champion; Top Student Startup USD 25,000; mentoring",
+   "who": "Early-stage startups (teams of up to 4, aged 18+), with a student-startup category",
+   "url": "https://imaginecup.microsoft.com/",
+   "el": {
+    "a": [
+     18,
+     null
+    ],
+    "nat": {
+     "x": [
+      "CU",
+      "IR",
+      "KP"
+     ]
+    },
+    "n": "Registered startup founded on or after 2 Nov 2024, not past Series B; must use Azure services; US sanctions rules apply"
    }
   }
  ]

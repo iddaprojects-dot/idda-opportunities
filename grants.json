@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "items": [
   {
    "id": "ka220",
@@ -236,9 +236,8 @@
    "amax": 300000,
    "cof": "Not specified",
    "dur": "12–36 months",
-   "pub": "",
-   "st": "upcoming",
-   "dlt": "2026 rounds closed (Sub-Saharan Africa strand: 26 Feb 2026). 2027 deadline expected in Feb–Mar 2027 – check the 2027 Programme Guide.",
+   "pub": "2026-11-18",
+   "dlt": "2027 call (ERASMUS-YOUTH-2027-CB): opens 2 December 2026, deadline 2 March 2027, 17:00 Brussels time – confirm on the Funding & Tenders Portal.",
    "desc": "International cooperation projects that strengthen youth organisations and youth work in partner regions; 59 new projects were funded in Sept 2026.",
    "req": [
     "Multilateral partnership with organisations from eligible regions",
@@ -251,7 +250,9 @@
    "src": [
     "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-youth",
     "https://www.alda-europe.eu/call/erasmus-call-capacity-building-in-the-field-of-youth-in-sub-saharan-africa-erasmus-youth-2026-cb-ssa/",
-    "https://erasmus-plus.ec.europa.eu/whats-new/news/funding-agreed-for-59-new-youth-projects-between-countries-in-the-eus-neighbourhood-and-sub-saharan-africa"
+    "https://erasmus-plus.ec.europa.eu/whats-new/news/funding-agreed-for-59-new-youth-projects-between-countries-in-the-eus-neighbourhood-and-sub-saharan-africa",
+    "https://erasmus-plus.ec.europa.eu/erasmus-programme-guide",
+    "https://euneighbourseast.eu/"
    ],
    "idea": "Türkiye–Africa 'Green Youth Entrepreneurship' capacity project with youth NGOs in East/West Africa.",
    "partners": "Youth NGOs in Kenya/Ghana/Senegal; one EU partner.",
@@ -266,7 +267,7 @@
     "g": 7
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "ERASMUS"
    ],
@@ -280,7 +281,9 @@
     "NE",
     "NS",
     "SSA"
-   ]
+   ],
+   "dl": "2027-03-02T17:00:00+01:00",
+   "opens": "2026-12-02"
   },
   {
    "id": "ve",
@@ -313,7 +316,7 @@
    "cof": "Not specified",
    "dur": "Not specified",
    "st": "upcoming",
-   "dlt": "2026 deadline was 26 March 2026; 2027 deadline expected around March 2027 (check 2027 Guide).",
+   "dlt": "2026 deadline was 26 March 2026. For 2027 the Virtual Exchanges topics are expected to open in July 2027 with a deadline in October 2027 – not yet confirmed on the Funding & Tenders Portal.",
    "desc": "Online people-to-people exchanges between young people in Europe and partner regions.",
    "req": [
     "Partners from eligible third-country regions"
@@ -338,7 +341,7 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "ERASMUS"
    ],
@@ -650,8 +653,7 @@
    "amax": null,
    "cof": "Depends on action type",
    "dur": "Usually 36–48 months",
-   "st": "upcoming",
-   "dlt": "2026–2027 Work Programme: 2027 topics (e.g. HORIZON-CL2-2027-…) – deadlines vary by topic; check the Funding & Tenders Portal.",
+   "dlt": "Cluster 2 call HORIZON-CL2-2027-01 (single stage, incl. DEMOCRACY topics): opens 13 May 2027, deadline 23 September 2027, 17:00 Brussels. Two-stage call HORIZON-CL2-2027-02: opens 2 March 2027, stage 1 on 4 May 2027, stage 2 on 30 September 2027.",
    "desc": "EU research & innovation programme; social-science, climate and mission calls regularly seek civil-society partners for engagement, pilots and dissemination.",
    "req": [
     "Typically 3+ entities from 3 EU/associated countries"
@@ -663,7 +665,8 @@
    "src": [
     "https://research-and-innovation.ec.europa.eu/strategy/strategy-2020-2024/europe-world/international-cooperation/association-horizon-europe/turkiye_en",
     "https://ab.gov.tr/53080_en.html",
-    "https://www.euacc.ai/calls/HORIZON-CL2-2027-01-TRANSFO-03"
+    "https://www.euacc.ai/calls/HORIZON-CL2-2027-01-TRANSFO-03",
+    "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-5-culture-creativity-and-inclusive-society_horizon-2026-2027_en.pdf"
    ],
    "idea": "Citizen-engagement and youth co-creation partner in a climate-adaptation or AI-in-education project.",
    "partners": "TUM (existing partner) and Turkish universities.",
@@ -678,7 +681,7 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "HORIZON"
    ],
@@ -686,7 +689,9 @@
    "ee": {
     "el": "partner",
     "n": "EU Member State – full participation; NGOs usually join consortia."
-   }
+   },
+   "dl": "2027-09-23T17:00:00+02:00",
+   "opens": "2027-05-13"
   },
   {
    "id": "digital-europe",
@@ -739,7 +744,7 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "DEPL"
    ],
@@ -861,7 +866,7 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "COSTM"
    ],
@@ -926,7 +931,7 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "BSB"
    ],
@@ -1024,7 +1029,7 @@
    "dur": "6–12 months",
    "pub": "2026-07-23",
    "dl": "2026-11-30T16:00:00+03:00",
-   "dlt": null,
+   "dlt": "Deadline extended to 30 November 2026, 16:00 (Türkiye time); now closed.",
    "desc": "EU–Council of Europe joint programme grants for Turkish CSOs.",
    "req": [
     "Registered and operating in Türkiye"
@@ -1048,7 +1053,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -1107,7 +1112,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -1142,8 +1147,8 @@
    "cof": "Co-financing principle applies",
    "dur": "6–12 months",
    "pub": "2026-07-22",
-   "dl": "2026-10-01T16:00:00+03:00",
-   "dlt": null,
+   "dl": "2026-11-30T16:00:00+03:00",
+   "dlt": "Deadline extended by corrigendum to 30 November 2026, 16:00 (Türkiye time); now closed.",
    "desc": "EU–Council of Europe joint programme grants for Turkish CSOs.",
    "req": [
     "Registered and operating in Türkiye"
@@ -1167,7 +1172,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -1230,7 +1235,7 @@
     "g": 9
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "COE"
    ],
@@ -1381,16 +1386,16 @@
     "edu",
     "capacity"
    ],
-   "el": "cond",
+   "el": "no",
    "coord": "?",
    "prt": "Yes",
-   "trn": "Eligibility requires confirmation: recent calls covered EU member states and Western Balkan candidates; Türkiye's eligibility as implementing country must be checked in the next call.",
+   "trn": "Not open to organisations registered in Türkiye: EUKI covers the EU plus Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia.",
    "amt": "€120,000 – €1,000,000",
    "amax": 1000000,
    "cof": "Not specified",
    "dur": "Up to 36 months",
    "st": "recurring",
-   "dlt": "One call for project ideas per year (two-step).",
+   "dlt": "Annual two-step call for project ideas. No dates for the 10th call yet; the funder warns that the draft 2027 German budget cuts EUKI funding.",
    "desc": "German climate funding for European cooperation projects.",
    "req": [
     "Check eligible countries each call"
@@ -1406,7 +1411,7 @@
    "strat": "Partner with an EU-based lead if Türkiye is not eligible.",
    "diff": "High",
    "s": {
-    "e": 5,
+    "e": 8,
     "r": 9,
     "f": 9,
     "p": 7,
@@ -1414,10 +1419,15 @@
     "g": 7
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "EU27",
-    "WB6"
+    "AL",
+    "BA",
+    "XK",
+    "ME",
+    "MK",
+    "RS"
    ],
    "elo": "direct",
    "ee": {
@@ -1509,9 +1519,8 @@
    "amax": 20000,
    "cof": "Not specified",
    "dur": "2027",
-   "pub": "2026-11-03",
-   "dl": "2026-11-30T23:59:00+03:00",
-   "dlt": "30 November 2026",
+   "pub": "2026-10-30",
+   "dlt": "2027 round closed on 30 November 2026 (297 applications received). Annual call; next round expected around October–November 2027 (based on earlier rounds, not officially announced).",
    "desc": "Projects promoting democratic values, human rights, civic participation and the rule of law.",
    "req": [
     "Identification form"
@@ -1536,7 +1545,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -1544,7 +1553,9 @@
    "ee": {
     "el": "no",
     "n": "This programme is only for organisations in Türkiye."
-   }
+   },
+   "st": "recurring",
+   "lastdl": "2026-11-30"
   },
   {
    "id": "se-ist",
@@ -1600,7 +1611,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -1662,7 +1673,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -1693,7 +1704,7 @@
    "coord": "Yes",
    "prt": "?",
    "trn": "Local civil society organisations in Türkiye are the main recipients.",
-   "amt": "Typically CAD 30,000–60,000 (2026 call, per secondary source)",
+   "amt": "Typically CAD 30,000 – 60,000",
    "amax": 40000,
    "cof": "Not specified",
    "dur": "Until Feb 2027 (1-year) or Feb 2028 (2-year)",
@@ -1710,7 +1721,8 @@
    "url": "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/turkiye.aspx?lang=eng",
    "src": [
     "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/turkiye.aspx?lang=eng",
-    "https://www2.fundsforngos.org/?p=444366"
+    "https://www2.fundsforngos.org/?p=444366",
+    "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/turkiye.aspx?lang=fra"
    ],
    "idea": "Digital skills for young women in TR41 ('growth that works for everyone').",
    "partners": "—",
@@ -1725,7 +1737,7 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "DEV"
    ],
@@ -1849,7 +1861,7 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "ALL"
    ],
@@ -1972,7 +1984,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -2069,7 +2081,7 @@
    "cof": "Not specified",
    "dur": "Short projects",
    "st": "recurring",
-   "dlt": "4007 11th call: opened 30 Jan 2026, closed 6 Mar 2026; 4004 20th call published in 2026. Next calls expected early 2027.",
+   "dlt": "4004 Nature Education & Science Schools – 20th call: published 13 November 2026, deadline 14 December 2026, 17:30 (Türkiye time); check in the call text whether associations can apply. 4007 11th call closed 2 March 2026.",
    "desc": "Supports nature/science education schools and science festivals for the public.",
    "req": [
     "Online via TÜBİTAK systems"
@@ -2095,7 +2107,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -2192,7 +2204,7 @@
    "dur": "3 years",
    "st": "recurring",
    "lastdl": "2026-02-27",
-   "dlt": "2026 window: 9–27 February 2026. Next open call expected early 2027 (pattern).",
+   "dlt": "2026 call (trust-based, 3-year projects) closed 27 February 2026. Because of the multi-year design, a new call in early 2027 is uncertain.",
    "desc": "Trust-based, multi-year grants; the 2026 round focused on quality & inclusive education.",
    "req": [
     "Two-stage application on Submittable"
@@ -2217,7 +2229,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -2253,7 +2265,7 @@
    "amax": null,
    "cof": "Up to 50%",
    "dur": "Not specified",
-   "dl": "2025-12-01T23:59:00+03:00",
+   "dl": "2025-12-01T17:00:00+03:00",
    "dlt": "1 December 2025 (grantees announced)",
    "desc": "EU-funded regranting for human rights, dialogue and rights-based climate work.",
    "req": [
@@ -2279,7 +2291,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -2377,8 +2389,8 @@
    "cof": "Not specified",
    "dur": "Not specified",
    "pub": "2026-05-04",
-   "dl": "2026-08-14T17:00:00+03:00",
-   "dlt": "14 August 2026",
+   "dl": "2026-08-28T17:00:00+03:00",
+   "dlt": "Deadline extended by corrigendum to 28 August 2026, 17:00; now closed.",
    "desc": "Grants for CSOs applying business & human rights standards.",
    "req": [
     "Legal personality before 31.12.2024"
@@ -2402,7 +2414,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -2462,7 +2474,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -2491,7 +2503,7 @@
    "el": "direct",
    "coord": "Yes",
    "prt": "Yes",
-   "trn": "CSOs and business support organisations in Türkiye.",
+   "trn": "Only CSOs and business support organisations in the 11 earthquake-affected provinces, working with local authorities.",
    "amt": "Not specified",
    "amax": null,
    "cof": "Not specified",
@@ -2522,7 +2534,7 @@
     "g": 10
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "TR"
    ],
@@ -2644,7 +2656,7 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "DEV"
    ],
@@ -2930,8 +2942,8 @@
    "amax": null,
    "cof": "None",
    "dur": "—",
-   "st": "recurring",
-   "dlt": "Annual competition; next edition dates not yet announced.",
+   "st": "confirm",
+   "dlt": "The official page still shows the 2024 edition (deadline 11 June 2024); no newer edition has been announced.",
    "desc": "Prize competition for social innovators; themes change each year.",
    "req": [
     "Activities in EU/associated country"
@@ -2955,7 +2967,7 @@
     "g": 8
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "HORIZON"
    ],
@@ -4244,7 +4256,7 @@
    ],
    "amt": "Call budget €11.2 million (indicative)",
    "st": "upcoming",
-   "dlt": "Indicative: opens 8 December 2026, deadline 20 May 2027 (Commission CERV 2027 plan) – confirm in call document.",
+   "dlt": "Indicative: opens 8 December 2026, deadline 20 May 2027 (Commission CERV 2027 plan) – confirm the time in the call document once published.",
    "desc": "Projects on non-discrimination and fighting racism.",
    "req": [
     "Funding & Tenders Portal"
@@ -4283,7 +4295,7 @@
    ],
    "partners": "—",
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "elo": "direct",
    "ee": {
     "el": "direct",
@@ -4305,14 +4317,14 @@
    "amax": 120000,
    "dur": "12–24 months",
    "st": "upcoming",
-   "dlt": "First strategic call closed 28 September 2026; further calls expected.",
+   "dlt": "First strategic call closed 28 September 2026. Call 3 (capacity-building grants, €25,001–40,000, total €250,000) is expected to open in February 2027; strategic projects and institutional grants expected later in 2027.",
    "desc": "Supports democracy, rule of law, human rights and civic participation in Estonia.",
    "req": [
     "Estonian non-profit association or foundation"
    ],
    "how": "Follow the fund operators' websites.",
    "contact": "Open Estonia Foundation",
-   "url": "https://oef.org.ee/en/",
+   "url": "https://eeagrants.org/en/eea-civil-society-fund-estonia",
    "idea": "Youth civic-tech participation project with a Norwegian partner.",
    "strat": "Prepare for the next call.",
    "s": {
@@ -4339,11 +4351,11 @@
    "cof": "Not specified",
    "diff": "Medium",
    "src": [
-    "https://oef.org.ee/en/"
+    "https://eeagrants.org/en/eea-civil-society-fund-estonia/calls/taotlusvoorude-ajakava"
    ],
    "partners": "—",
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "elo": "direct",
    "ee": {
     "el": "direct",
@@ -4402,7 +4414,7 @@
    ],
    "partners": "—",
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "elo": "direct",
    "ee": {
     "el": "direct",
@@ -4462,7 +4474,7 @@
    ],
    "partners": "—",
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "elo": "direct",
    "ee": {
     "el": "direct",
@@ -4523,7 +4535,7 @@
    ],
    "partners": "—",
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "elo": "direct",
    "ee": {
     "el": "direct",
@@ -4700,7 +4712,7 @@
    ],
    "partners": "—",
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "elo": "direct",
    "ee": {
     "el": "direct",
@@ -4718,14 +4730,14 @@
    ],
    "amt": "Grants for cultural projects, events and travel",
    "st": "rolling",
-   "dlt": "Four application rounds a year",
+   "dlt": "Fixed deadlines four times a year: 20 February, 20 May, 20 August and 20 November (23:59 Estonian time; moved to the next working day at weekends). Next: 22 February 2027.",
    "desc": "Grants in culture, arts, sport and folk culture.",
    "req": [
     "Apply to the relevant field endowment"
    ],
    "how": "kulka.ee e-environment",
    "contact": "Kultuurkapital",
-   "url": "https://kulka.ee/applications/applications",
+   "url": "https://www.kulka.ee/taotlemine",
    "idea": "Cultural events in youth programmes.",
    "strat": "Low priority.",
    "s": {
@@ -4754,11 +4766,11 @@
    "diff": "Medium",
    "amax": null,
    "src": [
-    "https://kulka.ee/applications/applications"
+    "https://www.kulka.ee/taotlemine"
    ],
    "partners": "—",
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "elo": "direct",
    "ee": {
     "el": "direct",
@@ -4997,7 +5009,7 @@
    "diff": "Medium",
    "partners": "—",
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "elo": "direct",
    "ee": {
     "el": "direct",
@@ -5129,7 +5141,7 @@
     "g": 9
    },
    "added": "2026-11-30",
-   "ver": "2026-11-30",
+   "ver": "2026-12-07",
    "c": [
     "COE"
    ],
@@ -5138,6 +5150,535 @@
     "el": "cond",
     "n": "Council of Europe member – eligible only if the organisation has 5+ years of advocacy/policy work."
    }
+  },
+  {
+   "id": "youth-together",
+   "sec": "fund",
+   "typ": "consortium",
+   "t": "Erasmus+ European Youth Together 2027 (ERASMUS-YOUTH-2027-YOUTH-TOG)",
+   "f": "European Commission / EACEA",
+   "fc": "EU",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "th": [
+    "youth",
+    "democracy",
+    "civic",
+    "inclusion",
+    "intl"
+   ],
+   "el": "direct",
+   "trn": "Türkiye is a third country associated to Erasmus+ with the same rights as Member States, so a Türkiye-registered youth NGO can coordinate or be a partner.",
+   "ee": {
+    "el": "direct",
+    "n": "Estonia is an EU Member State; Estonian organisations can lead or be partners."
+   },
+   "c": [
+    "ERASMUS"
+   ],
+   "elo": "direct",
+   "coord": "Yes",
+   "prt": "Yes",
+   "amt": "Up to €500,000 per project (call budget €9.25 million)",
+   "amax": 500000,
+   "cof": "Lump sum at 80% funding rate",
+   "dur": "Normally 24 months",
+   "pub": "2026-11-18",
+   "opens": "2026-12-02",
+   "dl": "2027-03-02T17:00:00+01:00",
+   "dlt": "2 March 2027, 17:00 Brussels time",
+   "desc": "Transnational networks of youth organisations that strengthen youth participation, democracy, inclusion and solidarity across Europe; includes re-granting to third parties.",
+   "req": [
+    "At least 5 beneficiaries from at least 5 EU Member States and/or associated countries",
+    "Not-for-profit youth NGOs or public bodies"
+   ],
+   "how": "Electronic submission on the EU Funding & Tenders Portal (EACEA).",
+   "contact": "EACEA-YOUTH@ec.europa.eu",
+   "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-3/youth-together",
+   "src": [
+    "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-3/youth-together",
+    "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries",
+    "https://www.fundingprogrammesportal.gov.cy/en/call/european-youth-together-2027-en-2026/"
+   ],
+   "idea": "European youth-participation network on digital democracy, led from Estonia or Türkiye with youth NGOs in 3+ other countries.",
+   "partners": "Existing Erasmus+ youth partners (e.g. via SALTO Otlas).",
+   "strat": "Build a 5+ country consortium in December–January; deadline 2 March.",
+   "diff": "High",
+   "s": {
+    "e": 10,
+    "r": 10,
+    "f": 9,
+    "p": 9,
+    "x": 5,
+    "g": 9
+   },
+   "added": "2026-12-07",
+   "ver": "2026-12-07"
+  },
+  {
+   "id": "eyf-ukraine",
+   "sec": "fund",
+   "typ": "direct",
+   "t": "European Youth Foundation: 2027 call for international youth activities supporting young people from Ukraine (2027.C7.A)",
+   "f": "Council of Europe – European Youth Foundation",
+   "fc": "INT",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "th": [
+    "youth",
+    "democracy",
+    "rights",
+    "inclusion",
+    "intl"
+   ],
+   "el": "cond",
+   "trn": "Türkiye is a Council of Europe member. Only youth NGOs registered and validated on the EYF platform before the deadline; a national NGO needs 3 national youth NGO partners in 3 other member states (or an international youth NGO partner), and at least one organisation must be based in Ukraine.",
+   "ee": {
+    "el": "cond",
+    "n": "Same conditions as for other member states: EYF registration and validation, 3 partners in other member states (or an international youth NGO), and a Ukrainian organisation involved."
+   },
+   "c": [
+    "COE"
+   ],
+   "elo": "cond",
+   "coord": "Yes",
+   "prt": "Yes",
+   "amt": "Up to €25,000 per activity (about €150,000 in total)",
+   "amax": 25000,
+   "cof": "Own or third-party resources required (cash, staff or in-kind)",
+   "dur": "Activity starts 1 June – 1 December 2027",
+   "pub": "2026-11-24",
+   "dl": "2027-02-15T17:00:00+01:00",
+   "dlt": "15 February 2027, 17:00 CET. Online information session 17 December 2026.",
+   "desc": "One-off international youth meetings with young people from Ukraine and other member states on democracy, access to rights, inclusive societies or youth work.",
+   "req": [
+    "Youth NGO registered and validated on support4youth.coe.int (validation can take 2 weeks)",
+    "At least one organisation based in Ukraine",
+    "Participants from at least 7 member states; at least 75% aged 30 or under"
+   ],
+   "how": "Apply on support4youth.coe.int (English or French).",
+   "contact": "eyf@coe.int (subject 2027.C7.A)",
+   "url": "https://www.coe.int/web/european-youth-foundation/-/announcing-the-2027-eyf-call-for-proposals-for-international-one-off-youth-co-operation-activities-supporting-young-people-from-ukraine-",
+   "src": [
+    "https://rm.coe.int/call-ukraine-2027/48802eec1d",
+    "https://www.coe.int/web/european-youth-foundation/-/announcing-the-2027-eyf-call-for-proposals-for-international-one-off-youth-co-operation-activities-supporting-young-people-from-ukraine-"
+   ],
+   "idea": "International youth seminar on democratic resilience with a Ukrainian youth NGO and partners from 6+ countries.",
+   "partners": "A Ukrainian youth NGO plus 3 partners from other member states.",
+   "strat": "Register/validate on the EYF platform now (takes up to 2 weeks); deadline 15 Feb.",
+   "diff": "Medium",
+   "s": {
+    "e": 7,
+    "r": 9,
+    "f": 4,
+    "p": 7,
+    "x": 6,
+    "g": 8
+   },
+   "added": "2026-12-07",
+   "ver": "2026-12-07"
+  },
+  {
+   "id": "crea-medialit",
+   "sec": "fund",
+   "typ": "consortium",
+   "t": "Creative Europe NEWS – Media Literacy 2027 (CREA-CROSS-2027-MEDIALITERACY)",
+   "f": "European Commission / EACEA",
+   "fc": "EU",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "th": [
+    "medialit",
+    "media",
+    "democracy",
+    "digital",
+    "youth"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye: Türkiye is not a Creative Europe participating country.",
+   "ee": {
+    "el": "direct",
+    "n": "Estonia is an EU Member State; Estonian organisations can lead or be partners."
+   },
+   "c": [
+    "EU27",
+    "IS",
+    "LI",
+    "NO",
+    "AL",
+    "BA",
+    "ME",
+    "MK",
+    "RS",
+    "UA"
+   ],
+   "elo": "direct",
+   "coord": "Yes",
+   "prt": "Yes",
+   "amt": "Up to €500,000 per project (call budget €3.5 million)",
+   "amax": 500000,
+   "cof": "30% (70% funding rate)",
+   "dur": "Not specified",
+   "pub": "2026-10-20",
+   "opens": "2026-10-22",
+   "dl": "2027-01-20T17:00:00+01:00",
+   "dlt": "20 January 2027, 17:00 Brussels time",
+   "desc": "Cross-border media-literacy and anti-disinformation projects.",
+   "req": [
+    "Cross-border consortium of organisations from Creative Europe countries – check the minimum in the 2027 call document"
+   ],
+   "how": "EU Funding & Tenders Portal.",
+   "contact": "Creative Europe Desk Estonia",
+   "url": "https://www.fundingprogrammesportal.gov.cy/en/call/news-media-literacy-en-2026/",
+   "src": [
+    "https://www.fundingprogrammesportal.gov.cy/en/call/news-media-literacy-en-2026/",
+    "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-cross-border-media-literacy-projects"
+   ],
+   "idea": "AI and media-literacy toolkit for young people, led from Estonia.",
+   "partners": "Media/education NGOs in other Creative Europe countries.",
+   "strat": "Estonian entity only; tight deadline (20 Jan) – join an existing consortium as partner.",
+   "diff": "High",
+   "s": {
+    "e": 10,
+    "r": 8,
+    "f": 9,
+    "p": 7,
+    "x": 3,
+    "g": 8
+   },
+   "added": "2026-12-07",
+   "ver": "2026-12-07"
+  },
+  {
+   "id": "sport-events",
+   "sec": "fund",
+   "typ": "consortium",
+   "t": "Erasmus+ Sport: Not-for-profit European sport events 2027",
+   "f": "European Commission / EACEA",
+   "fc": "EU",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "th": [
+    "inclusion",
+    "gender",
+    "youth",
+    "health"
+   ],
+   "el": "direct",
+   "trn": "Türkiye is associated to Erasmus+, so a Türkiye-registered organisation active in sport can lead or be a partner.",
+   "ee": {
+    "el": "direct",
+    "n": "Estonia is an EU Member State; Estonian organisations can lead or be partners."
+   },
+   "c": [
+    "ERASMUS"
+   ],
+   "elo": "direct",
+   "coord": "Yes",
+   "prt": "Yes",
+   "amt": "Lump sums: €200,000 (local type I), €300,000 (local type II), €450,000 (European-wide); large-scale events €1–1.5 million (call budget €12 million)",
+   "amax": 450000,
+   "cof": "Lump sum",
+   "dur": "12 or 18 months",
+   "pub": "2026-11-18",
+   "opens": "2026-11-24",
+   "dl": "2027-01-19T17:00:00+01:00",
+   "dlt": "19 January 2027, 17:00 Brussels time",
+   "desc": "European sport events promoting social inclusion, people with disabilities, gender equality, volunteering in sport and healthy lifestyles.",
+   "req": [
+    "Applicant must be active in sport",
+    "Local type I: 3–5 organisations from 3–5 countries; type II: 6+ from 6 countries; European-wide: 10+ from 10 countries"
+   ],
+   "how": "EU Funding & Tenders Portal (EACEA).",
+   "contact": "Not specified",
+   "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/not-for-profit-european-sport-events",
+   "src": [
+    "https://erasmus-plus.ec.europa.eu/es/programme-guide/part-b/key-action-2/not-for-profit-european-sport-events"
+   ],
+   "idea": "Inclusive youth sport event with grassroots clubs from 3–5 countries.",
+   "partners": "Sport clubs and youth NGOs.",
+   "strat": "Only if IDDA can show sport activity; deadline 19 Jan.",
+   "diff": "High",
+   "s": {
+    "e": 8,
+    "r": 5,
+    "f": 8,
+    "p": 5,
+    "x": 3,
+    "g": 8
+   },
+   "added": "2026-12-07",
+   "ver": "2026-12-07"
+  },
+  {
+   "id": "allianz-fdn",
+   "sec": "fund",
+   "typ": "foundation",
+   "t": "Allianz Foundation – Grants Idea Portal (rolling)",
+   "f": "Allianz Foundation",
+   "fc": "DE",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "th": [
+    "climate",
+    "civic",
+    "culture",
+    "media",
+    "democracy"
+   ],
+   "el": "direct",
+   "trn": "Türkiye is on the official list of eligible countries (Council of Europe members plus Kosovo).",
+   "ee": {
+    "el": "direct",
+    "n": "Estonia is on the official list of eligible countries."
+   },
+   "c": [
+    "COE",
+    "XK"
+   ],
+   "elo": "direct",
+   "coord": "Yes",
+   "prt": "Yes",
+   "amt": "Generally up to €300,000",
+   "amax": 300000,
+   "cof": "At least 25% from other sources, committed before the start",
+   "dur": "6–36 months",
+   "st": "rolling",
+   "dlt": "Concept notes accepted at any time; reply within 4 weeks, decisions in 2–6 months.",
+   "desc": "Funding for non-profits in three areas: Sustainable Cities, Trustworthy Information and Socially Engaged Arts.",
+   "req": [
+    "Non-profit legal entity",
+    "Activities mainly in Council of Europe member states or Kosovo",
+    "Excludes media-literacy projects, cultural education and sports events"
+   ],
+   "how": "Submit an English concept note via the Grants Idea Portal.",
+   "contact": "https://allianzfoundation.org/get-in-touch/",
+   "url": "https://allianzfoundation.org/apply",
+   "src": [
+    "https://allianzfoundation.org/apply",
+    "https://allianzfoundation.org/forms/grants-idea-portal/"
+   ],
+   "idea": "Youth-led climate adaptation and civic participation in cities.",
+   "partners": "—",
+   "strat": "Send a short concept note; secure 25% co-funding first.",
+   "diff": "Medium",
+   "s": {
+    "e": 10,
+    "r": 7,
+    "f": 8,
+    "p": 6,
+    "x": 6,
+    "g": 9
+   },
+   "added": "2026-12-07",
+   "ver": "2026-12-07"
+  },
+  {
+   "id": "wsis-prizes",
+   "sec": "grow",
+   "typ": "award",
+   "t": "WSIS Prizes 2027 (ITU)",
+   "f": "International Telecommunication Union (ITU)",
+   "fc": "INT",
+   "cont": "GL",
+   "reg": [
+    "EU",
+    "AS",
+    "AF",
+    "NA",
+    "SA",
+    "OC"
+   ],
+   "th": [
+    "digital",
+    "dskills",
+    "edu",
+    "inclusion",
+    "ai"
+   ],
+   "el": "direct",
+   "trn": "Open to all stakeholders worldwide; no country restriction.",
+   "ee": {
+    "el": "direct",
+    "n": "Open to all stakeholders worldwide; no country restriction."
+   },
+   "c": [
+    "ALL"
+   ],
+   "elo": "direct",
+   "coord": "Yes",
+   "prt": "No",
+   "amt": "Recognition only (no money)",
+   "amax": null,
+   "cof": "n/a",
+   "dur": "n/a",
+   "opens": "2026-11-30",
+   "dl": "2027-03-12T23:59:00+01:00",
+   "dlt": "12 March 2027 (no time given; 23:59 Geneva assumed). Nominees announced 5 April; public voting 5 April – 2 May 2027.",
+   "desc": "UN-level prize for projects using digital technology for development under the 18 WSIS Action Lines (e.g. e-learning, capacity building).",
+   "req": [
+    "Completed project or finished major phase with measurable impact",
+    "Submission in English",
+    "Not a previous WSIS Prize winner"
+   ],
+   "how": "Online questionnaire on the WSIS Stocktaking platform (login required).",
+   "contact": "wsis-prizes@itu.int",
+   "url": "https://www.itu.int/net4/wsis/stocktaking/prizes",
+   "src": [
+    "https://www.itu.int/net4/wsis/stocktaking/prizes"
+   ],
+   "idea": "Submit a completed digital-skills / AI-literacy project for visibility.",
+   "partners": "—",
+   "strat": "Low effort, high visibility; submit by 12 March.",
+   "diff": "Low",
+   "s": {
+    "e": 10,
+    "r": 7,
+    "f": 1,
+    "p": 6,
+    "x": 9,
+    "g": 8
+   },
+   "added": "2026-12-07",
+   "ver": "2026-12-07"
+  },
+  {
+   "id": "hundred-2028",
+   "sec": "grow",
+   "typ": "award",
+   "t": "HundrED Global Collection 2028 (K-12 education innovations)",
+   "f": "HundrED",
+   "fc": "FI",
+   "cont": "EU",
+   "reg": [
+    "EU",
+    "AS",
+    "AF",
+    "NA",
+    "SA",
+    "OC"
+   ],
+   "th": [
+    "edu",
+    "socinn",
+    "digital"
+   ],
+   "el": "direct",
+   "trn": "Open to innovations from around the world; no country restriction stated.",
+   "ee": {
+    "el": "direct",
+    "n": "Open to innovations from around the world; no country restriction stated."
+   },
+   "c": [
+    "ALL"
+   ],
+   "elo": "direct",
+   "coord": "Yes",
+   "prt": "No",
+   "amt": "Recognition only (no money)",
+   "amax": null,
+   "cof": "n/a",
+   "dur": "n/a",
+   "opens": "2026-05-28",
+   "dl": "2027-05-01T23:59:00+03:00",
+   "dlt": "1 May 2027 (no time given; 23:59 Helsinki assumed). Selected innovations notified late summer 2027.",
+   "desc": "Selects 100 impactful and scalable K-12 education innovations worldwide; selected innovations get visibility, Academy validation and a summit invitation.",
+   "req": [
+    "K-12 focus",
+    "In use for at least 1 year",
+    "Reaching more than 1,000 children, with evidence of impact"
+   ],
+   "how": "\"Submit innovation\" form on the collection page.",
+   "contact": "research@hundred.org",
+   "url": "https://hundred.org/en/collections/hundred-global-collection-2028",
+   "src": [
+    "https://hundred.org/en/collections/hundred-global-collection-2028"
+   ],
+   "idea": "Submit an established school programme (if it reaches 1,000+ children).",
+   "partners": "—",
+   "strat": "Check the 1,000-children threshold before applying.",
+   "diff": "Low",
+   "s": {
+    "e": 9,
+    "r": 6,
+    "f": 1,
+    "p": 6,
+    "x": 7,
+    "g": 8
+   },
+   "added": "2026-12-07",
+   "ver": "2026-12-07"
+  },
+  {
+   "id": "eea-csf-ua",
+   "sec": "fund",
+   "typ": "direct",
+   "t": "EEA Civil Society Fund Estonia – rolling call \"For Ukraine\"",
+   "f": "EEA & Norway Grants (Open Estonia Foundation & NENO)",
+   "fc": "NO",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "th": [
+    "inclusion",
+    "rights",
+    "community",
+    "medialit",
+    "democracy"
+   ],
+   "el": "no",
+   "trn": "Not open to organisations registered in Türkiye.",
+   "ee": {
+    "el": "direct",
+    "n": "Associations and foundations registered in Estonia can apply; partners from Iceland, Liechtenstein or Norway are encouraged."
+   },
+   "c": [
+    "EE"
+   ],
+   "elo": "direct",
+   "coord": "Yes",
+   "prt": "Yes",
+   "amt": "€10,000 – €25,000 per project (€300,000 in total)",
+   "amax": 25000,
+   "cof": "Not specified",
+   "dur": "6–12 months",
+   "st": "rolling",
+   "dlt": "Rolling – open until the funds run out.",
+   "desc": "Projects dealing with the consequences of Russia's war against Ukraine in Estonia: inclusion of refugees, human rights, social cohesion and resilience to disinformation.",
+   "req": [
+    "Association or foundation registered in Estonia"
+   ],
+   "how": "Apply via oef.egrant.ee.",
+   "contact": "Open Estonia Foundation",
+   "url": "https://eeagrants.org/en/eea-civil-society-fund-estonia/calls/rolling-call-projects-ukraine",
+   "src": [
+    "https://eeagrants.org/en/eea-civil-society-fund-estonia/calls/rolling-call-projects-ukraine"
+   ],
+   "idea": "Youth inclusion and media-literacy activities with young Ukrainians in Estonia.",
+   "partners": "Ukrainian community groups in Estonia.",
+   "strat": "Apply early – rolling until funds run out.",
+   "diff": "Low",
+   "s": {
+    "e": 10,
+    "r": 7,
+    "f": 5,
+    "p": 5,
+    "x": 8,
+    "g": 10
+   },
+   "added": "2026-12-07",
+   "ver": "2026-12-07"
   }
  ],
  "na": [
