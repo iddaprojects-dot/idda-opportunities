@@ -1,5 +1,6 @@
 {
- "updated": "2026-12-07",
+ "v": 2,
+ "updated": "2026-12-09",
  "items": [
   {
    "id": "ka220",
@@ -25,8 +26,6 @@
     "capacity"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "Türkiye is a third country associated to Erasmus+, so a Türkiye-registered NGO can coordinate and submit to the Turkish National Agency.",
    "amt": "Lump sum €120,000, €250,000 or €400,000 (per Programme Guide)",
    "amax": 400000,
@@ -51,9 +50,6 @@
     "https://www.eeas.europa.eu/sites/default/files/2025/documents/erasmus%2Binternational-2026_en_1.pdf"
    ],
    "idea": "A 'Green & AI skills for youth workers' partnership building on Solar4Future+ and CLIMACT results: open toolkit, MOOC and pilot trainings in 3 countries.",
-   "partners": "Existing consortium partners (e.g. TUM, University of Stavanger, Riga Technical University) plus one youth NGO from a widening country.",
-   "strat": "Coordinate with Turkish NA; start partner confirmations in December; use KA210 as a fallback for a smaller pilot.",
-   "diff": "High",
    "s": {
     "e": 10,
     "r": 10,
@@ -95,8 +91,6 @@
     "community"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "Open to organisations in EU and associated countries including Türkiye; designed for newcomers and smaller organisations.",
    "amt": "Lump sum €30,000 or €60,000",
    "amax": 60000,
@@ -119,9 +113,6 @@
     "https://www.um.edu.mt/rssd/researchfunding/externalfunding/outlineoferasmus2026"
    ],
    "idea": "Two-country pilot on climate-literacy micro-modules for rural youth centres (Türkiye + one partner).",
-   "partners": "One trusted EU youth NGO from past projects.",
-   "strat": "Fast, low-risk entry project; can feed a later KA220.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 9,
@@ -161,8 +152,6 @@
     "green"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "Turkish NGOs apply to the Turkish National Agency as applicants or hosts.",
    "amt": "Unit-cost grants (travel, stay, organisation, inclusion support)",
    "amax": null,
@@ -185,9 +174,6 @@
     "https://www.leargas.ie/application-process/deadlines"
    ],
    "idea": "Youth exchange tied to IDDA's 7-month programme: 'Climate & AI hackathon camp' in Türkiye as the final international camp.",
-   "partners": "Partner youth NGOs from at least 2 countries.",
-   "strat": "Use as the funding route for the final international camp.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 9,
@@ -229,8 +215,6 @@
     "entre"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "Applicants established in an EU Member State or associated country (Türkiye is associated) can coordinate with partners from Western Balkans, Neighbourhood East/South and Sub-Saharan Africa.",
    "amt": "Lump-sum grants (see Programme Guide)",
    "amax": 300000,
@@ -255,9 +239,6 @@
     "https://euneighbourseast.eu/"
    ],
    "idea": "Türkiye–Africa 'Green Youth Entrepreneurship' capacity project with youth NGOs in East/West Africa.",
-   "partners": "Youth NGOs in Kenya/Ghana/Senegal; one EU partner.",
-   "strat": "Unique Türkiye–Africa angle requested by IDDA's strategy; start partner search now.",
-   "diff": "High",
    "s": {
     "e": 10,
     "r": 8,
@@ -308,30 +289,26 @@
     "civic"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "Open to organisations from EU/associated countries (incl. Türkiye) together with partners in eligible third-country regions (incl. Sub-Saharan Africa and Latin America).",
    "amt": "See Programme Guide",
    "amax": null,
    "cof": "Not specified",
    "dur": "Not specified",
-   "st": "upcoming",
-   "dlt": "2026 deadline was 26 March 2026. For 2027 the Virtual Exchanges topics are expected to open in July 2027 with a deadline in October 2027 – not yet confirmed on the Funding & Tenders Portal.",
+   "dlt": "Opens 6 July 2027 · deadline 12 October 2027, 17:00 Brussels time",
    "desc": "Online people-to-people exchanges between young people in Europe and partner regions.",
    "req": [
     "Partners from eligible third-country regions"
    ],
    "how": "Funding & Tenders Portal.",
    "contact": "EACEA",
-   "url": "https://erasmus-plus.ec.europa.eu/",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-VIRT-EXCH-SMC",
    "src": [
+    "https://www.oph.fi/en/funding/erasmus-virtual-exchanges-higher-education-and-youth-deadline-applications-12-october-2027",
+    "https://www.euacc.ai/calls/ERASMUS-EDU-2027-VIRT-EXCH-NE",
     "https://eur-lex.europa.eu/eli/C/2025/6080/oj",
     "https://www.eeas.europa.eu/sites/default/files/2025/documents/erasmus%2Binternational-2026_en_1.pdf"
    ],
    "idea": "Digital climate-dialogue programme linking Turkish and Latin American/African youth.",
-   "partners": "Universities or youth NGOs in LatAm/Africa.",
-   "strat": "IDDA's digital platform experience is a strong fit.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 8,
@@ -341,7 +318,7 @@
     "g": 6
    },
    "added": "2026-11-30",
-   "ver": "2026-12-07",
+   "ver": "2026-12-09",
    "c": [
     "ERASMUS"
    ],
@@ -356,210 +333,9 @@
     "NS",
     "SSA",
     "LATAM"
-   ]
-  },
-  {
-   "id": "cbhe",
-   "sec": "partner",
-   "typ": "consortium",
-   "t": "Erasmus+ Capacity Building in Higher Education (CBHE) – as non-university partner",
-   "f": "EACEA",
-   "fc": "EU",
-   "cont": "EU",
-   "reg": [
-    "EU",
-    "AS",
-    "AF",
-    "SA",
-    "OC"
    ],
-   "th": [
-    "he",
-    "capacity",
-    "intl",
-    "green",
-    "digital"
-   ],
-   "el": "partner",
-   "coord": "No",
-   "prt": "Yes",
-   "trn": "Coordinators are higher education institutions; an NGO from an associated country such as Türkiye can join as a partner adding training/digital expertise.",
-   "amt": "Project grants (see Guide)",
-   "amax": null,
-   "cof": "Not specified",
-   "dur": "24–48 months",
-   "pub": "2026-11-18",
-   "dl": "2027-02-09T17:00:00+01:00",
-   "dlt": "9 February 2027, 17:00 Brussels time",
-   "desc": "University capacity-building projects with partner regions in Asia, Central Asia, Pacific, Sub-Saharan Africa, Latin America and the Caribbean.",
-   "req": [
-    "Consortium led by HEIs",
-    "Partners from eligible partner regions"
-   ],
-   "how": "Join a university-led consortium; submission via Funding & Tenders Portal.",
-   "contact": "International offices of partner universities",
-   "url": "https://erasmus-plus.ec.europa.eu/",
-   "src": [
-    "https://tu-dresden.de/forschung-transfer/news/2026-11-19-erasmus-call-2027?set_language=en",
-    "https://www.fundingprogrammesportal.gov.cy/en/call/capacity-building-in-higher-education-en-2025/"
-   ],
-   "idea": "Offer IDDA's digital-learning platform and teacher-training modules to a university consortium working with Central Asia or Latin America.",
-   "partners": "TUM, University of Stavanger, Riga Technical University – ask whether they are preparing CBHE bids.",
-   "strat": "Email partner universities this week; deadline is close.",
-   "diff": "Medium",
-   "s": {
-    "e": 8,
-    "r": 7,
-    "f": 6,
-    "p": 9,
-    "x": 6,
-    "g": 6
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ERASMUS"
-   ],
-   "elo": "partner",
-   "ee": {
-    "el": "partner",
-    "n": "Estonian NGOs can join university-led consortia as partners."
-   },
-   "cp": [
-    "WB6",
-    "NE",
-    "NS",
-    "ASIA",
-    "CA",
-    "SSA",
-    "LATAM",
-    "PAC"
-   ]
-  },
-  {
-   "id": "alliances",
-   "sec": "partner",
-   "typ": "consortium",
-   "t": "Erasmus+ Alliances for Innovation (green & digital skills)",
-   "f": "EACEA",
-   "fc": "EU",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "green",
-    "dskills",
-    "vet",
-    "he",
-    "dinnov",
-    "entre"
-   ],
-   "el": "partner",
-   "coord": "?",
-   "prt": "Yes",
-   "trn": "Organisations from associated countries (incl. Türkiye) may take part; large consortia including education providers and enterprises are required.",
-   "amt": "Large lump-sum grants (see Guide)",
-   "amax": null,
-   "cof": "Not specified",
-   "dur": "24–36 months",
-   "pub": "2026-11-18",
-   "dl": "2027-09-14T17:00:00+02:00",
-   "dlt": "14 September 2027, 17:00 Brussels time",
-   "desc": "Strategic partnerships between education and business for skills innovation.",
-   "req": [
-    "Large multi-country consortium incl. enterprises"
-   ],
-   "how": "Join a consortium; Funding & Tenders Portal.",
-   "contact": "EACEA",
-   "url": "https://erasmus-plus.ec.europa.eu/",
-   "src": [
-    "https://tu-dresden.de/forschung-transfer/news/2026-11-19-erasmus-call-2027?set_language=en"
-   ],
-   "idea": "Bring IDDA's green-skills training content to a 'Blueprint' alliance as a training/dissemination partner.",
-   "partners": "Renewable-energy companies + VET providers.",
-   "strat": "Long lead time – start conversations in Q1 2027.",
-   "diff": "High",
-   "s": {
-    "e": 8,
-    "r": 8,
-    "f": 8,
-    "p": 8,
-    "x": 4,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ERASMUS"
-   ],
-   "elo": "partner",
-   "ee": {
-    "el": "partner",
-    "n": "Estonian organisations can join as partners."
-   }
-  },
-  {
-   "id": "cove",
-   "sec": "partner",
-   "typ": "consortium",
-   "t": "Erasmus+ Centres of Vocational Excellence (CoVE)",
-   "f": "EACEA",
-   "fc": "EU",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "vet",
-    "green",
-    "dskills",
-    "rnd"
-   ],
-   "el": "partner",
-   "coord": "No",
-   "prt": "Yes",
-   "trn": "VET-led networks; an NGO can join as a partner (Türkiye is associated).",
-   "amt": "Up to €4 million per CoVE (2027 call)",
-   "amax": 4000000,
-   "cof": "Not specified",
-   "dur": "48 months",
-   "pub": "2026-11-18",
-   "dl": "2027-09-16T17:00:00+02:00",
-   "dlt": "16 September 2027",
-   "desc": "International networks of vocational excellence linked to regional skills ecosystems.",
-   "req": [
-    "VET providers at the core"
-   ],
-   "how": "Partner role in a VET-led bid.",
-   "contact": "EACEA",
-   "url": "https://erasmus-plus.ec.europa.eu/",
-   "src": [
-    "https://tu-dresden.de/forschung-transfer/news/2026-11-19-erasmus-call-2027?set_language=en",
-    "https://www.lovguiden.dk/en/det-offentlige/europa-kommissionen-press-corner/2026-11-18-erasmus-2027-eu-opens-funding-call-with-over-5-3-billion"
-   ],
-   "idea": "Solar/green-skills CoVE with a Turkish vocational school network.",
-   "partners": "Turkish VET schools + EU CoVE consortia.",
-   "strat": "Monitor; lower fit than KA220.",
-   "diff": "High",
-   "s": {
-    "e": 7,
-    "r": 6,
-    "f": 9,
-    "p": 7,
-    "x": 3,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ERASMUS"
-   ],
-   "elo": "partner",
-   "ee": {
-    "el": "partner",
-    "n": "Estonian organisations can join as partners."
-   }
+   "opens": "2027-07-06",
+   "dl": "2027-10-12T17:00:00+02:00"
   },
   {
    "id": "esc",
@@ -580,8 +356,6 @@
     "green"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "Türkiye participates in the European Solidarity Corps; applications go to the Turkish National Agency. Volunteering requires a Quality Label (continuous application).",
    "amt": "Volunteering costs, pocket money, inclusion support; Solidarity Projects lump sums",
    "amax": null,
@@ -603,9 +377,6 @@
     "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/avrupa-dayan%C4%B1%C5%9Fma-program%C4%B1-2026da-1753-milyon-avroluk-art%C4%B1r%C4%B1lm%C4%B1%C5%9F-b%C3%BCt%C3%A7e-tahsisinden-yararlanacak_tr"
    ],
    "idea": "Get an ESC Quality Label and host 2–3 international volunteers for climate-education outreach.",
-   "partners": "Sending organisations in EU countries.",
-   "strat": "Apply for the Quality Label now (continuous) so volunteering can follow.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 8,
@@ -626,135 +397,6 @@
    }
   },
   {
-   "id": "horizon",
-   "sec": "partner",
-   "typ": "consortium",
-   "t": "Horizon Europe collaborative calls (Cluster 2 society & democracy, Cluster 5 climate, EU Missions)",
-   "f": "European Commission",
-   "fc": "EU",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "rnd",
-    "climate",
-    "democracy",
-    "socinn",
-    "digital",
-    "ai",
-    "culture"
-   ],
-   "el": "partner",
-   "coord": "?",
-   "prt": "Yes",
-   "trn": "Türkiye has been fully associated to Horizon Europe since 2021, so Turkish entities participate on equal terms; NGOs usually join research consortia led by universities.",
-   "amt": "Project grants (often several €m per consortium)",
-   "amax": null,
-   "cof": "Depends on action type",
-   "dur": "Usually 36–48 months",
-   "dlt": "Cluster 2 call HORIZON-CL2-2027-01 (single stage, incl. DEMOCRACY topics): opens 13 May 2027, deadline 23 September 2027, 17:00 Brussels. Two-stage call HORIZON-CL2-2027-02: opens 2 March 2027, stage 1 on 4 May 2027, stage 2 on 30 September 2027.",
-   "desc": "EU research & innovation programme; social-science, climate and mission calls regularly seek civil-society partners for engagement, pilots and dissemination.",
-   "req": [
-    "Typically 3+ entities from 3 EU/associated countries"
-   ],
-   "how": "Join consortia via partner search; TÜBİTAK provides National Contact Points.",
-   "contact": "TÜBİTAK Horizon Europe NCPs – ufukavrupa.org.tr",
-   "url": "https://research-and-innovation.ec.europa.eu/strategy/strategy-2020-2024/europe-world/international-cooperation/association-horizon-europe/turkiye_en",
-   "portal": "https://ufukavrupa.org.tr/",
-   "src": [
-    "https://research-and-innovation.ec.europa.eu/strategy/strategy-2020-2024/europe-world/international-cooperation/association-horizon-europe/turkiye_en",
-    "https://ab.gov.tr/53080_en.html",
-    "https://www.euacc.ai/calls/HORIZON-CL2-2027-01-TRANSFO-03",
-    "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-5-culture-creativity-and-inclusive-society_horizon-2026-2027_en.pdf"
-   ],
-   "idea": "Citizen-engagement and youth co-creation partner in a climate-adaptation or AI-in-education project.",
-   "partners": "TUM (existing partner) and Turkish universities.",
-   "strat": "Register IDDA on partner-search tools; contact TÜBİTAK NCP for Cluster 2/5.",
-   "diff": "High",
-   "s": {
-    "e": 8,
-    "r": 8,
-    "f": 9,
-    "p": 9,
-    "x": 4,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-12-07",
-   "c": [
-    "HORIZON"
-   ],
-   "elo": "partner",
-   "ee": {
-    "el": "partner",
-    "n": "EU Member State – full participation; NGOs usually join consortia."
-   },
-   "dl": "2027-09-23T17:00:00+02:00",
-   "opens": "2027-05-13"
-  },
-  {
-   "id": "digital-europe",
-   "sec": "partner",
-   "typ": "consortium",
-   "t": "Digital Europe Programme – advanced digital skills & AI deployment calls",
-   "f": "European Commission",
-   "fc": "EU",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "digital",
-    "ai",
-    "dskills",
-    "dinnov"
-   ],
-   "el": "partner",
-   "coord": "?",
-   "prt": "Yes",
-   "trn": "Türkiye is associated to the Digital Europe Programme (agreement signed 1 September 2023), so eligible Turkish organisations can access calls; NGOs usually join consortia.",
-   "amt": "Varies by call",
-   "amax": null,
-   "cof": "Often required (depends on call)",
-   "dur": "Varies",
-   "st": "upcoming",
-   "dlt": "Calls published under the work programme; check the Funding & Tenders Portal and the Turkish NCP.",
-   "desc": "EU programme building digital capacities: AI, cybersecurity, advanced digital skills and digital innovation hubs.",
-   "req": [
-    "Call-specific consortium rules"
-   ],
-   "how": "NCP: Presidency Digital Transformation Office.",
-   "contact": "Digital Transformation Office (NCP)",
-   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-opens-digital-europe-programme-turkiye",
-   "src": [
-    "https://digital-strategy.ec.europa.eu/en/news/commission-opens-digital-europe-programme-turkiye",
-    "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/eu-t%C3%BCrkiye-high-level-dialogue-science-research-technology-and-innovation_en"
-   ],
-   "idea": "AI-literacy training partner in an 'advanced digital skills' consortium.",
-   "partners": "Digital innovation hubs in Türkiye and EU.",
-   "strat": "Contact the NCP for upcoming skills calls.",
-   "diff": "High",
-   "s": {
-    "e": 8,
-    "r": 9,
-    "f": 8,
-    "p": 8,
-    "x": 4,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-12-07",
-   "c": [
-    "DEPL"
-   ],
-   "elo": "partner",
-   "ee": {
-    "el": "partner",
-    "n": "EU Member State – full participation."
-   }
-  },
-  {
    "id": "policy-enlarge",
    "sec": "fund",
    "typ": "consortium",
@@ -772,8 +414,6 @@
     "dinnov"
    ],
    "el": "cond",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "Türkiye is an eligible country, but Turkish applicants need at least one partner from another enlargement country (e.g. Georgia, Moldova, Western Balkans, Ukraine).",
    "amt": "Up to €8,000 per project (80% funding); mobility grants up to €5,000",
    "amax": 8000,
@@ -792,9 +432,6 @@
     "https://ufukavrupa.org.tr/en/news/policy-enlarge-open-call-eur-300000-cross-border-research-and-innovation-cooperation-and"
    ],
    "idea": "Seed funding to prepare a Horizon proposal with a Georgian or Moldovan partner.",
-   "partners": "NGO/university in Georgia or Moldova.",
-   "strat": "Low effort, useful seed money.",
-   "diff": "Low",
    "s": {
     "e": 7,
     "r": 6,
@@ -812,68 +449,6 @@
    "ee": {
     "el": "no",
     "n": "Only for enlargement countries."
-   }
-  },
-  {
-   "id": "cost",
-   "sec": "partner",
-   "typ": "institutional",
-   "t": "COST Actions – join existing research networks (and next Open Call)",
-   "f": "COST Association",
-   "fc": "EU",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "rnd",
-    "intl",
-    "climate",
-    "digital",
-    "socinn"
-   ],
-   "el": "partner",
-   "coord": "?",
-   "prt": "Yes",
-   "trn": "Türkiye is a full COST member; researchers and innovators (including from NGOs) can join running Actions through TÜBİTAK nomination rules.",
-   "amt": "Networking costs (meetings, training schools, short missions)",
-   "amax": null,
-   "cof": "None",
-   "dur": "4 years per Action",
-   "st": "recurring",
-   "dlt": "Last Open Call collection: 28 Oct 2026. Joining existing Actions is possible any time; next collection expected around Oct 2027.",
-   "desc": "Science & technology networks; good for visibility and finding Horizon consortium partners.",
-   "req": [
-    "Nomination via national rules (TÜBİTAK)"
-   ],
-   "how": "Browse Actions on cost.eu and request to join working groups.",
-   "contact": "TÜBİTAK COST contact",
-   "url": "https://www.cost.eu/about/members/turkiye/",
-   "src": [
-    "https://www.cost.eu/uploads/2026/03/2026-1-COST_Open_Call_Announcement.pdf",
-    "https://www.cost.eu/about/members/turkiye/"
-   ],
-   "idea": "Join Actions on climate education, AI in education or citizen science.",
-   "partners": "—",
-   "strat": "Free networking route into Horizon consortia.",
-   "diff": "Low",
-   "s": {
-    "e": 8,
-    "r": 7,
-    "f": 2,
-    "p": 9,
-    "x": 9,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-12-07",
-   "c": [
-    "COSTM"
-   ],
-   "elo": "partner",
-   "ee": {
-    "el": "partner",
-    "n": "Estonia is a COST member."
    }
   },
   {
@@ -896,8 +471,6 @@
     "circular"
    ],
    "el": "cond",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "Türkiye participates and Turkish partners won the most grants in both Black Sea calls; eligibility is limited to organisations in the programme's eligible regions (check region list).",
    "amt": "Project grants (≈€1.5m EU support in example projects)",
    "amax": null,
@@ -919,9 +492,6 @@
     "https://www.eeas.europa.eu/sites/default/files/2025/documents/COOPERATION%20ACROSS%20BORDERS%20TU%CC%88RKI%CC%87YE%20Leaflet.pdf"
    ],
    "idea": "Environmental education on coastal ecosystems with a partner organisation located in an eligible coastal province.",
-   "partners": "Partner NGO/university in an eligible Turkish region.",
-   "strat": "Only via a partner located in an eligible region.",
-   "diff": "High",
    "s": {
     "e": 6,
     "r": 7,
@@ -960,8 +530,6 @@
     "inclusion"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "Calls are designed for CSOs registered in Türkiye (e.g. the PACE call for CSOs and business support organisations).",
    "amt": "Varies by call",
    "amax": null,
@@ -981,9 +549,6 @@
     "https://ab.gov.tr/54138_en.html"
    ],
    "idea": "Capacity-building of local NGOs in green & digital transition.",
-   "partners": "Local NGOs in TR41.",
-   "strat": "Subscribe to updates; prepare a ready concept.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 7,
@@ -1020,8 +585,6 @@
     "climate"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Open to CSOs registered and operating in Türkiye.",
    "amt": "Up to 10 grants",
    "amax": null,
@@ -1041,9 +604,6 @@
     "https://www.coe.int/en/web/ankara/-/call-for-proposals-grants-to-enhance-access-to-environmental-justice-in-t%C3%BCrkiye"
    ],
    "idea": "—",
-   "partners": "Bar associations (encouraged)",
-   "strat": "Watch for follow-up rounds.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 7,
@@ -1079,8 +639,6 @@
     "inclusion"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Open to CSOs registered and operating in Türkiye.",
    "amt": "Up to 10 grants",
    "amax": null,
@@ -1100,9 +658,6 @@
     "https://www.coe.int/web/ankara/-/corrigendum-extension-of-the-deadline-for-call-for-proposals-grants-to-enhance-access-to-justice-legal-and-other-services-in-the-context-of-migration-in-t%C3%BCrkiye"
    ],
    "idea": "—",
-   "partners": "Bar associations (encouraged)",
-   "strat": "Watch for follow-up rounds.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 4,
@@ -1139,8 +694,6 @@
     "rights"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Open to CSOs registered and operating in Türkiye.",
    "amt": "Up to 10 grants",
    "amax": null,
@@ -1160,9 +713,6 @@
     "https://www.coe.int/web/ankara/-/call-for-proposals-grants-for-civil-soicety-organisations-to-strengthen-women-s-access-to-justice"
    ],
    "idea": "—",
-   "partners": "Bar associations (encouraged)",
-   "strat": "Watch for follow-up rounds.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 4,
@@ -1201,8 +751,6 @@
     "civic"
    ],
    "el": "cond",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "Türkiye is a Council of Europe member; applicants must be youth NGOs registered and validated in the EYF system (check youth-led criteria).",
    "amt": "One-off activities up to €25,000; long-term projects up to €60,000",
    "amax": 60000,
@@ -1223,9 +771,6 @@
     "https://opportunitiesforyouth.org/2026/08/19/european-youth-foundation-grants-2027-council-of-europe-opens-e850000-funding-call-for-international-youth-projects/"
    ],
    "idea": "International study session on youth climate participation.",
-   "partners": "Youth NGOs from 3+ CoE countries.",
-   "strat": "Register now so IDDA is validated before the 2028 call.",
-   "diff": "Medium",
    "s": {
     "e": 7,
     "r": 8,
@@ -1246,70 +791,6 @@
    }
   },
   {
-   "id": "alf",
-   "sec": "grow",
-   "typ": "network",
-   "t": "Anna Lindh Foundation – Türkiye Network membership & Euro-Med calls",
-   "f": "Anna Lindh Foundation",
-   "fc": "INT",
-   "cont": "EU",
-   "reg": [
-    "EU",
-    "AF",
-    "AS"
-   ],
-   "th": [
-    "culture",
-    "intl",
-    "youth",
-    "civic"
-   ],
-   "el": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
-   "trn": "Türkiye is an ALF member state; calls (e.g. ALF in Motion) give priority to members of national networks.",
-   "amt": "Small grants per call (e.g. up to €2,500 in Capitals of Culture calls)",
-   "amax": 2500,
-   "cof": "Not specified",
-   "dur": "Short",
-   "st": "recurring",
-   "dlt": "Recent calls: ALF in Motion closed 5 Sept 2026; Knowledge for Action closed 23 Feb 2026.",
-   "desc": "Euro-Mediterranean network for intercultural dialogue; national network membership opens calls and partners in North Africa and the Middle East.",
-   "req": [
-    "Join ALF Türkiye network"
-   ],
-   "how": "Apply to join the Turkish national network.",
-   "contact": "ALF Türkiye Network",
-   "url": "https://alf.website/en/",
-   "src": [
-    "https://alf.website/en/alfinmotion-3/",
-    "https://alf.website/en/n-news/two-alf-turkiye-members-selected-for-alf-in-motion/",
-    "https://alf.website/en/call-for-applications-alf-knowledge-for-action-k4a/"
-   ],
-   "idea": "Euro-Med youth climate dialogue with a Moroccan or Tunisian partner.",
-   "partners": "ALF network members in North Africa.",
-   "strat": "Join the network – free visibility and partner pool.",
-   "diff": "Low",
-   "s": {
-    "e": 9,
-    "r": 7,
-    "f": 2,
-    "p": 8,
-    "x": 8,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ALFM"
-   ],
-   "elo": "direct",
-   "ee": {
-    "el": "direct",
-    "n": "Estonia is an Anna Lindh Foundation member state (national network)."
-   }
-  },
-  {
    "id": "eed",
    "sec": "fund",
    "typ": "foundation",
@@ -1327,8 +808,6 @@
     "youth"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "EED works in the European Neighbourhood, the Western Balkans and Türkiye; applications are accepted on a rolling basis.",
    "amt": "Requests usually €10,000–150,000 (no formal range)",
    "amax": 150000,
@@ -1347,9 +826,6 @@
     "https://democracyendowment.eu/support"
    ],
    "idea": "Youth civic participation through digital tools.",
-   "partners": "—",
-   "strat": "Only if IDDA develops a civic-participation strand.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 5,
@@ -1387,8 +863,6 @@
     "capacity"
    ],
    "el": "no",
-   "coord": "?",
-   "prt": "Yes",
    "trn": "Not open to organisations registered in Türkiye: EUKI covers the EU plus Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia.",
    "amt": "€120,000 – €1,000,000",
    "amax": 1000000,
@@ -1407,9 +881,6 @@
     "https://www.euki.de/en/project-funding/"
    ],
    "idea": "Climate education for municipalities with an EU partner.",
-   "partners": "German climate NGO.",
-   "strat": "Partner with an EU-based lead if Türkiye is not eligible.",
-   "diff": "High",
    "s": {
     "e": 8,
     "r": 9,
@@ -1436,66 +907,6 @@
    }
   },
   {
-   "id": "jugendbruecke",
-   "sec": "partner",
-   "typ": "foundation",
-   "t": "German–Turkish Youth Bridge (Deutsch-Türkische Jugendbrücke)",
-   "f": "Initiative of Stiftung Mercator",
-   "fc": "DE",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "youth",
-    "edu",
-    "intl",
-    "culture"
-   ],
-   "el": "partner",
-   "coord": "No",
-   "prt": "Yes",
-   "trn": "Applications are usually submitted by the German partner together with a partner organisation in Türkiye.",
-   "amt": "Funding for German–Turkish youth/school exchanges; small-project co-financing",
-   "amax": null,
-   "cof": "Varies",
-   "dur": "Varies",
-   "st": "recurring",
-   "dlt": "Several programmes with their own deadlines.",
-   "desc": "Promotes exchange between young people in Germany and Türkiye.",
-   "req": [
-    "German partner organisation"
-   ],
-   "how": "Find a German partner and apply jointly.",
-   "contact": "jugendbruecke.de",
-   "url": "https://www.jugendbruecke.de/",
-   "src": [
-    "https://www.jugendbruecke.de/"
-   ],
-   "idea": "German–Turkish youth climate-tech exchange.",
-   "partners": "German youth organisations (TUM network contacts).",
-   "strat": "Good bilateral route.",
-   "diff": "Low",
-   "s": {
-    "e": 8,
-    "r": 8,
-    "f": 4,
-    "p": 8,
-    "x": 8,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "TR"
-   ],
-   "elo": "partner",
-   "ee": {
-    "el": "no",
-    "n": "German–Turkish exchanges only."
-   }
-  },
-  {
    "id": "cz-trans",
    "sec": "fund",
    "typ": "embassy",
@@ -1512,8 +923,6 @@
     "civic"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "For projects implemented in Türkiye; local NGOs eligible.",
    "amt": "CZK 100,000 – 500,000",
    "amax": 20000,
@@ -1533,9 +942,6 @@
     "https://www.developmentaid.org/grants/view/1741156/call-for-applications-transition-promotion-programme-projects-2027-turkiye"
    ],
    "idea": "—",
-   "partners": "—",
-   "strat": "Recurring each autumn; prepare earlier next year.",
-   "diff": "Low",
    "s": {
     "e": 10,
     "r": 5,
@@ -1577,8 +983,6 @@
     "civic"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Officially registered CSOs, foundations, associations, think tanks and universities may apply; no Swedish partner required.",
    "amt": "Not stated (budget in Turkish Lira)",
    "amax": null,
@@ -1599,9 +1003,6 @@
     "https://www.swedenabroad.se/en/embassies/turkey-istanbul/current/news/call-for-application-2027/"
    ],
    "idea": "Young people's democratic participation through digital media literacy.",
-   "partners": "—",
-   "strat": "Prepare concept in spring 2027.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 7,
@@ -1641,8 +1042,6 @@
     "gender"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Turkish civil society, non-profit educational institutions and municipalities may apply.",
    "amt": "Not stated (projects up to 12 months)",
    "amax": null,
@@ -1661,9 +1060,6 @@
     "https://netherlandsandyou.nl/web/turkiye/themes/economy-and-trade/human-rights-and-rule-of-law"
    ],
    "idea": "Climate & sustainability: youth-led local climate action plans with municipalities.",
-   "partners": "Municipalities in TR41.",
-   "strat": "Prepare the video pitch in December.",
-   "diff": "Low",
    "s": {
     "e": 10,
     "r": 8,
@@ -1701,8 +1097,6 @@
     "community"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Local civil society organisations in Türkiye are the main recipients.",
    "amt": "Typically CAD 30,000 – 60,000",
    "amax": 40000,
@@ -1725,9 +1119,6 @@
     "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/turkiye.aspx?lang=fra"
    ],
    "idea": "Digital skills for young women in TR41 ('growth that works for everyone').",
-   "partners": "—",
-   "strat": "Draft concept by January.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 7,
@@ -1767,8 +1158,6 @@
     "health"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Applicants must be based in Türkiye and implement in Türkiye; national NGOs eligible.",
    "amt": "Up to USD 25,000",
    "amax": 23000,
@@ -1789,9 +1178,6 @@
     "https://turkey.embassy.gov.au/anka/Development_cooperat.html"
    ],
    "idea": "Youth climate-resilience micro-projects (earthquake/disaster resilience education).",
-   "partners": "—",
-   "strat": "Calendar reminder for Aug 2027.",
-   "diff": "Low",
    "s": {
     "e": 10,
     "r": 9,
@@ -1829,8 +1215,6 @@
     "entre"
    ],
    "el": "cond",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Turkish non-profits have been eligible in past notices; FY2026/27 availability not confirmed (State Dept now runs remaining foreign assistance).",
    "amt": "Varies by notice",
    "amax": null,
@@ -1849,9 +1233,6 @@
     "https://simpler.grants.gov/opportunity/80199659-f8a0-4462-82cf-58231e3a2412"
    ],
    "idea": "—",
-   "partners": "—",
-   "strat": "Monitoring.",
-   "diff": "Medium",
    "s": {
     "e": 6,
     "r": 5,
@@ -1890,8 +1271,6 @@
     "inclusion"
    ],
    "el": "cond",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Eligibility requires confirmation: GGP runs per embassy (typically in developing countries); confirm with the Embassy of Japan in Ankara whether a Türkiye call exists.",
    "amt": "Typically up to JPY 20 million per project (varies by embassy)",
    "amax": null,
@@ -1911,9 +1290,6 @@
     "https://www.am.emb-japan.go.jp/files/100955634.pdf"
    ],
    "idea": "Equipment for a youth digital-skills lab in a disaster-affected area.",
-   "partners": "—",
-   "strat": "Ask the embassy before investing time.",
-   "diff": "Medium",
    "s": {
     "e": 4,
     "r": 6,
@@ -1951,8 +1327,6 @@
     "inclusion"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Associations and foundations (head offices) and sports clubs working with young people can apply.",
    "amt": "Varies by call (2026 addiction-prevention call: 200 million TL total)",
    "amax": null,
@@ -1972,9 +1346,6 @@
     "https://pds.gsb.gov.tr/public/programdosyalari/2026-adim-adim-el-ele-bagimlilikla-mucadele-basvuru-rehberi.pdf"
    ],
    "idea": "Youth digital well-being & climate camps.",
-   "partners": "Youth centres.",
-   "strat": "Keep a ready youth project in Turkish.",
-   "diff": "Low",
    "s": {
     "e": 10,
     "r": 7,
@@ -2011,8 +1382,6 @@
     "community"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Associations (dernekler) registered in Türkiye that have filed their annual declaration can apply.",
    "amt": "Project-based",
    "amax": null,
@@ -2032,9 +1401,6 @@
     "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/basvuru_rehberi-derneklere_yardim_destegi.pdf"
    ],
    "idea": "Organisational capacity (digital tools, volunteer system).",
-   "partners": "—",
-   "strat": "Low-competition national route.",
-   "diff": "Low",
    "s": {
     "e": 10,
     "r": 5,
@@ -2073,8 +1439,6 @@
     "youth"
    ],
    "el": "cond",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Eligibility requires confirmation in each call text (eligible institution types differ by programme).",
    "amt": "Project-based",
    "amax": null,
@@ -2095,9 +1459,6 @@
     "https://tubitak.gov.tr/tr/duyuru/4004-doga-egitimi-ve-bilim-okullari-destekleme-programinin-20-donem-cagrisi-yayinlandi"
    ],
    "idea": "4004 climate & renewable-energy science school for youth.",
-   "partners": "A university faculty as co-organiser.",
-   "strat": "Strong fit with Solar4Future+.",
-   "diff": "Medium",
    "s": {
     "e": 6,
     "r": 9,
@@ -2135,8 +1496,6 @@
     "inclusion"
    ],
    "el": "cond",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Only for institutions in the TR41 region.",
    "amt": "In-kind training/consultancy; SOGEP guided projects",
    "amax": null,
@@ -2155,9 +1514,6 @@
     "https://www.bebka.org.tr/"
    ],
    "idea": "Technical support for proposal writing training for local NGOs.",
-   "partners": "—",
-   "strat": "Use technical support before 31 Dec if eligible.",
-   "diff": "Low",
    "s": {
     "e": 7,
     "r": 6,
@@ -2195,8 +1551,6 @@
     "youth"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Civil society organisations in Türkiye; no partnership pre-conditions.",
    "amt": "7–10 million TL per project for 3 years",
    "amax": 200000,
@@ -2217,9 +1571,6 @@
     "https://www.timeturk.com/sabanci-vakfinin-guven-temelli-yaklasimla-yenilenen-hibe-programi-kapsaminda-desteklenecek-projeler-"
    ],
    "idea": "3-year inclusive digital & climate education programme for girls in TR41.",
-   "partners": "Local schools.",
-   "strat": "High value; draft concept in January.",
-   "diff": "High",
    "s": {
     "e": 10,
     "r": 8,
@@ -2258,8 +1609,6 @@
     "intl"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Turkish CSOs eligible; priorities include climate/ecology and international cooperation.",
    "amt": "50–100% of eligible costs",
    "amax": null,
@@ -2279,9 +1628,6 @@
     "https://hrantdink.org/en/asulis/activities/projects/empowering-csos/4594-strengthening-civil-society-grant-program-application-results"
    ],
    "idea": "—",
-   "partners": "—",
-   "strat": "Archive; watch for follow-up programmes.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 6,
@@ -2320,8 +1666,6 @@
     "culture"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "CSOs and for-profit entities registered in Armenia or Türkiye.",
    "amt": "Not specified",
    "amax": null,
@@ -2341,9 +1685,6 @@
     "https://hrantdink.org/en/activities/projects/turkey-armenia-relations-programme/4646-support-to-turkiye-armenia-normalization-funding-opportunity"
    ],
    "idea": "—",
-   "partners": "Armenian youth NGO",
-   "strat": "Archive; possible future rounds.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 5,
@@ -2381,8 +1722,6 @@
     "civic"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "Turkish CSOs with legal personality before 31.12.2024.",
    "amt": "Not specified",
    "amax": null,
@@ -2402,9 +1741,6 @@
     "https://www.undp.org/tr/node/581831"
    ],
    "idea": "—",
-   "partners": "—",
-   "strat": "Archive.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 4,
@@ -2441,8 +1777,6 @@
     "capacity"
    ],
    "el": "cond",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Only women's CSOs or CSOs working on gender equality, registered for ≥3 years.",
    "amt": "USD 2,500 – 30,000",
    "amax": 27000,
@@ -2462,9 +1796,6 @@
     "https://turkiye.unwomen.org/en/CallforApplicationsforSmallGrantsPhaseII"
    ],
    "idea": "—",
-   "partners": "—",
-   "strat": "Archive.",
-   "diff": "Low",
    "s": {
     "e": 4,
     "r": 4,
@@ -2501,8 +1832,6 @@
     "civic"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "trn": "Only CSOs and business support organisations in the 11 earthquake-affected provinces, working with local authorities.",
    "amt": "Not specified",
    "amax": null,
@@ -2522,9 +1851,6 @@
     "https://siviltoplumsektoru.ab.gov.tr/wp-content/uploads/2025/12/FAQ-Call-for-Proposals-1.pdf"
    ],
    "idea": "—",
-   "partners": "—",
-   "strat": "Archive.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 5,
@@ -2563,8 +1889,6 @@
     "community"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Local and national associations and foundations in environment, development, women or youth fields are eligible.",
    "amt": "Up to USD 50,000",
    "amax": 46000,
@@ -2584,9 +1908,6 @@
     "https://www.stgm.org.tr/en/global-environment-facility-gef-sgp-turkey-2026-project-call"
    ],
    "idea": "Community solar demonstration + youth training (Solar4Future+ follow-up).",
-   "partners": "Village associations / women's cooperatives.",
-   "strat": "Very strong thematic fit; confirm deadline immediately.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 10,
@@ -2624,8 +1945,6 @@
     "media"
    ],
    "el": "cond",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Eligibility requires confirmation: CSOs apply directly, but UNDEF prioritises certain countries – check the round's guidelines.",
    "amt": "Two-year project grants",
    "amax": null,
@@ -2644,9 +1963,6 @@
     "https://www.un.org/democracyfund/sites/www.un.org.democracyfund/files/r19_project_proposal_guidelines_en_final.pdf"
    ],
    "idea": "Youth participation in local climate decisions.",
-   "partners": "—",
-   "strat": "Monitor January.",
-   "diff": "High",
    "s": {
     "e": 6,
     "r": 6,
@@ -2685,8 +2001,6 @@
     "youth"
    ],
    "el": "cond",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Non-US NGOs apply directly; country priorities apply – confirm that Türkiye-focused proposals are being considered.",
    "amt": "Project-based (no fixed ceiling)",
    "amax": null,
@@ -2705,9 +2019,6 @@
     "https://ned.org/apply-for-grant/en"
    ],
    "idea": "Media & information literacy for youth.",
-   "partners": "—",
-   "strat": "Only if a democracy/media strand fits.",
-   "diff": "Medium",
    "s": {
     "e": 6,
     "r": 5,
@@ -2744,8 +2055,6 @@
     "democracy"
    ],
    "el": "cond",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "For civil society in countries rated 'obstructed' or 'repressed' by the CIVICUS Monitor – check Türkiye's current rating.",
    "amt": "Up to USD 10,000 (rapid response)",
    "amax": 9000,
@@ -2764,9 +2073,6 @@
     "https://civicus.org/index.php/what-we-do/enabling-and-resourcing/digital-democracy-initiative/digital-resiliency-grants"
    ],
    "idea": "Digital-security upgrade if needed.",
-   "partners": "—",
-   "strat": "Emergency route only.",
-   "diff": "Low",
    "s": {
     "e": 5,
     "r": 4,
@@ -2808,8 +2114,6 @@
     "culture"
    ],
    "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Individuals, groups and organisations anywhere may apply for Wikimedia-related projects.",
    "amt": "USD 500 – 5,000",
    "amax": 4600,
@@ -2828,9 +2132,6 @@
     "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund"
    ],
    "idea": "Climate-science Wikipedia editathon with university students.",
-   "partners": "Wikimedia Türkiye community.",
-   "strat": "Quick win, low effort.",
-   "diff": "Low",
    "s": {
     "e": 10,
     "r": 6,
@@ -2848,1281 +2149,6 @@
    "ee": {
     "el": "direct",
     "n": "Open worldwide."
-   }
-  },
-  {
-   "id": "zayed",
-   "sec": "grow",
-   "typ": "award",
-   "t": "Zayed Sustainability Prize (non-profit categories)",
-   "f": "Zayed Sustainability Prize (UAE)",
-   "fc": "AE",
-   "cont": "AS",
-   "reg": [
-    "EU",
-    "AS",
-    "AF",
-    "NA",
-    "SA",
-    "OC"
-   ],
-   "th": [
-    "climate",
-    "energy",
-    "health",
-    "sdg"
-   ],
-   "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
-   "trn": "Open worldwide to SMEs, non-profits and high schools with proven, established solutions.",
-   "amt": "Prize fund US$7.2 million (2027 cycle)",
-   "amax": 550000,
-   "cof": "None",
-   "dur": "—",
-   "st": "recurring",
-   "lastdl": "2026-06-15",
-   "dlt": "2027 cycle closed 15 June 2026; next cycle expected to open around January 2027 (2027 cycle opened late January 2026).",
-   "desc": "Global award for impactful sustainability solutions (health, food, energy, water, climate action, global high schools).",
-   "req": [
-    "Demonstrated impact, not prototypes"
-   ],
-   "how": "Online portal",
-   "contact": "Zayed Sustainability Prize",
-   "url": "https://www.zayedsustainabilityprize.com/",
-   "src": [
-    "https://www.thenationalnews.com/news/uae/2026/01/26/uaes-zayed-sustainability-prize-opens-submissions-for-72-million-award-fund",
-    "https://www.wamda.com/2026/03/submissions-open-zayed-sustainability-prize-2027"
-   ],
-   "idea": "Submit Solar4Future+ community-solar & education model under Climate Action (once impact data is collected).",
-   "partners": "—",
-   "strat": "Collect impact evidence during 2027.",
-   "diff": "High",
-   "s": {
-    "e": 9,
-    "r": 8,
-    "f": 9,
-    "p": 6,
-    "x": 3,
-    "g": 6
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ALL"
-   ],
-   "elo": "direct",
-   "ee": {
-    "el": "direct",
-    "n": "Open worldwide."
-   }
-  },
-  {
-   "id": "eusic",
-   "sec": "grow",
-   "typ": "award",
-   "t": "European Social Innovation Competition (EIC prize)",
-   "f": "European Commission – European Innovation Council",
-   "fc": "EU",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "socinn",
-    "entre",
-    "inclusion",
-    "digital"
-   ],
-   "el": "direct",
-   "coord": "Yes",
-   "prt": "?",
-   "trn": "Open to entities established in EU Member States or Horizon Europe associated countries (Türkiye is associated).",
-   "amt": "Prizes per edition (see rules)",
-   "amax": null,
-   "cof": "None",
-   "dur": "—",
-   "st": "confirm",
-   "dlt": "The official page still shows the 2024 edition (deadline 11 June 2024); no newer edition has been announced.",
-   "desc": "Prize competition for social innovators; themes change each year.",
-   "req": [
-    "Activities in EU/associated country"
-   ],
-   "how": "EIC website",
-   "contact": "EIC",
-   "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-prizes/european-social-innovation-competition_en",
-   "src": [
-    "https://eic.ec.europa.eu/eic-funding-opportunities/eic-prizes/european-social-innovation-competition_en"
-   ],
-   "idea": "Enter IDDA's youth digital-learning platform.",
-   "partners": "—",
-   "strat": "Watch for theme announcement.",
-   "diff": "Medium",
-   "s": {
-    "e": 9,
-    "r": 7,
-    "f": 5,
-    "p": 6,
-    "x": 6,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-12-07",
-   "c": [
-    "HORIZON"
-   ],
-   "elo": "direct",
-   "ee": {
-    "el": "direct",
-    "n": "EU Member State."
-   }
-  },
-  {
-   "id": "google-np",
-   "sec": "corp",
-   "typ": "tech",
-   "t": "Google for Nonprofits (Workspace, Ad Grants, YouTube Nonprofit)",
-   "f": "Google",
-   "fc": "US",
-   "cont": "NA",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "digital",
-    "dskills",
-    "media"
-   ],
-   "el": "cond",
-   "coord": "Yes",
-   "prt": "?",
-   "trn": "Eligibility requires confirmation: available only in listed countries (programme expanded to 100+ new countries in 2025); a Turkish eligibility page exists – verify Türkiye is listed.",
-   "amt": "In-kind: free Workspace, up to Ad Grants budgets",
-   "amax": null,
-   "cof": "None",
-   "dur": "Ongoing",
-   "st": "ongoing",
-   "dlt": "Apply any time",
-   "desc": "Free/discounted Google tools for registered charities; verification via Goodstack.",
-   "req": [
-    "Registered nonprofit",
-    "Goodstack verification"
-   ],
-   "how": "google.com/nonprofits",
-   "contact": "Google for Nonprofits",
-   "url": "https://www.google.com/intl/tr/nonprofits/eligibility/",
-   "src": [
-    "https://support.google.com/nonprofits/answer/3215869?hl=en",
-    "https://blog.google/outreach-initiatives/google-org/google-nonprofits-updates-june-2025/",
-    "https://www.google.com/intl/tr/nonprofits/eligibility/"
-   ],
-   "idea": "Ad Grants to promote IDDA programmes and recruit participants.",
-   "partners": "—",
-   "strat": "Check availability today – high value, no cost.",
-   "diff": "Low",
-   "s": {
-    "e": 6,
-    "r": 7,
-    "f": 5,
-    "p": 4,
-    "x": 9,
-    "g": 6
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ALL"
-   ],
-   "elo": "cond",
-   "ee": {
-    "el": "direct",
-    "n": "Google for Nonprofits is available in Estonia (Workspace, Ad Grants, YouTube)."
-   }
-  },
-  {
-   "id": "ms-np",
-   "sec": "corp",
-   "typ": "tech",
-   "t": "Microsoft for Nonprofits (+ TechSoup network)",
-   "f": "Microsoft · TechSoup",
-   "fc": "US",
-   "cont": "NA",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "digital",
-    "dskills",
-    "ai"
-   ],
-   "el": "cond",
-   "coord": "Yes",
-   "prt": "?",
-   "trn": "Eligibility requires confirmation: offers are delivered with TechSoup's network of partners covering 236 countries and territories; validation by Microsoft's supplier.",
-   "amt": "In-kind: e.g. Microsoft 365 Business Basic free for up to 300 users",
-   "amax": null,
-   "cof": "None",
-   "dur": "Ongoing",
-   "st": "ongoing",
-   "dlt": "Apply any time",
-   "desc": "Grants and discounts on Microsoft cloud, AI and productivity tools for eligible nonprofits.",
-   "req": [
-    "Registered nonprofit",
-    "Validation"
-   ],
-   "how": "nonprofit.microsoft.com/register",
-   "contact": "Microsoft nonprofit support",
-   "url": "https://www.microsoft.com/nonprofits/eligibility",
-   "src": [
-    "https://www.microsoft.com/zh-CN/nonprofits/faq",
-    "https://www.microsoft.com/content/dam/microsoft/msc/documents/presentations/nonprofits/pdfs/Microsoft-Nonprofit-Offers-Guide.pdf"
-   ],
-   "idea": "Teams/365 for programme delivery; Azure credits for AI pilots.",
-   "partners": "—",
-   "strat": "Register now.",
-   "diff": "Low",
-   "s": {
-    "e": 6,
-    "r": 7,
-    "f": 5,
-    "p": 4,
-    "x": 9,
-    "g": 6
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ALL"
-   ],
-   "elo": "cond",
-   "ee": {
-    "el": "cond",
-    "n": "Validation via Microsoft's supplier/TechSoup network."
-   }
-  },
-  {
-   "id": "turkcell",
-   "sec": "corp",
-   "typ": "corporate",
-   "t": "Turkcell – education & digital-inclusion programmes (partnership lead)",
-   "f": "Turkcell",
-   "fc": "TR",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "digital",
-    "dskills",
-    "edu",
-    "climate",
-    "inclusion"
-   ],
-   "el": "route",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Not an open grant: partnership/sponsorship proposal route. Turkcell runs Eğitime Dönüştür, Zekâ Gücü, Geleceği Yazanlar and Dijital Bahar, and was a sector partner of COP31.",
-   "amt": "Sponsorship / in-kind (to be negotiated)",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "No deadline – proposal-based",
-   "desc": "Large Turkish telecom with climate and digital-skills social programmes.",
-   "req": [
-    "Partnership proposal"
-   ],
-   "how": "Approach the sustainability/corporate communications team with a concrete co-branded programme.",
-   "contact": "Turkcell sustainability team (via corporate website)",
-   "url": "https://www.turkcell.com.tr/",
-   "src": [
-    "https://www.dailysabah.com/business/tech/turkcell-to-showcase-green-technology-investments-at-cop31",
-    "https://www.sabah.com.tr/ekonomi/turkcell-dijital-ve-yesil-donusumdeki-liderligini-cop31e-tasiyor-7697630"
-   ],
-   "idea": "Sponsor IDDA's 7-month programme's AI & climate modules or the final international camp.",
-   "partners": "—",
-   "strat": "1-page sponsorship deck + post-COP31 climate angle.",
-   "diff": "Medium",
-   "s": {
-    "e": 5,
-    "r": 8,
-    "f": 7,
-    "p": 8,
-    "x": 6,
-    "g": 10
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "TR"
-   ],
-   "elo": "route",
-   "ee": {
-    "el": "no",
-    "n": "This programme is only for organisations in Türkiye."
-   }
-  },
-  {
-   "id": "vodafone-v",
-   "sec": "corp",
-   "typ": "corporate",
-   "t": "Türkiye Vodafone Vakfı – AI & digital-skills programmes (partnership lead)",
-   "f": "Türkiye Vodafone Vakfı",
-   "fc": "TR",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "ai",
-    "dskills",
-    "digital",
-    "edu",
-    "women",
-    "climate"
-   ],
-   "el": "route",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Not an open grant: the foundation runs programmes with NGO partners (e.g. 'Yapay Zekâ Yıldızları' with Habitat Derneği, 'Dijital Benim İşim' with the Ministry of Education).",
-   "amt": "Programme partnership / in-kind",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "No deadline – proposal-based",
-   "desc": "Corporate foundation focused on digital future skills; 'Yapay Zekâ Yıldızları' events include AI, climate and sustainability content.",
-   "req": [
-    "Partnership proposal"
-   ],
-   "how": "Approach the foundation with a regional delivery offer (TR41).",
-   "contact": "Türkiye Vodafone Vakfı",
-   "url": "https://www.vodafone.com.tr/",
-   "src": [
-    "https://www.milliyet.com.tr/ekonomi/100-bin-ogrenciye-yapay-zeka-egitimi-7578379",
-    "https://www.haber7.com/teknoloji/haber/3623337-yapay-zeka-yildizlarinda-yeni-hedef-100-bin-ogrenciye-ulasmak",
-    "https://www.dha.com.tr/kurumsal/dijital-benim-isim-projesi-yilda-43-milyon-lirayi-askin-sosyal-deger-uretti-2507505"
-   ],
-   "idea": "Become regional delivery partner for AI & climate youth modules.",
-   "partners": "Habitat Derneği",
-   "strat": "Propose delivery in under-served provinces.",
-   "diff": "Medium",
-   "s": {
-    "e": 5,
-    "r": 9,
-    "f": 6,
-    "p": 8,
-    "x": 6,
-    "g": 10
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "TR"
-   ],
-   "elo": "route",
-   "ee": {
-    "el": "no",
-    "n": "This programme is only for organisations in Türkiye."
-   }
-  },
-  {
-   "id": "enerjisa",
-   "sec": "corp",
-   "typ": "corporate",
-   "t": "Enerjisa – green & digital skills in the energy sector (partnership lead)",
-   "f": "Enerjisa Enerji (with UNDP ICPSD & EBRD)",
-   "fc": "TR",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "energy",
-    "green",
-    "dskills",
-    "vet"
-   ],
-   "el": "route",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Not an open grant: Enerjisa launched a joint initiative with UNDP ICPSD and EBRD on green and digital skills – a partnership route for training content and outreach.",
-   "amt": "Sponsorship / in-kind",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "No deadline – proposal-based",
-   "desc": "Energy company investing in green and digital skills for the energy transition.",
-   "req": [
-    "Partnership proposal"
-   ],
-   "how": "Approach via UNDP ICPSD or Enerjisa sustainability team.",
-   "contact": "UNDP ICPSD Istanbul",
-   "url": "https://www.undp.org/policy-centre/istanbul/press-releases/undp-icpsd-ebrd-and-enerjisa-enerji-launched-joint-initiative-advance-green-and-digital-skills-turkiyes-energy",
-   "src": [
-    "https://www.undp.org/policy-centre/istanbul/press-releases/undp-icpsd-ebrd-and-enerjisa-enerji-launched-joint-initiative-advance-green-and-digital-skills-turkiyes-energy"
-   ],
-   "idea": "Solar skills micro-credentials for youth (Solar4Future+ content).",
-   "partners": "UNDP ICPSD",
-   "strat": "Strong thematic match.",
-   "diff": "Medium",
-   "s": {
-    "e": 5,
-    "r": 9,
-    "f": 7,
-    "p": 8,
-    "x": 6,
-    "g": 10
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "TR"
-   ],
-   "elo": "route",
-   "ee": {
-    "el": "no",
-    "n": "This programme is only for organisations in Türkiye."
-   }
-  },
-  {
-   "id": "p-tum",
-   "sec": "partner",
-   "typ": "institutional",
-   "t": "Technical University of Munich (TUM) – deepen partnership",
-   "f": "TUM",
-   "fc": "DE",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "rnd",
-    "he",
-    "climate",
-    "ai"
-   ],
-   "el": "route",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Institutional collaboration – no open call required.",
-   "amt": "Partnership (non-financial / joint bids)",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "No deadline",
-   "desc": "Existing consortium partner; research excellence for Horizon bids.",
-   "req": [
-    "Introductory meeting"
-   ],
-   "how": "Email the relevant department with a 1-page cooperation note.",
-   "contact": "See website",
-   "url": "https://www.tum.de/en/",
-   "src": [
-    "https://www.tum.de/en/"
-   ],
-   "idea": "Co-design a Horizon Europe / KA220 proposal on AI & climate education.",
-   "partners": "—",
-   "strat": "Existing consortium partner; research excellence for Horizon bids.",
-   "diff": "Low",
-   "s": {
-    "e": 8,
-    "r": 8,
-    "f": 4,
-    "p": 10,
-    "x": 8,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ALL"
-   ],
-   "elo": "route",
-   "ee": {
-    "el": "route",
-    "n": "Institutional collaboration."
-   }
-  },
-  {
-   "id": "p-uis",
-   "sec": "partner",
-   "typ": "institutional",
-   "t": "University of Stavanger – deepen partnership",
-   "f": "University of Stavanger",
-   "fc": "NO",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "energy",
-    "he",
-    "rnd"
-   ],
-   "el": "route",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Institutional collaboration – no open call required.",
-   "amt": "Partnership (non-financial / joint bids)",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "No deadline",
-   "desc": "Existing partner; Norway's energy expertise.",
-   "req": [
-    "Introductory meeting"
-   ],
-   "how": "Email the relevant department with a 1-page cooperation note.",
-   "contact": "See website",
-   "url": "https://www.uis.no/en",
-   "src": [
-    "https://www.uis.no/en"
-   ],
-   "idea": "Energy-transition education modules; CBHE partner role.",
-   "partners": "—",
-   "strat": "Existing partner; Norway's energy expertise.",
-   "diff": "Low",
-   "s": {
-    "e": 8,
-    "r": 8,
-    "f": 4,
-    "p": 10,
-    "x": 8,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ALL"
-   ],
-   "elo": "route",
-   "ee": {
-    "el": "route",
-    "n": "Institutional collaboration."
-   }
-  },
-  {
-   "id": "p-rtu",
-   "sec": "partner",
-   "typ": "institutional",
-   "t": "Riga Technical University – deepen partnership",
-   "f": "Riga Technical University",
-   "fc": "LV",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "digital",
-    "he",
-    "energy"
-   ],
-   "el": "route",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Institutional collaboration – no open call required.",
-   "amt": "Partnership (non-financial / joint bids)",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "No deadline",
-   "desc": "Existing partner; widening-country status helps in Horizon.",
-   "req": [
-    "Introductory meeting"
-   ],
-   "how": "Email the relevant department with a 1-page cooperation note.",
-   "contact": "See website",
-   "url": "https://www.rtu.lv/en",
-   "src": [
-    "https://www.rtu.lv/en"
-   ],
-   "idea": "Digital-skills and engineering outreach; widening-country co-coordination.",
-   "partners": "—",
-   "strat": "Existing partner; widening-country status helps in Horizon.",
-   "diff": "Low",
-   "s": {
-    "e": 8,
-    "r": 8,
-    "f": 4,
-    "p": 10,
-    "x": 8,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ALL"
-   ],
-   "elo": "route",
-   "ee": {
-    "el": "route",
-    "n": "Neighbouring Baltic partner – easy collaboration."
-   }
-  },
-  {
-   "id": "p-undp-icpsd",
-   "sec": "partner",
-   "typ": "institutional",
-   "t": "UNDP Istanbul International Center for Private Sector in Development (ICPSD)",
-   "f": "UNDP ICPSD",
-   "fc": "INT",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "green",
-    "dskills",
-    "sdg"
-   ],
-   "el": "route",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Institutional collaboration – no open call required.",
-   "amt": "Partnership (non-financial / joint bids)",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "No deadline",
-   "desc": "Runs green-skills initiatives with companies in Türkiye.",
-   "req": [
-    "Introductory meeting"
-   ],
-   "how": "Email the relevant department with a 1-page cooperation note.",
-   "contact": "See website",
-   "url": "https://www.undp.org/policy-centre/istanbul",
-   "src": [
-    "https://www.undp.org/policy-centre/istanbul/press-releases/undp-icpsd-ebrd-and-enerjisa-enerji-launched-joint-initiative-advance-green-and-digital-skills-turkiyes-energy"
-   ],
-   "idea": "Implementation partner for green & digital skills initiatives.",
-   "partners": "—",
-   "strat": "Runs green-skills initiatives with companies in Türkiye.",
-   "diff": "Low",
-   "s": {
-    "e": 8,
-    "r": 8,
-    "f": 4,
-    "p": 10,
-    "x": 8,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "TR"
-   ],
-   "elo": "route",
-   "ee": {
-    "el": "no",
-    "n": "This programme is only for organisations in Türkiye."
-   }
-  },
-  {
-   "id": "p-coe-ankara",
-   "sec": "partner",
-   "typ": "institutional",
-   "t": "Council of Europe Programme Office in Ankara",
-   "f": "Council of Europe",
-   "fc": "INT",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "rights",
-    "env",
-    "democracy"
-   ],
-   "el": "route",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Institutional collaboration – no open call required.",
-   "amt": "Partnership (non-financial / joint bids)",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "No deadline",
-   "desc": "Regular grant calls for Turkish CSOs.",
-   "req": [
-    "Introductory meeting"
-   ],
-   "how": "Email the relevant department with a 1-page cooperation note.",
-   "contact": "See website",
-   "url": "https://www.coe.int/en/web/ankara",
-   "src": [
-    "https://www.coe.int/en/web/ankara/-/call-for-proposals-grants-to-enhance-access-to-environmental-justice-in-t%C3%BCrkiye"
-   ],
-   "idea": "Get on the mailing list; environmental-justice awareness work.",
-   "partners": "—",
-   "strat": "Regular grant calls for Turkish CSOs.",
-   "diff": "Low",
-   "s": {
-    "e": 8,
-    "r": 8,
-    "f": 4,
-    "p": 10,
-    "x": 8,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "TR"
-   ],
-   "elo": "route",
-   "ee": {
-    "el": "no",
-    "n": "This programme is only for organisations in Türkiye."
-   }
-  },
-  {
-   "id": "p-habitat",
-   "sec": "partner",
-   "typ": "institutional",
-   "t": "Habitat Derneği",
-   "f": "Habitat Derneği",
-   "fc": "TR",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "dskills",
-    "ai",
-    "youth"
-   ],
-   "el": "route",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Institutional collaboration – no open call required.",
-   "amt": "Partnership (non-financial / joint bids)",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "No deadline",
-   "desc": "Leading Turkish digital-skills NGO with corporate partners.",
-   "req": [
-    "Introductory meeting"
-   ],
-   "how": "Email the relevant department with a 1-page cooperation note.",
-   "contact": "See website",
-   "url": "https://www.habitatdernegi.org/",
-   "src": [
-    "https://www.milliyet.com.tr/ekonomi/100-bin-ogrenciye-yapay-zeka-egitimi-7578379"
-   ],
-   "idea": "Co-deliver AI & climate youth modules (Vodafone Vakfı programmes).",
-   "partners": "—",
-   "strat": "Leading Turkish digital-skills NGO with corporate partners.",
-   "diff": "Low",
-   "s": {
-    "e": 8,
-    "r": 8,
-    "f": 4,
-    "p": 10,
-    "x": 8,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "TR"
-   ],
-   "elo": "route",
-   "ee": {
-    "el": "no",
-    "n": "This programme is only for organisations in Türkiye."
-   }
-  },
-  {
-   "id": "p-tubitak-ncp",
-   "sec": "partner",
-   "typ": "institutional",
-   "t": "TÜBİTAK National Contact Points (Horizon Europe, COST)",
-   "f": "TÜBİTAK",
-   "fc": "TR",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "rnd",
-    "intl"
-   ],
-   "el": "route",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Institutional collaboration – no open call required.",
-   "amt": "Partnership (non-financial / joint bids)",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "No deadline",
-   "desc": "Official gateway into Horizon Europe consortia.",
-   "req": [
-    "Introductory meeting"
-   ],
-   "how": "Email the relevant department with a 1-page cooperation note.",
-   "contact": "See website",
-   "url": "https://ufukavrupa.org.tr/",
-   "src": [
-    "https://ab.gov.tr/53080_en.html"
-   ],
-   "idea": "Partner-search support and info days.",
-   "partners": "—",
-   "strat": "Official gateway into Horizon Europe consortia.",
-   "diff": "Low",
-   "s": {
-    "e": 8,
-    "r": 8,
-    "f": 4,
-    "p": 10,
-    "x": 8,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "TR"
-   ],
-   "elo": "route",
-   "ee": {
-    "el": "no",
-    "n": "This programme is only for organisations in Türkiye."
-   }
-  },
-  {
-   "id": "p-ua",
-   "sec": "partner",
-   "typ": "institutional",
-   "t": "Türkiye Ulusal Ajansı (Erasmus+ & ESC)",
-   "f": "Türkiye Ulusal Ajansı",
-   "fc": "TR",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "edu",
-    "youth"
-   ],
-   "el": "route",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Institutional collaboration – no open call required.",
-   "amt": "Partnership (non-financial / joint bids)",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "No deadline",
-   "desc": "Funding authority for IDDA's main programmes.",
-   "req": [
-    "Introductory meeting"
-   ],
-   "how": "Email the relevant department with a 1-page cooperation note.",
-   "contact": "See website",
-   "url": "https://www.ua.gov.tr/",
-   "src": [
-    "https://www.ekonomigazetesi.com/kose-yazisi/erasmus-genclik-projelerine-99-milyon-euro-proje-sayisi-iki-yilda-iki-katina-cikti-86583"
-   ],
-   "idea": "Info days, KA2 coaching, contact seminars (TCA).",
-   "partners": "—",
-   "strat": "Funding authority for IDDA's main programmes.",
-   "diff": "Low",
-   "s": {
-    "e": 8,
-    "r": 8,
-    "f": 4,
-    "p": 10,
-    "x": 8,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "TR"
-   ],
-   "elo": "route",
-   "ee": {
-    "el": "no",
-    "n": "This programme is only for organisations in Türkiye."
-   }
-  },
-  {
-   "id": "p-dto",
-   "sec": "partner",
-   "typ": "institutional",
-   "t": "Presidency Digital Transformation Office (Digital Europe NCP)",
-   "f": "Cumhurbaşkanlığı Dijital Dönüşüm Ofisi",
-   "fc": "TR",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "digital",
-    "ai"
-   ],
-   "el": "route",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Institutional collaboration – no open call required.",
-   "amt": "Partnership (non-financial / joint bids)",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "No deadline",
-   "desc": "National Contact Point for Digital Europe.",
-   "req": [
-    "Introductory meeting"
-   ],
-   "how": "Email the relevant department with a 1-page cooperation note.",
-   "contact": "See website",
-   "url": "https://cbddo.gov.tr/",
-   "src": [
-    "https://b2match.com/e/icturkiye-2025-international-brokerage/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjE1MjUxNw=="
-   ],
-   "idea": "Brokerage events and Digital Europe partner search.",
-   "partners": "—",
-   "strat": "National Contact Point for Digital Europe.",
-   "diff": "Low",
-   "s": {
-    "e": 8,
-    "r": 8,
-    "f": 4,
-    "p": 10,
-    "x": 8,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "TR"
-   ],
-   "elo": "route",
-   "ee": {
-    "el": "no",
-    "n": "This programme is only for organisations in Türkiye."
-   }
-  },
-  {
-   "id": "otlas",
-   "sec": "grow",
-   "typ": "network",
-   "t": "SALTO-YOUTH Otlas & EU partner-search platforms (EPALE, Funding & Tenders)",
-   "f": "SALTO-YOUTH (Erasmus+)",
-   "fc": "EU",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "youth",
-    "intl",
-    "capacity"
-   ],
-   "el": "direct",
-   "coord": "—",
-   "prt": "Yes",
-   "trn": "Free registration for organisations working in youth/education.",
-   "amt": "Free",
-   "amax": null,
-   "cof": "—",
-   "dur": "Ongoing",
-   "st": "ongoing",
-   "dlt": "Always open",
-   "desc": "Partner-finding tools to join or build Erasmus+ consortia.",
-   "req": [
-    "Organisation profile"
-   ],
-   "how": "Create IDDA profile and project ideas.",
-   "contact": "SALTO-YOUTH",
-   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/",
-   "src": [
-    "https://www.salto-youth.net/tools/otlas-partner-finding/"
-   ],
-   "idea": "Publish 3 project ideas (climate, AI, youth).",
-   "partners": "—",
-   "strat": "Do this week.",
-   "diff": "Low",
-   "s": {
-    "e": 10,
-    "r": 7,
-    "f": 1,
-    "p": 9,
-    "x": 10,
-    "g": 8
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ALL"
-   ],
-   "elo": "direct",
-   "ee": {
-    "el": "direct",
-    "n": "Free for all organisations."
-   }
-  },
-  {
-   "id": "stgm",
-   "sec": "grow",
-   "typ": "probono",
-   "t": "STGM Resource Centre for CSOs: free organisational coaching & trainings",
-   "f": "Sivil Toplum Geliştirme Merkezi (EU-supported)",
-   "fc": "TR",
-   "cont": "EU",
-   "reg": [
-    "EU"
-   ],
-   "th": [
-    "capacity"
-   ],
-   "el": "direct",
-   "coord": "—",
-   "prt": "—",
-   "trn": "For civil society organisations in Türkiye.",
-   "amt": "Free coaching",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "dl": "2027-06-18T18:00:00+03:00",
-   "dlt": "Applications open until 18 June 2027",
-   "desc": "Organisational coaching programme of the 'Resource Centre for CSOs in Türkiye'; STGM also publishes funding news.",
-   "req": [
-    "Online form"
-   ],
-   "how": "Fill in the coaching application form.",
-   "contact": "STGM",
-   "url": "https://form.jotform.com/251333686194967",
-   "src": [
-    "https://form.jotform.com/251333686194967"
-   ],
-   "idea": "Coaching on fundraising strategy & financial systems (needed for larger EU grants).",
-   "partners": "—",
-   "strat": "Apply now.",
-   "diff": "Low",
-   "s": {
-    "e": 10,
-    "r": 7,
-    "f": 1,
-    "p": 5,
-    "x": 10,
-    "g": 10
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "TR"
-   ],
-   "elo": "direct",
-   "ee": {
-    "el": "no",
-    "n": "This programme is only for organisations in Türkiye."
-   }
-  },
-  {
-   "id": "unv-ov",
-   "sec": "grow",
-   "typ": "probono",
-   "t": "UNV Online Volunteering – free skilled online volunteers",
-   "f": "United Nations Volunteers (UNV)",
-   "fc": "INT",
-   "cont": "GL",
-   "reg": [
-    "EU",
-    "AS",
-    "AF",
-    "NA",
-    "SA",
-    "OC"
-   ],
-   "th": [
-    "capacity",
-    "digital"
-   ],
-   "el": "cond",
-   "coord": "—",
-   "prt": "—",
-   "trn": "Civil society organisations can register; UNV reviews eligibility (due-diligence criteria apply).",
-   "amt": "Free",
-   "amax": null,
-   "cof": "—",
-   "dur": "Ongoing",
-   "st": "ongoing",
-   "dlt": "Always open",
-   "desc": "Online volunteers for translation, design, data analysis, web development and more.",
-   "req": [
-    "Host-entity registration on app.unv.org"
-   ],
-   "how": "Register IDDA as a host entity.",
-   "contact": "UNV",
-   "url": "https://explore.unv.org/node/121",
-   "src": [
-    "https://explore.unv.org/node/121",
-    "https://unv.org/es/node/43638?page=1"
-   ],
-   "idea": "Volunteer translators and designers for open educational resources.",
-   "partners": "—",
-   "strat": "Register this month.",
-   "diff": "Low",
-   "s": {
-    "e": 7,
-    "r": 6,
-    "f": 1,
-    "p": 5,
-    "x": 9,
-    "g": 6
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ALL"
-   ],
-   "elo": "cond",
-   "ee": {
-    "el": "cond",
-    "n": "UNV reviews each organisation."
-   }
-  },
-  {
-   "id": "unfccc",
-   "sec": "grow",
-   "typ": "representation",
-   "t": "UNFCCC observer status (attend COPs as an admitted NGO)",
-   "f": "UNFCCC secretariat",
-   "fc": "INT",
-   "cont": "GL",
-   "reg": [
-    "EU",
-    "AS",
-    "AF",
-    "NA",
-    "SA",
-    "OC"
-   ],
-   "th": [
-    "climate",
-    "intl",
-    "youth"
-   ],
-   "el": "direct",
-   "coord": "—",
-   "prt": "—",
-   "trn": "NGOs can apply for admission; independent of ECOSOC status. COP31 was held in Antalya, Türkiye (9–20 Nov 2026).",
-   "amt": "Non-financial",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "ongoing",
-   "dlt": "Applications accepted continuously; check the current cut-off in the standard admission process document.",
-   "desc": "Admitted observers can nominate delegates to COPs and Bonn sessions and organise side events.",
-   "req": [
-    "Legal registration, statutes, climate-related activities"
-   ],
-   "how": "unfccc.int observer admission page",
-   "contact": "UNFCCC",
-   "url": "https://unfccc.int/node/17566",
-   "src": [
-    "https://unfccc.int/node/17566",
-    "https://www.unfccc.int/cop31/observer-organizations"
-   ],
-   "idea": "Represent youth climate education at COP32.",
-   "partners": "—",
-   "strat": "Start the application in Q1 2027.",
-   "diff": "Medium",
-   "s": {
-    "e": 9,
-    "r": 9,
-    "f": 1,
-    "p": 8,
-    "x": 6,
-    "g": 6
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ALL"
-   ],
-   "elo": "direct",
-   "ee": {
-    "el": "direct",
-    "n": "Open to NGOs worldwide."
-   }
-  },
-  {
-   "id": "ecosoc",
-   "sec": "grow",
-   "typ": "representation",
-   "t": "ECOSOC consultative status (United Nations)",
-   "f": "UN DESA NGO Branch",
-   "fc": "INT",
-   "cont": "GL",
-   "reg": [
-    "EU",
-    "AS",
-    "AF",
-    "NA",
-    "SA",
-    "OC"
-   ],
-   "th": [
-    "intl",
-    "sdg"
-   ],
-   "el": "direct",
-   "coord": "—",
-   "prt": "—",
-   "trn": "NGOs registered for at least two years with an established headquarters can apply (IDDA: founded 2022).",
-   "amt": "Non-financial",
-   "amax": null,
-   "cof": "—",
-   "dur": "—",
-   "st": "recurring",
-   "dlt": "Annual deadline 1 June (next: 1 June 2027).",
-   "desc": "Formal UN status to attend meetings and submit statements.",
-   "req": [
-    "≥2 years registered",
-    "Democratic statutes"
-   ],
-   "how": "Online via ecosoc.un.org",
-   "contact": "UN DESA NGO Branch",
-   "url": "https://ecosoc.un.org/en/ngo/apply-for-consultative-status",
-   "src": [
-    "https://ecosoc.un.org/es/node/13368",
-    "https://ngocongo.org/?p=13390"
-   ],
-   "idea": "Gain UN visibility for IDDA's SDG education work.",
-   "partners": "—",
-   "strat": "Prepare documents in spring 2027.",
-   "diff": "Medium",
-   "s": {
-    "e": 9,
-    "r": 6,
-    "f": 1,
-    "p": 7,
-    "x": 6,
-    "g": 6
-   },
-   "added": "2026-11-30",
-   "ver": "2026-11-30",
-   "c": [
-    "ALL"
-   ],
-   "elo": "direct",
-   "ee": {
-    "el": "direct",
-    "n": "NGOs registered ≥2 years can apply."
    }
   },
   {
@@ -4149,7 +2175,6 @@
    "contact": "Nordic Council of Ministers",
    "url": "https://www.norden.org/en/funding-opportunities/open-call-prosperous-future-grant-programme-invites-civil-society",
    "idea": "Nordic–Baltic youth climate-education network with partners in Finland and Latvia.",
-   "strat": "Strong fit for the Estonian entity; deadline 27 Jan.",
    "s": {
     "e": 10,
     "r": 9,
@@ -4169,14 +2194,10 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
-   "diff": "Medium",
    "src": [
     "https://www.norden.org/en/funding-opportunities/open-call-prosperous-future-grant-programme-invites-civil-society"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-11-30",
    "elo": "direct",
@@ -4208,7 +2229,6 @@
    "contact": "KÜSK (Estonian contact point)",
    "url": "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/",
    "idea": "Youth civic participation in the digital age (EE lead, partners incl. TR as non-funded associated partner).",
-   "strat": "Estonian entity can lead; Türkiye cannot receive CERV funding.",
    "s": {
     "e": 10,
     "r": 7,
@@ -4227,15 +2247,11 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
-   "diff": "Medium",
    "amax": null,
    "src": [
     "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-11-30",
    "elo": "direct",
@@ -4265,7 +2281,6 @@
    "contact": "European Commission",
    "url": "https://commission.europa.eu/document/download/102aee1a-71f8-4253-a023-92afe71ad031_en?filename=CERV+calls+2027+V1-for+publication.pdf",
    "idea": "Inclusive digital education for minority youth.",
-   "strat": "Watch opening.",
    "s": {
     "e": 10,
     "r": 6,
@@ -4284,16 +2299,12 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
    "dur": "Not specified",
-   "diff": "Medium",
    "amax": null,
    "src": [
     "https://commission.europa.eu/document/download/102aee1a-71f8-4253-a023-92afe71ad031_en?filename=CERV+calls+2027+V1-for+publication.pdf"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-12-07",
    "elo": "direct",
@@ -4326,7 +2337,6 @@
    "contact": "Open Estonia Foundation",
    "url": "https://eeagrants.org/en/eea-civil-society-fund-estonia",
    "idea": "Youth civic-tech participation project with a Norwegian partner.",
-   "strat": "Prepare for the next call.",
    "s": {
     "e": 10,
     "r": 7,
@@ -4346,14 +2356,10 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
-   "diff": "Medium",
    "src": [
     "https://eeagrants.org/en/eea-civil-society-fund-estonia/calls/taotlusvoorude-ajakava"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-12-07",
    "elo": "direct",
@@ -4383,7 +2389,6 @@
    "contact": "KÜSK",
    "url": "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/",
    "idea": "Co-fund the Estonian share of a CERV or Horizon project.",
-   "strat": "Plan for autumn 2027.",
    "s": {
     "e": 10,
     "r": 6,
@@ -4403,16 +2408,12 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
    "dur": "Not specified",
-   "diff": "Medium",
    "amax": null,
    "src": [
     "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-12-07",
    "elo": "direct",
@@ -4443,7 +2444,6 @@
    "contact": "KÜSK",
    "url": "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/",
    "idea": "Development Leap: fundraising strategy and digital systems for the Estonian entity.",
-   "strat": "Prepare for spring 2027.",
    "s": {
     "e": 10,
     "r": 6,
@@ -4463,16 +2463,12 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
    "dur": "Not specified",
-   "diff": "Medium",
    "amax": null,
    "src": [
     "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-12-07",
    "elo": "direct",
@@ -4503,7 +2499,6 @@
    "contact": "NCM Office in Lithuania",
    "url": "https://norden.lt/en/programme/support-programme-for-non-governmental-organisations-cooperation-between-the-nordic-and-baltic-countries/",
    "idea": "Green-skills knowledge exchange with Nordic NGOs.",
-   "strat": "Prepare in January.",
    "s": {
     "e": 10,
     "r": 7,
@@ -4524,16 +2519,12 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
    "dur": "Not specified",
-   "diff": "Medium",
    "amax": null,
    "src": [
     "https://norden.lt/en/programme/support-programme-for-non-governmental-organisations-cooperation-between-the-nordic-and-baltic-countries/"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-12-07",
    "elo": "direct",
@@ -4563,7 +2554,6 @@
    "contact": "Nordplus",
    "url": "https://nordplusonline.org/",
    "idea": "Nordplus Adult: green-skills for adult educators.",
-   "strat": "Deadline 1 Feb – partner search now.",
    "s": {
     "e": 10,
     "r": 8,
@@ -4582,16 +2572,12 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
    "dur": "Not specified",
-   "diff": "Medium",
    "amax": null,
    "src": [
     "https://nordplusonline.org/"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-11-30",
    "elo": "direct",
@@ -4623,7 +2609,6 @@
    "contact": "Nordic Culture Point",
    "url": "https://norden.lt/en/programme/nordic-baltic-mobility-programme-for-culture-network-funding/",
    "idea": "Network on digital culture & climate storytelling.",
-   "strat": "Medium fit.",
    "s": {
     "e": 10,
     "r": 5,
@@ -4642,15 +2627,11 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
    "dur": "Not specified",
-   "diff": "Medium",
    "src": [
     "https://norden.lt/en/programme/nordic-baltic-mobility-programme-for-culture-network-funding/"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-11-30",
    "elo": "direct",
@@ -4681,7 +2662,6 @@
    "contact": "KIK",
    "url": "https://kik.ee/en",
    "idea": "Green-technology awareness programme for pupils (Solar4Future+ content).",
-   "strat": "Very strong thematic fit.",
    "s": {
     "e": 10,
     "r": 10,
@@ -4701,16 +2681,12 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
    "dur": "Not specified",
-   "diff": "Medium",
    "amax": null,
    "src": [
     "https://kik.ee/en"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-12-07",
    "elo": "direct",
@@ -4739,7 +2715,6 @@
    "contact": "Kultuurkapital",
    "url": "https://www.kulka.ee/taotlemine",
    "idea": "Cultural events in youth programmes.",
-   "strat": "Low priority.",
    "s": {
     "e": 10,
     "r": 4,
@@ -4759,16 +2734,12 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
    "dur": "Not specified",
-   "diff": "Medium",
    "amax": null,
    "src": [
     "https://www.kulka.ee/taotlemine"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-12-07",
    "elo": "direct",
@@ -4800,7 +2771,6 @@
    "contact": "ESTDEV",
    "url": "https://estdev.ee/en",
    "idea": "Global-education programme on climate justice; ESTDEV country calls for work with partners in Moldova/Armenia.",
-   "strat": "Strong fit; watch next call.",
    "s": {
     "e": 10,
     "r": 9,
@@ -4820,15 +2790,11 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "dur": "Not specified",
-   "diff": "Medium",
    "amax": null,
    "src": [
     "https://estdev.ee/en"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-11-30",
    "elo": "direct",
@@ -4858,7 +2824,6 @@
    "contact": "Integration Foundation",
    "url": "https://www.integratsioon.ee/en",
    "idea": "Inclusive digital-skills clubs for multilingual youth.",
-   "strat": "Medium fit.",
    "s": {
     "e": 10,
     "r": 5,
@@ -4878,16 +2843,12 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
    "dur": "Not specified",
-   "diff": "Medium",
    "amax": null,
    "src": [
     "https://www.integratsioon.ee/en"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-11-30",
    "elo": "direct",
@@ -4918,7 +2879,6 @@
    "contact": "RTK",
    "url": "https://rtk.ee/toetused-taotlemine/taotlusvoorud/avatud-ja-suletud-taotlusvoorud",
    "idea": "Only if IDDA Estonia works on youth digital well-being.",
-   "strat": "Low fit.",
    "s": {
     "e": 10,
     "r": 3,
@@ -4938,15 +2898,11 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
-   "diff": "Medium",
    "amax": null,
    "src": [
     "https://rtk.ee/toetused-taotlemine/taotlusvoorud/avatud-ja-suletud-taotlusvoorud"
    ],
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-11-30",
    "elo": "direct",
@@ -4983,7 +2939,6 @@
     "https://www.ey.com/en_be/technical/tax/tax-alerts/2026/life-2026-calls-open-601-million-for-climate-and-environment"
    ],
    "idea": "Climate governance & information project with Estonian lead and KIK co-financing.",
-   "strat": "Estonian entity as coordinator; Türkiye only exceptionally, at own cost.",
    "s": {
     "e": 10,
     "r": 9,
@@ -5002,12 +2957,8 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
    "dur": "Not specified",
-   "diff": "Medium",
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-12-07",
    "elo": "direct",
@@ -5044,7 +2995,6 @@
     "https://creative-europe-desk.de/files/inline-files/list-3rd-country-participation_crea_en_2025.pdf"
    ],
    "idea": "Digital storytelling on climate with cultural partners.",
-   "strat": "Only if a culture strand is developed.",
    "s": {
     "e": 10,
     "r": 4,
@@ -5076,13 +3026,9 @@
    ],
    "el": "no",
    "trn": "Not open to organisations registered in Türkiye.",
-   "coord": "Yes",
-   "prt": "Yes",
    "cof": "Not specified",
    "dur": "Not specified",
-   "diff": "Medium",
    "amax": null,
-   "partners": "—",
    "added": "2026-11-30",
    "ver": "2026-11-30",
    "elo": "direct",
@@ -5108,8 +3054,6 @@
     "rights"
    ],
    "el": "no",
-   "coord": "Yes",
-   "prt": "?",
    "trn": "Requires at least five years of advocacy/policy work; IDDA in Türkiye (founded 2022) does not yet meet this.",
    "amt": "Up to €20,000 (3–4 grants; ≥5% co-financing)",
    "amax": 20000,
@@ -5129,9 +3073,6 @@
     "https://rm.coe.int/cso-grant-2027-call-for-proposals-en/48802eb50f"
    ],
    "idea": "Only if the Estonian entity has 5+ years of track record.",
-   "partners": "—",
-   "strat": "Check the Estonian entity's founding date.",
-   "diff": "Medium",
    "s": {
     "e": 3,
     "r": 5,
@@ -5179,8 +3120,6 @@
     "ERASMUS"
    ],
    "elo": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "amt": "Up to €500,000 per project (call budget €9.25 million)",
    "amax": 500000,
    "cof": "Lump sum at 80% funding rate",
@@ -5203,9 +3142,6 @@
     "https://www.fundingprogrammesportal.gov.cy/en/call/european-youth-together-2027-en-2026/"
    ],
    "idea": "European youth-participation network on digital democracy, led from Estonia or Türkiye with youth NGOs in 3+ other countries.",
-   "partners": "Existing Erasmus+ youth partners (e.g. via SALTO Otlas).",
-   "strat": "Build a 5+ country consortium in December–January; deadline 2 March.",
-   "diff": "High",
    "s": {
     "e": 10,
     "r": 10,
@@ -5245,8 +3181,6 @@
     "COE"
    ],
    "elo": "cond",
-   "coord": "Yes",
-   "prt": "Yes",
    "amt": "Up to €25,000 per activity (about €150,000 in total)",
    "amax": 25000,
    "cof": "Own or third-party resources required (cash, staff or in-kind)",
@@ -5268,9 +3202,6 @@
     "https://www.coe.int/web/european-youth-foundation/-/announcing-the-2027-eyf-call-for-proposals-for-international-one-off-youth-co-operation-activities-supporting-young-people-from-ukraine-"
    ],
    "idea": "International youth seminar on democratic resilience with a Ukrainian youth NGO and partners from 6+ countries.",
-   "partners": "A Ukrainian youth NGO plus 3 partners from other member states.",
-   "strat": "Register/validate on the EYF platform now (takes up to 2 weeks); deadline 15 Feb.",
-   "diff": "Medium",
    "s": {
     "e": 7,
     "r": 9,
@@ -5319,8 +3250,6 @@
     "UA"
    ],
    "elo": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "amt": "Up to €500,000 per project (call budget €3.5 million)",
    "amax": 500000,
    "cof": "30% (70% funding rate)",
@@ -5341,9 +3270,6 @@
     "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-cross-border-media-literacy-projects"
    ],
    "idea": "AI and media-literacy toolkit for young people, led from Estonia.",
-   "partners": "Media/education NGOs in other Creative Europe countries.",
-   "strat": "Estonian entity only; tight deadline (20 Jan) – join an existing consortium as partner.",
-   "diff": "High",
    "s": {
     "e": 10,
     "r": 8,
@@ -5382,8 +3308,6 @@
     "ERASMUS"
    ],
    "elo": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "amt": "Lump sums: €200,000 (local type I), €300,000 (local type II), €450,000 (European-wide); large-scale events €1–1.5 million (call budget €12 million)",
    "amax": 450000,
    "cof": "Lump sum",
@@ -5404,9 +3328,6 @@
     "https://erasmus-plus.ec.europa.eu/es/programme-guide/part-b/key-action-2/not-for-profit-european-sport-events"
    ],
    "idea": "Inclusive youth sport event with grassroots clubs from 3–5 countries.",
-   "partners": "Sport clubs and youth NGOs.",
-   "strat": "Only if IDDA can show sport activity; deadline 19 Jan.",
-   "diff": "High",
    "s": {
     "e": 8,
     "r": 5,
@@ -5447,8 +3368,6 @@
     "XK"
    ],
    "elo": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "amt": "Generally up to €300,000",
    "amax": 300000,
    "cof": "At least 25% from other sources, committed before the start",
@@ -5469,9 +3388,6 @@
     "https://allianzfoundation.org/forms/grants-idea-portal/"
    ],
    "idea": "Youth-led climate adaptation and civic participation in cities.",
-   "partners": "—",
-   "strat": "Send a short concept note; secure 25% co-funding first.",
-   "diff": "Medium",
    "s": {
     "e": 10,
     "r": 7,
@@ -5479,142 +3395,6 @@
     "p": 6,
     "x": 6,
     "g": 9
-   },
-   "added": "2026-12-07",
-   "ver": "2026-12-07"
-  },
-  {
-   "id": "wsis-prizes",
-   "sec": "grow",
-   "typ": "award",
-   "t": "WSIS Prizes 2027 (ITU)",
-   "f": "International Telecommunication Union (ITU)",
-   "fc": "INT",
-   "cont": "GL",
-   "reg": [
-    "EU",
-    "AS",
-    "AF",
-    "NA",
-    "SA",
-    "OC"
-   ],
-   "th": [
-    "digital",
-    "dskills",
-    "edu",
-    "inclusion",
-    "ai"
-   ],
-   "el": "direct",
-   "trn": "Open to all stakeholders worldwide; no country restriction.",
-   "ee": {
-    "el": "direct",
-    "n": "Open to all stakeholders worldwide; no country restriction."
-   },
-   "c": [
-    "ALL"
-   ],
-   "elo": "direct",
-   "coord": "Yes",
-   "prt": "No",
-   "amt": "Recognition only (no money)",
-   "amax": null,
-   "cof": "n/a",
-   "dur": "n/a",
-   "opens": "2026-11-30",
-   "dl": "2027-03-12T23:59:00+01:00",
-   "dlt": "12 March 2027 (no time given; 23:59 Geneva assumed). Nominees announced 5 April; public voting 5 April – 2 May 2027.",
-   "desc": "UN-level prize for projects using digital technology for development under the 18 WSIS Action Lines (e.g. e-learning, capacity building).",
-   "req": [
-    "Completed project or finished major phase with measurable impact",
-    "Submission in English",
-    "Not a previous WSIS Prize winner"
-   ],
-   "how": "Online questionnaire on the WSIS Stocktaking platform (login required).",
-   "contact": "wsis-prizes@itu.int",
-   "url": "https://www.itu.int/net4/wsis/stocktaking/prizes",
-   "src": [
-    "https://www.itu.int/net4/wsis/stocktaking/prizes"
-   ],
-   "idea": "Submit a completed digital-skills / AI-literacy project for visibility.",
-   "partners": "—",
-   "strat": "Low effort, high visibility; submit by 12 March.",
-   "diff": "Low",
-   "s": {
-    "e": 10,
-    "r": 7,
-    "f": 1,
-    "p": 6,
-    "x": 9,
-    "g": 8
-   },
-   "added": "2026-12-07",
-   "ver": "2026-12-07"
-  },
-  {
-   "id": "hundred-2028",
-   "sec": "grow",
-   "typ": "award",
-   "t": "HundrED Global Collection 2028 (K-12 education innovations)",
-   "f": "HundrED",
-   "fc": "FI",
-   "cont": "EU",
-   "reg": [
-    "EU",
-    "AS",
-    "AF",
-    "NA",
-    "SA",
-    "OC"
-   ],
-   "th": [
-    "edu",
-    "socinn",
-    "digital"
-   ],
-   "el": "direct",
-   "trn": "Open to innovations from around the world; no country restriction stated.",
-   "ee": {
-    "el": "direct",
-    "n": "Open to innovations from around the world; no country restriction stated."
-   },
-   "c": [
-    "ALL"
-   ],
-   "elo": "direct",
-   "coord": "Yes",
-   "prt": "No",
-   "amt": "Recognition only (no money)",
-   "amax": null,
-   "cof": "n/a",
-   "dur": "n/a",
-   "opens": "2026-05-28",
-   "dl": "2027-05-01T23:59:00+03:00",
-   "dlt": "1 May 2027 (no time given; 23:59 Helsinki assumed). Selected innovations notified late summer 2027.",
-   "desc": "Selects 100 impactful and scalable K-12 education innovations worldwide; selected innovations get visibility, Academy validation and a summit invitation.",
-   "req": [
-    "K-12 focus",
-    "In use for at least 1 year",
-    "Reaching more than 1,000 children, with evidence of impact"
-   ],
-   "how": "\"Submit innovation\" form on the collection page.",
-   "contact": "research@hundred.org",
-   "url": "https://hundred.org/en/collections/hundred-global-collection-2028",
-   "src": [
-    "https://hundred.org/en/collections/hundred-global-collection-2028"
-   ],
-   "idea": "Submit an established school programme (if it reaches 1,000+ children).",
-   "partners": "—",
-   "strat": "Check the 1,000-children threshold before applying.",
-   "diff": "Low",
-   "s": {
-    "e": 9,
-    "r": 6,
-    "f": 1,
-    "p": 6,
-    "x": 7,
-    "g": 8
    },
    "added": "2026-12-07",
    "ver": "2026-12-07"
@@ -5647,8 +3427,6 @@
     "EE"
    ],
    "elo": "direct",
-   "coord": "Yes",
-   "prt": "Yes",
    "amt": "€10,000 – €25,000 per project (€300,000 in total)",
    "amax": 25000,
    "cof": "Not specified",
@@ -5666,9 +3444,6 @@
     "https://eeagrants.org/en/eea-civil-society-fund-estonia/calls/rolling-call-projects-ukraine"
    ],
    "idea": "Youth inclusion and media-literacy activities with young Ukrainians in Estonia.",
-   "partners": "Ukrainian community groups in Estonia.",
-   "strat": "Apply early – rolling until funds run out.",
-   "diff": "Low",
    "s": {
     "e": 10,
     "r": 7,
@@ -5679,6 +3454,562 @@
    },
    "added": "2026-12-07",
    "ver": "2026-12-07"
+  },
+  {
+   "id": "ortaklasa-eu",
+   "sec": "fund",
+   "typ": "consortium",
+   "t": "Ortaklaşa (İKSV, EU-funded): Cultural partnership call for CSOs in Türkiye and Europe",
+   "f": "Istanbul Foundation for Culture and Arts (İKSV) · Culture Action Europe · EU",
+   "fc": "TR",
+   "cont": "EU",
+   "reg": [
+    "EU"
+   ],
+   "th": [
+    "culture",
+    "intl",
+    "community",
+    "civic"
+   ],
+   "el": "cond",
+   "trn": "Culture-oriented civil society organisations in Türkiye, in partnership with a CSO in Europe. IDDA qualifies only with a clear culture/arts focus.",
+   "ee": {
+    "el": "partner",
+    "n": "An Estonian culture CSO can be the European partner of a Turkish CSO."
+   },
+   "c": [
+    "TR",
+    "EU27"
+   ],
+   "elo": "partner",
+   "amt": "Part of a €1.85 million sub-grant pool (2026–2029)",
+   "amax": null,
+   "cof": "See guidelines",
+   "dur": "See guidelines",
+   "pub": "2026-09-17",
+   "dl": "2026-12-18T17:00:00+03:00",
+   "dlt": "18 December 2026, 17:00 (Türkiye time)",
+   "desc": "Second Ortaklaşa call (2026–2029 phase): supports cultural cooperation between civil society organisations in Türkiye and in Europe.",
+   "req": [
+    "Culture-oriented CSO",
+    "Partnership between Türkiye and Europe"
+   ],
+   "how": "Apply through the Ortaklaşa website (application guide and form on the call page).",
+   "contact": "ortaklasa.iksv.org",
+   "url": "https://ortaklasa.iksv.org/en/call-for-cultural-collaboration/",
+   "src": [
+    "https://cultureactioneurope.org/?p=57710",
+    "https://www2.fundsforngos.org/?p=494727"
+   ],
+   "idea": "Digital culture / youth heritage project with a European culture NGO.",
+   "via": "fundsforNGOs · Culture Action Europe",
+   "added": "2026-12-09",
+   "ver": "2026-12-09",
+   "s": {
+    "e": 6,
+    "r": 5,
+    "f": 6,
+    "p": 6,
+    "x": 6,
+    "g": 8
+   }
+  }
+ ],
+ "ps": [
+  {
+   "id": "ps-plate2planet",
+   "prog": "KA210-YOU",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "IVSA Aydın",
+   "cc": "TR",
+   "t": "Plate2Planet – youth action on sustainable food and food waste",
+   "seek": "Partners for a 12-month small-scale youth partnership",
+   "pdl": "2027-02-15",
+   "proj": "Sep 2027 – Sep 2028",
+   "via": "SALTO Otlas",
+   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/from-plate-to-planet-youth-action-on-sustainable-food-and-food-waste-plate2planet.20969/",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": ""
+  },
+  {
+   "id": "ps-yalova",
+   "prog": "KA210-YOU",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "Yalova Provincial Directorate of Environment and Urbanisation",
+   "cc": "TR",
+   "t": "Digital knowledge competition for 13–18 year olds",
+   "seek": "Partners for a small-scale partnership using a digital platform with secondary schools",
+   "pdl": "2026-12-31",
+   "proj": "Dec 2027 – Jul 2028",
+   "via": "SALTO Otlas",
+   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/ka210-you-small-scale-partnerships.20887/",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": ""
+  },
+  {
+   "id": "ps-lilaomilia",
+   "prog": "Youth (KA1/KA2)",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "LilaOmilia",
+   "cc": "",
+   "t": "Art, creativity, mental health and well-being",
+   "seek": "Partners for youth exchanges, training and partnerships",
+   "pdl": "2027-01-31",
+   "proj": "Jan 2027 – Jan 2029",
+   "via": "SALTO Otlas",
+   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/erasmus-partners-wanted-art-creativity-mental-health-emotional-awareness-and-well-being.20914/",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": ""
+  },
+  {
+   "id": "ps-novisad",
+   "prog": "KA210 / KA220 / CB Youth",
+   "grp": "cb",
+   "k": "lead",
+   "org": "Students Association of the University of Novi Sad",
+   "cc": "RS",
+   "t": "KA2 and Capacity Building partner search",
+   "seek": "Partners for KA210/KA220 (youth, adult education) and Capacity Building in the field of Youth",
+   "pdl": "",
+   "proj": "2027 – 2030",
+   "via": "SALTO Otlas",
+   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/erasmus-ka2-partner-search.19057",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": ""
+  },
+  {
+   "id": "ps-frigya",
+   "prog": "KA210 / KA220 (school, adult)",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "Frigya Education and Culture Association",
+   "cc": "TR",
+   "t": "Experienced team seeking coordinators and partners for the 2027 call",
+   "seek": "Coordinators and partners in school and adult education",
+   "pdl": "",
+   "posted": "2026-11-19",
+   "via": "European School Education Platform",
+   "url": "https://school-education.ec.europa.eu/en/networking/partner-finding",
+   "added": "2026-12-09",
+   "cdl": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-all-learners",
+   "prog": "KA210 (school)",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "(see post)",
+   "cc": "",
+   "t": "ALL LEARNERS MATTER – AI for inclusive education",
+   "seek": "Partners for a small-scale partnership on AI and inclusion",
+   "pdl": "",
+   "posted": "2026-11-19",
+   "via": "European School Education Platform",
+   "url": "https://school-education.ec.europa.eu/en/networking/partner-finding",
+   "added": "2026-12-09",
+   "cdl": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-bilimsenligi",
+   "prog": "KA220-SCH",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "Bilim Şenliği",
+   "cc": "TR",
+   "t": "Critical thinking, AI literacy and media literacy in schools",
+   "seek": "Universities, research centres, education providers and NGOs (expression-of-interest form)",
+   "pdl": "",
+   "cdl": "2027-03-09",
+   "via": "Turkish opportunity page (bilimsenligi.com)",
+   "url": "https://www.bilimsenligi.com/erasmus-proje-ortaklari-cagrisi-ka220-sch-mart-2027.html",
+   "added": "2026-12-09",
+   "posted": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-impacto",
+   "prog": "KA220-ADU · Alliances · Policy Experimentation",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "Centro Studi Impacto",
+   "cc": "IT",
+   "t": "Three concepts for the March 2027 deadlines",
+   "seek": "Partners with complementary expertise for adult education, innovation alliance and policy experimentation proposals",
+   "pdl": "",
+   "cdl": "2027-03-09",
+   "via": "LinkedIn",
+   "url": "https://tr.linkedin.com/in/muhsinsen35",
+   "added": "2026-12-09",
+   "posted": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-swan",
+   "prog": "KA210 (adult education)",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "Swan Training Institute",
+   "cc": "IE",
+   "t": "Small-scale partnership in adult education",
+   "seek": "International education partners",
+   "pdl": "",
+   "posted": "2026-12-07",
+   "via": "EPALE",
+   "url": "https://epale.ec.europa.eu/en/partner-search",
+   "added": "2026-12-09",
+   "cdl": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-climatedemo",
+   "prog": "KA154-YOU",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "Young Active Eurocitizens",
+   "cc": "GR",
+   "t": "Climate Democracy Lab – young people shaping local climate policy",
+   "seek": "4 more partners from programme countries",
+   "pdl": "",
+   "proj": "Feb – Dec 2027",
+   "via": "SALTO Otlas",
+   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/climate-democracy-lab.20108/",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": ""
+  },
+  {
+   "id": "ps-aiethics",
+   "prog": "KA153-YOU",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "AGEKADER (Aktif Gençlik)",
+   "cc": "TR",
+   "t": "AI literacy and ethics for youth work – Istanbul, Sept 2027",
+   "seek": "5 more partners from programme countries",
+   "pdl": "",
+   "proj": "Sep 2027",
+   "via": "SALTO Otlas",
+   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/ai-literacy-and-ethics-for-youth-work.20409/",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": ""
+  },
+  {
+   "id": "ps-aigreen",
+   "prog": "KA153-YOU",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "Youth Association “Zdravets”",
+   "cc": "BG",
+   "t": "AI & Green Youth Work",
+   "seek": "Partners for youth-worker training on AI, digital tools and environmental education",
+   "pdl": "",
+   "proj": "2027",
+   "via": "SALTO Otlas",
+   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/ai-green-youth-work.20455/",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": ""
+  },
+  {
+   "id": "ps-connect",
+   "prog": "KA153-YOU",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "Yellow Shirts",
+   "cc": "RO",
+   "t": "Connect & Reflect – AI-supported reflection in youth work (Baia Mare, 2–10 June 2027)",
+   "seek": "7 partner organisations, 4 participants each",
+   "pdl": "",
+   "proj": "Jun 2027",
+   "via": "SALTO Otlas",
+   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/download/11928/1.%20Call%20for%20Partners%20for%20the%20Yellow%20Shirts.docx",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": ""
+  },
+  {
+   "id": "ps-greenexp",
+   "prog": "KA152-YOU",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "(Romanian youth NGO)",
+   "cc": "RO",
+   "t": "Green Explorers – youth for sustainable communities (7–17 Sept 2027)",
+   "seek": "5 partners, 6 participants each",
+   "pdl": "",
+   "proj": "Sep 2027",
+   "via": "SALTO Otlas",
+   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/green-explorers-youth-for-sustainable-communities.20310/",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": ""
+  },
+  {
+   "id": "ps-vieti",
+   "prog": "KA152 / KA153",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "Asociația Vieți Schimbate",
+   "cc": "RO",
+   "t": "Four KA1 youth projects hosted in Oradea in 2027",
+   "seek": "Long-term partners for two youth exchanges and two training courses",
+   "pdl": "",
+   "proj": "2027",
+   "via": "SALTO Otlas",
+   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/download/11960/Call%20for%20Partners%20for%20the%20Projects.pdf",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": ""
+  },
+  {
+   "id": "ps-bridge",
+   "prog": "KA153 (partnership-building)",
+   "grp": "erasmus",
+   "k": "lead",
+   "org": "PACEM Youth Organization",
+   "cc": "TR",
+   "t": "BRIDGE – international development & growth ecosystems in youth work (Istanbul, Mar 2027)",
+   "seek": "7–8 partners from EU, associated and neighbouring countries (e.g. Georgia, Egypt, Tunisia)",
+   "pdl": "",
+   "proj": "Mar 2027",
+   "via": "SALTO Otlas",
+   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/download/11891/KA153-%20BRIDGE-%20Pacem-Partner-Call-PBA.pdf",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": ""
+  },
+  {
+   "id": "ps-fbk1",
+   "prog": "HORIZON-CL2-2027-01-DEMOCRACY-01",
+   "grp": "horizon",
+   "k": "lead",
+   "org": "Fondazione Bruno Kessler (FBK)",
+   "cc": "IT",
+   "t": "Advisory network against radicalisation, hate speech and polarisation",
+   "seek": "CSOs, NGOs and youth/community networks; media-literacy providers and think tanks",
+   "pdl": "",
+   "posted": "2026-11-18",
+   "via": "b2match",
+   "url": "https://www.b2match.com/e/green-and-inclusive-future-brokerage/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjI4OTE3Ng==",
+   "added": "2026-12-09",
+   "cdl": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-fbk2",
+   "prog": "HORIZON-CL2-2027-01-DEMOCRACY-02",
+   "grp": "horizon",
+   "k": "lead",
+   "org": "Fondazione Bruno Kessler (FBK)",
+   "cc": "IT",
+   "t": "Women's, LGBTIQ and minority rights – youth resilience against online harms",
+   "seek": "Investigative media and fact-checking organisations; CSOs",
+   "pdl": "",
+   "cdl": "2027-09-23",
+   "posted": "2026-11-18",
+   "via": "b2match",
+   "url": "https://www.b2match.com/e/green-and-inclusive-future-brokerage/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjI4OTE3OA==",
+   "added": "2026-12-09",
+   "proj": ""
+  },
+  {
+   "id": "ps-napier",
+   "prog": "HORIZON-CL2-2027-01-DEMOCRACY-02",
+   "grp": "horizon",
+   "k": "lead",
+   "org": "Edinburgh Napier University",
+   "cc": "GB",
+   "t": "Research consortium on minority rights in autocracy and conflict",
+   "seek": "Partners in computational social science, data visualisation and dashboards",
+   "pdl": "",
+   "cdl": "2027-09-23",
+   "via": "b2match (Net4Society)",
+   "url": "https://www.b2match.com/e/net4society-matchmaking-event/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjIzMTQ1Ng==",
+   "added": "2026-12-09",
+   "posted": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-weizen",
+   "prog": "HORIZON-CL2-2027-01-DEMOCRACY-04",
+   "grp": "horizon",
+   "k": "lead",
+   "org": "Weizenbaum Institute",
+   "cc": "DE",
+   "t": "AI, cyberviolence and deepfakes: impact on equality and democracy",
+   "seek": "Consortium partners (partner-search form)",
+   "pdl": "",
+   "via": "ISERD Cluster 2 list",
+   "url": "https://innovationisrael.org.il/iserd/cluster-2-partner-searches/",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-hit",
+   "prog": "HORIZON-CL2-2027-01-TRANSFO-05",
+   "grp": "horizon",
+   "k": "lead",
+   "org": "Holon Institute of Technology",
+   "cc": "IL",
+   "t": "Effective use of AI in pre-primary and primary learning",
+   "seek": "Consortium partners (partner-search form)",
+   "pdl": "",
+   "via": "ISERD Cluster 2 list",
+   "url": "https://innovationisrael.org.il/iserd/cluster-2-partner-searches/",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-pannonia",
+   "prog": "HORIZON-CL2-2027-01-HERITAGE-07/08",
+   "grp": "horizon",
+   "k": "lead",
+   "org": "University of Pannonia",
+   "cc": "HU",
+   "t": "Societal impact of heritage; safeguarding intangible heritage",
+   "seek": "Consortium partners (partner-search form)",
+   "pdl": "",
+   "via": "ISERD Cluster 2 list",
+   "url": "https://innovationisrael.org.il/iserd/cluster-2-partner-searches/",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-laquila",
+   "prog": "HORIZON-MISS-2027-01-CLIMA-02",
+   "grp": "horizon",
+   "k": "lead",
+   "org": "University of L'Aquila",
+   "cc": "IT",
+   "t": "AI for climate resilience (Climate Adaptation Mission)",
+   "seek": "Consortium partners",
+   "pdl": "",
+   "via": "Horizon Europe NCP Ukraine",
+   "url": "https://horizon-europe.org.ua/?p=16553",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-izmir",
+   "prog": "Horizon Europe Cluster 6",
+   "grp": "horizon",
+   "k": "join",
+   "org": "İzmir Metropolitan Municipality",
+   "cc": "TR",
+   "t": "Demonstration site for biodiversity, bioeconomy and climate adaptation",
+   "seek": "Wants to join Cluster 6 consortia as a demonstration partner",
+   "pdl": "",
+   "posted": "2026-11-26",
+   "via": "b2match",
+   "url": "https://www.b2match.com/e/horizon-europe-on-site-matchmaking/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjI5MjA1MQ==",
+   "added": "2026-12-09",
+   "cdl": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-ied",
+   "prog": "Horizon Europe Cluster 6 (2027)",
+   "grp": "horizon",
+   "k": "join",
+   "org": "iED",
+   "cc": "GR",
+   "t": "Communication, dissemination and exploitation partner",
+   "seek": "Wants to join 2027 Cluster 6 consortia",
+   "pdl": "",
+   "posted": "2026-11-09",
+   "via": "b2match",
+   "url": "https://www.b2match.com/e/horizon-europe-on-site-matchmaking/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjI4MjEyNA==",
+   "added": "2026-12-09",
+   "cdl": "",
+   "proj": ""
+  },
+  {
+   "id": "ps-mus",
+   "prog": "HORIZON-CL2-2027-01 (Democracy)",
+   "grp": "horizon",
+   "k": "join",
+   "org": "Muş Alparslan University",
+   "cc": "TR",
+   "t": "Youth policy and sociology expertise for Cluster 2",
+   "seek": "Wants to join Cluster 2 consortia (democracy, youth, minority rights)",
+   "pdl": "",
+   "via": "b2match (Net4Society)",
+   "url": "https://www.b2match.com/e/net4society-matchmaking-event/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjIzMzM0Mg==",
+   "added": "2026-12-09",
+   "posted": "",
+   "cdl": "",
+   "proj": ""
+  }
+ ],
+ "platforms": [
+  {
+   "n": "SALTO Otlas",
+   "w": "Erasmus+ Youth & ESC partner requests (KA1, KA2, Capacity Building)",
+   "url": "https://www.salto-youth.net/tools/otlas-partner-finding/projects"
+  },
+  {
+   "n": "EPALE partner search",
+   "w": "Adult education (KA210-ADU, KA220-ADU)",
+   "url": "https://epale.ec.europa.eu/en/partner-search"
+  },
+  {
+   "n": "European School Education Platform",
+   "w": "School education partnerships",
+   "url": "https://school-education.ec.europa.eu/en/networking/partner-finding"
+  },
+  {
+   "n": "b2match (Horizon brokerage events)",
+   "w": "Horizon Europe consortia, all clusters",
+   "url": "https://www.b2match.com/"
+  },
+  {
+   "n": "GREENET partner search (Cluster 5)",
+   "w": "Climate, energy, mobility – open until 30 Dec 2026",
+   "url": "https://greenet-partner-search-tool.b2match.io/"
+  },
+  {
+   "n": "ISERD Cluster 2 partner searches",
+   "w": "Democracy, culture, social transformation",
+   "url": "https://innovationisrael.org.il/iserd/cluster-2-partner-searches/"
+  },
+  {
+   "n": "Funding & Tenders portal – partner search",
+   "w": "Official EU partner search per topic",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/how-to-participate/partner-search"
+  },
+  {
+   "n": "LinkedIn posts: “KA220 2027 partner”",
+   "w": "Opens LinkedIn search (sign-in needed)",
+   "url": "https://www.linkedin.com/search/results/content/?keywords=%22KA220%22%202027%20partners&sortBy=%22date_posted%22"
+  },
+  {
+   "n": "STGM hibe duyuruları",
+   "w": "Turkish grant announcements for NGOs",
+   "url": "https://www.stgm.org.tr/hibe-duyurulari"
+  },
+  {
+   "n": "fundsforNGOs – Türkiye",
+   "w": "Grant listings by country",
+   "url": "https://www2.fundsforngos.org/tag/turkey/"
   }
  ],
  "na": [
