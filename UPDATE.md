@@ -74,7 +74,7 @@ pg master's/PhD, pro working/youth worker), `nat.in` / `nat.x` = allowed / exclu
 
 # Part B – grants.json (Grants for organisations page: simple view)
 
-The page (since 9 Dec 2026) has four tabs: **Open grants**, **Partner searches**, **Coming soon**, **Closed**, and a Türkiye / Estonia / Both switch.
+The page (since 9 Dec 2026) has three tabs: **Open grants**, **Partner searches**, **Coming soon** (closed calls are hidden), a sort by deadline or newest added (each row shows its `added` date), and a Türkiye / Estonia / Both switch.
 `grants.json` has `"v": 2` and three lists: `items` (grants), `ps` (partner searches), `platforms` (where we search), plus `na`.
 Keep it short and useful. **Do not add** partnership leads, universities or organisations IDDA already works with, corporate sponsorship / in-kind programmes, memberships, networks, awards without money, or general "growth" items. Only real funding calls go into `items` (`sec` is always `"fund"`).
 
@@ -85,7 +85,7 @@ Eligibility per country:
 Classes: `direct` (can lead) · `partner` (consortium partner) · `cond` (say exactly which condition) · `route` · `no`.
 
 ## Each weekly run (Part B)
-1. **Do not delete closed calls.** Items with a past `dl` move to the Closed tab automatically. For annual calls whose round has closed, set `st:"recurring"`, keep the old deadline in `lastdl`, remove `dl`, and describe the next round in `dlt`.
+1. **Do not delete closed calls.** Items with a past `dl` are hidden automatically. Always set `added` to the day of the run for new grants and partner searches – the page shows it and marks items added in the last 7 days as New. For annual calls whose round has closed, set `st:"recurring"`, keep the old deadline in `lastdl`, remove `dl`, and describe the next round in `dlt`.
 2. **Re-check** items with `st` = `upcoming`, `recurring` or `confirm` and items closing in ≤30 days on their official pages; set `dl` (and `opens` if the call opens later) when dates are published.
 3. **Search for new grants**: official sources first (EU Funding & Tenders, Erasmus+/ESC/Horizon, EU Delegation Türkiye & siviltoplumsektoru.ab.gov.tr, Council of Europe Ankara, UN agencies in Türkiye, embassies in Ankara/Istanbul, Turkish ministries, development agencies, Turkish foundations; Estonia: KÜSK, Harno, ESTDEV, KIK, Kultuurkapital, Integration Foundation, EEA & Norway Grants, Nordic Council of Ministers, CERV, LIFE).
    Also use opportunity pages and social posts **to discover** calls: STGM hibe duyuruları, fundsforNGOs (Türkiye), DevelopmentAid, euagenda.eu, Turkish "hibe duyurusu" pages, LinkedIn and Instagram posts of funders and Turkish grant pages. Always verify on the official page and record where you found it in `via` (e.g. `"via":"STGM"`, `"via":"LinkedIn"`).
